@@ -2,7 +2,7 @@
  "key": "bns-physik-trainer",
  "label": "Physik · Lerntrainer",
  "eyebrow": "BNS Abiturtraining · Physik",
- "description": "Neun Missionen vom Hertz'schen Dipol bis zum Quantensprung. Rechenwege kommen als Schritt-Fragen vor. Sammle XP, halte deine Combo, schalte Missionen frei und hol dir Abzeichen.",
+ "description": "Elf Missionen vom Hertz'schen Dipol bis zum Quantensprung, mit drei Missionen zum Klausurschwerpunkt Fotoeffekt. Rechenwege kommen als Schritt-Fragen vor. Sammle XP, halte deine Combo, schalte Missionen frei und hol dir Abzeichen.",
  "ranks": [
   {
    "xp": 0,
@@ -601,6 +601,234 @@
       "Max Born"
      ],
      "info": "Einstein erhielt 1921 den Nobelpreis für die Deutung des Fotoeffekts."
+    }
+   ]
+  },
+  {
+   "id": "gegenfeld",
+   "icon": "🔬",
+   "title": "Im Gegenfeld-Labor",
+   "subtitle": "Fotozelle, Kennlinien, f-E-Diagramm",
+   "briefing": [
+    "**Gegenfeldmethode:** Kathode +, Anode −. Spannung erhöhen, bis der Fotostrom null ist: **e · U_G = E_kin,max**.",
+    "Nur die Kathode beleuchten, nur **monochromatisches** Licht verwenden.",
+    "**Kennlinie:** Hellere Beleuchtung → höherer Sättigungsstrom, gleiche U_G. Kürzere Wellenlänge → größere U_G.",
+    "**Diagramm E_kin über f:** Steigung **h**, Schnitt f-Achse **f_G**, Schnitt E-Achse **−W_A**. Andere Metalle: parallele Geraden."
+   ],
+   "questions": [
+    {
+     "q": "Wie wird die Gegenspannung gepolt?",
+     "a": "Kathode +, Anode −",
+     "w": [
+      "Kathode −, Anode +",
+      "beide Elektroden +",
+      "egal"
+     ],
+     "info": "Die Elektronen sollen abgebremst werden."
+    },
+    {
+     "q": "Wann ist U_G erreicht?",
+     "a": "Wenn der Fotostrom gerade null wird",
+     "w": [
+      "Wenn der Strom maximal ist",
+      "Wenn die Lampe ausgeht",
+      "Wenn U = 1 V ist"
+     ],
+     "info": "Dann kommen selbst die schnellsten Elektronen nicht mehr an."
+    },
+    {
+     "q": "Warum braucht man monochromatisches Licht?",
+     "a": "Sonst bestimmt nur die höchste Frequenz U_G.",
+     "w": [
+      "Weißes Licht hat keine Photonen.",
+      "Sonst wird die Zelle zu warm.",
+      "Sonst sinkt W_A."
+     ],
+     "info": "Für das Diagramm braucht man eindeutige Paare (f, U_G)."
+    },
+    {
+     "q": "Doppelte Helligkeit, gleiche Farbe: Was ändert sich an der Kennlinie?",
+     "a": "Der Sättigungsstrom verdoppelt sich.",
+     "w": [
+      "U_G verdoppelt sich.",
+      "Beides verdoppelt sich.",
+      "Nichts."
+     ],
+     "info": "Doppelt so viele Photonen, gleiche Energie je Photon."
+    },
+    {
+     "q": "Kürzere Wellenlänge, gleiche Zelle: Was ändert sich?",
+     "a": "U_G wird größer.",
+     "w": [
+      "U_G wird kleiner.",
+      "Nur der Sättigungsstrom ändert sich.",
+      "Es gibt keinen Strom mehr."
+     ],
+     "info": "Größeres f, größere E_kin,max = h · f − W_A."
+    },
+    {
+     "q": "Was gibt die Steigung im E_kin-f-Diagramm an?",
+     "a": "h",
+     "w": [
+      "W_A",
+      "f_G",
+      "e"
+     ],
+     "info": "Die Steigung ist für alle Metalle gleich."
+    },
+    {
+     "q": "Wo liest du W_A im Diagramm ab?",
+     "a": "Am verlängerten Schnitt mit der E-Achse (−W_A)",
+     "w": [
+      "Am Schnitt mit der f-Achse",
+      "An der Steigung",
+      "Am höchsten Messpunkt"
+     ],
+     "info": "Die f-Achse liefert die Grenzfrequenz."
+    },
+    {
+     "q": "Geraden für Caesium und Kalium verlaufen …",
+     "a": "parallel, Kalium tiefer",
+     "w": [
+      "parallel, Kalium höher",
+      "mit verschiedener Steigung",
+      "identisch"
+     ],
+     "info": "Kalium hat die größere Austrittsarbeit (2,25 eV gegenüber 1,94 eV)."
+    },
+    {
+     "q": "Steigung 4,1 · 10⁻¹⁵ eVs. Wie groß ist h in Js?",
+     "a": "6,6 · 10⁻³⁴ Js",
+     "w": [
+      "4,1 · 10⁻¹⁵ Js",
+      "2,6 · 10⁴ Js",
+      "6,6 · 10⁻¹⁹ Js"
+     ],
+     "info": "Mit 1,602 · 10⁻¹⁹ J/eV multiplizieren."
+    },
+    {
+     "q": "Zelle ohne Spannungsquelle, halbe Helligkeit: Welche Endspannung?",
+     "a": "Dieselbe, nur langsamer erreicht",
+     "w": [
+      "Die halbe",
+      "Die doppelte",
+      "Null"
+     ],
+     "info": "Die Endspannung hängt nur von h · f − W_A ab."
+    }
+   ]
+  },
+  {
+   "id": "fotorechnen",
+   "icon": "🧮",
+   "title": "Photonen zählen",
+   "subtitle": "Rechenketten zum Fotoeffekt",
+   "briefing": [
+    "**E = h · c/λ**, λ immer in Metern. h · c = 1,99 · 10⁻²⁵ Jm.",
+    "**E_kin,max = h · f − W_A**; **v = √(2E_kin/m_e)**; **U_G = E_kin/e**.",
+    "**λ_G = h · c/W_A**; **λ = h · c/(e · U + W_A)**.",
+    "**N = P/E**, Wirkungsgrad: N_e = η · N, **I = N_e · e**. 1 eV = 1,602 · 10⁻¹⁹ J."
+   ],
+   "questions": [
+    {
+     "q": "Schritt 1: Photonenenergie bei 400 nm?",
+     "a": "3,10 eV",
+     "w": [
+      "1,55 eV",
+      "4,97 eV",
+      "0,82 eV"
+     ],
+     "info": "4,97 · 10⁻¹⁹ J geteilt durch 1,602 · 10⁻¹⁹ J/eV."
+    },
+    {
+     "q": "Schritt 2: Natrium (W_A = 2,28 eV), 400 nm. E_kin,max?",
+     "a": "0,82 eV",
+     "w": [
+      "5,38 eV",
+      "3,10 eV",
+      "2,28 eV"
+     ],
+     "info": "3,10 eV − 2,28 eV."
+    },
+    {
+     "q": "Schritt 3: Welche Gegenspannung stoppt diese Elektronen?",
+     "a": "0,82 V",
+     "w": [
+      "3,10 V",
+      "2,28 V",
+      "0,41 V"
+     ],
+     "info": "In eV und V gleicher Zahlenwert."
+    },
+    {
+     "q": "Grenzwellenlänge von Natrium (2,28 eV)?",
+     "a": "544 nm",
+     "w": [
+      "272 nm",
+      "1 088 nm",
+      "380 nm"
+     ],
+     "info": "λ_G = h · c/W_A."
+    },
+    {
+     "q": "Caesium (1,94 eV), U = 1,0 V. Welche Wellenlänge?",
+     "a": "422 nm",
+     "w": [
+      "639 nm",
+      "1 320 nm",
+      "211 nm"
+     ],
+     "info": "λ = h · c/(2,94 eV)."
+    },
+    {
+     "q": "Schritt 1: 1,0 mW bei 405 nm (4,91 · 10⁻¹⁹ J). Photonen pro Sekunde?",
+     "a": "2,0 · 10¹⁵",
+     "w": [
+      "2,0 · 10¹⁸",
+      "4,9 · 10⁻²²",
+      "2,0 · 10¹²"
+     ],
+     "info": "N = P/E mit P in Watt."
+    },
+    {
+     "q": "Schritt 2: 2,0 % lösen Elektronen aus. Fotostrom?",
+     "a": "6,5 µA",
+     "w": [
+      "0,33 mA",
+      "6,5 mA",
+      "65 µA"
+     ],
+     "info": "N_e = 4,1 · 10¹³ s⁻¹, mal e."
+    },
+    {
+     "q": "Was sind 0,010 % als Dezimalzahl?",
+     "a": "0,00010",
+     "w": [
+      "0,010",
+      "0,0010",
+      "0,10"
+     ],
+     "info": "Prozent heißt durch 100 teilen."
+    },
+    {
+     "q": "E_kin = 1,08 · 10⁻¹⁹ J. Geschwindigkeit der Elektronen?",
+     "a": "4,9 · 10⁵ m/s",
+     "w": [
+      "2,4 · 10¹¹ m/s",
+      "3,4 · 10⁵ m/s",
+      "4,9 · 10⁸ m/s"
+     ],
+     "info": "v = √(2E/m_e)."
+    },
+    {
+     "q": "Kalium (2,25 eV), Licht 434 nm (2,86 eV), C = 10 nF. Maximale Ladung?",
+     "a": "6,1 nC",
+     "w": [
+      "28,6 nC",
+      "22,5 nC",
+      "51 nC"
+     ],
+     "info": "U_max = 0,61 V; Q = C · U."
     }
    ]
   },

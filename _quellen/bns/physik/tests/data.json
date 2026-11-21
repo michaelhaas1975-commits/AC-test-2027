@@ -1,7 +1,7 @@
 {
  "key": "bns-physik-tests",
  "label": "Physik · Übungstests",
- "description": "Fünf Tests zu je 20 Aufgaben und 30 Minuten: elektromagnetische Wellen, Doppelspalt und Gitter, Fotoeffekt, Photonen und Quantenobjekte, Atommodelle nach Bohr. Rechenaufgaben sind in Schritte zerlegt wie in der Klausur; jeder Schritt hat eine eigene Auswahlfrage. Test 5 prüft auf Klausurniveau.",
+ "description": "Acht Tests zu je 20 Aufgaben und 30 Minuten. Klausurschwerpunkt Fotoeffekt: Tests 3, 6 und 7; Photonenimpuls und Compton: Test 4 (Aufgaben 1 bis 12); Atommodelle: Test 5. Test 8 ist eine Probeklausur zum Schwerpunkt. Tests 1 und 2 (Wellen, Doppelspalt) zur Wiederholung. Rechenaufgaben sind in Lösungsschritte zerlegt; jeder Schritt hat eine eigene Auswahlfrage.",
  "tests": [
   {
    "name": "Test 1 · Elektromagnetische Wellen: Dipol, Spektrum, Polarisation, Totalreflexion",
@@ -2039,6 +2039,1280 @@
      "solution": [
       "Ein Photon wird nur **als Ganzes** absorbiert, und nur wenn seine Energie genau einer Niveaudifferenz entspricht. Für 11,0 eV gibt es kein Niveau.",
       "Teilweise Energieabgabe ist beim Stoß mit Elektronen möglich, nicht bei der Absorption eines Photons. Ionisieren braucht 13,6 eV."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Test 6 · Fotoeffekt vertieft: Begriffe, Gegenfeldmethode, Kennlinien",
+   "level": "Schwerpunkt Fotoeffekt",
+   "minutes": 30,
+   "intro": null,
+   "items": [
+    {
+     "num": 1,
+     "stem": [],
+     "question": "Was versteht man unter der Austrittsarbeit W_A?",
+     "options": [
+      "Die Energie, die ein Photon beim Durchgang durch das Metall verliert",
+      "Die Mindestenergie, die ein Elektron braucht, um die Oberfläche eines bestimmten Metalls zu verlassen",
+      "Die kinetische Energie, mit der alle Fotoelektronen das Metall verlassen",
+      "Die Arbeit, die die Gegenspannung an einem Elektron verrichtet"
+     ],
+     "answer": 1,
+     "answer_label": "B (Die Mindestenergie, die ein Elektron braucht, um die Oberfläche eines bestimmten Metalls zu verlassen)",
+     "solution": [
+      "W_A ist eine **Materialkonstante**: Caesium etwa 1,94 eV, Kalium 2,25 eV, Zink etwa 4,3 eV.",
+      "Die Arbeit der Gegenspannung entspricht E_kin,max, nicht W_A."
+     ]
+    },
+    {
+     "num": 2,
+     "stem": [],
+     "question": "Warum wird die Zinkplatte im Hallwachs-Versuch vorher frisch geschmirgelt?",
+     "options": [
+      "Schmirgeln lädt die Platte negativ auf.",
+      "Eine raue Oberfläche bricht das UV-Licht stärker.",
+      "Eine Oxidschicht auf der Oberfläche behindert den Austritt der Elektronen.",
+      "Schmirgeln erwärmt die Platte, und warmes Zink gibt leichter Elektronen ab."
+     ],
+     "answer": 2,
+     "answer_label": "C (Eine Oxidschicht auf der Oberfläche behindert den Austritt der Elektronen.)",
+     "solution": [
+      "Der Fotoeffekt findet an der Oberfläche statt. Eine Oxidschicht verändert die Oberflächeneigenschaften so, dass kaum Elektronen austreten.",
+      "Die Ladung bringt man erst danach auf, zum Beispiel mit einem geriebenen Kunststoffstab."
+     ]
+    },
+    {
+     "num": 3,
+     "stem": [],
+     "question": "Zink hat eine Austrittsarbeit von etwa 4,3 eV, also eine Grenzwellenlänge von etwa 290 nm. Was folgt für den Hallwachs-Versuch?",
+     "options": [
+      "Rotes Licht löst bei genügend großer Helligkeit Elektronen aus.",
+      "Alles sichtbare Licht löst Elektronen aus, UV dagegen nicht.",
+      "Die Platte entlädt sich nur, wenn sie positiv geladen ist.",
+      "Nur der UV-Anteil der Quecksilberlampe kann Elektronen auslösen."
+     ],
+     "answer": 3,
+     "answer_label": "D (Nur der UV-Anteil der Quecksilberlampe kann Elektronen auslösen.)",
+     "solution": [
+      "Sichtbares Licht hat Wellenlängen über 380 nm, also weniger als etwa 3,3 eV pro Photon. Das reicht für Zink nicht.",
+      "Darum stoppt eine Glasplatte, die UV absorbiert, die Entladung."
+     ]
+    },
+    {
+     "num": 4,
+     "stem": [],
+     "question": "Wie muss die Gegenspannung an der Fotozelle gepolt sein?",
+     "options": [
+      "Kathode auf negativem, Anode auf positivem Potenzial",
+      "Beide Elektroden auf gleichem Potenzial",
+      "Die Polung ist beliebig, gemessen wird nur der Betrag.",
+      "Kathode auf positivem, Anode auf negativem Potenzial"
+     ],
+     "answer": 3,
+     "answer_label": "D (Kathode auf positivem, Anode auf negativem Potenzial)",
+     "solution": [
+      "Die Elektronen sollen **gebremst** werden. Die negativ geladene Anode stößt sie ab, die positive Kathode zieht sie zurück.",
+      "Die umgekehrte Polung wäre eine Saugspannung; mit ihr misst man den Sättigungsstrom."
+     ]
+    },
+    {
+     "num": 5,
+     "stem": [],
+     "question": "Warum soll bei der Gegenfeldmethode nur die Kathode beleuchtet werden?",
+     "options": [
+      "Sonst lösen sich auch an der Anode Elektronen, die einen Gegenstrom verursachen und die Messung verfälschen.",
+      "Sonst wird die Anode zu heiß.",
+      "Sonst ist das Licht nicht mehr monochromatisch.",
+      "Sonst steigt die Austrittsarbeit der Kathode."
+     ],
+     "answer": 0,
+     "answer_label": "A (Sonst lösen sich auch an der Anode Elektronen, die einen Gegenstrom verursachen und die Messung verfälschen.)",
+     "solution": [
+      "Eine Blende oder die Ringform der Anode verhindert, dass Licht auf die Anode fällt. Fotoelektronen aus der Anode würden zur Kathode fliegen und den Strom bei U_G nicht null werden lassen.",
+      "Die Austrittsarbeit ist eine Materialkonstante und ändert sich durch Beleuchtung nicht."
+     ]
+    },
+    {
+     "num": 6,
+     "stem": [],
+     "question": "Warum muss man bei der Gegenfeldmethode monochromatisches Licht verwenden?",
+     "options": [
+      "Weil weißes Licht keine Photonen enthält",
+      "Weil weißes Licht die Kathode auflädt",
+      "Bei einem Gemisch bestimmt die höchste Frequenz die Grenzspannung; die Messung ließe sich keiner Frequenz eindeutig zuordnen.",
+      "Weil die Fotozelle nur auf eine Farbe reagiert"
+     ],
+     "answer": 2,
+     "answer_label": "C (Bei einem Gemisch bestimmt die höchste Frequenz die Grenzspannung; die Messung ließe sich keiner Frequenz eindeutig zuordnen.)",
+     "solution": [
+      "U_G gehört immer zu den schnellsten Elektronen, also zu den Photonen höchster Frequenz. Für das Diagramm braucht man aber Wertepaare (f, U_G).",
+      "Deshalb nutzt man Filter, ein Gitter oder einzelne Spektrallinien."
+     ]
+    },
+    {
+     "num": 7,
+     "stem": [],
+     "question": "Zwei Kennlinien I(U) derselben Fotozelle: Kurve B erreicht den Strom null bei derselben Gegenspannung wie Kurve A, hat aber den doppelten Sättigungsstrom. Was wurde geändert?",
+     "options": [
+      "Die Wellenlänge wurde halbiert.",
+      "Die Bestrahlungsstärke wurde bei gleicher Farbe verdoppelt.",
+      "Die Kathode wurde gegen ein Metall mit kleinerer Austrittsarbeit getauscht.",
+      "Die Gegenspannung wurde verdoppelt."
+     ],
+     "answer": 1,
+     "answer_label": "B (Die Bestrahlungsstärke wurde bei gleicher Farbe verdoppelt.)",
+     "solution": [
+      "Gleiche Grenzspannung bedeutet gleiche Photonenenergie. Doppelter Sättigungsstrom bedeutet doppelt so viele Photonen und damit doppelt so viele Elektronen pro Sekunde.",
+      "Halbe Wellenlänge oder kleinere Austrittsarbeit würden die Grenzspannung erhöhen."
+     ]
+    },
+    {
+     "num": 8,
+     "stem": [],
+     "question": "Kurve C erreicht den Strom null erst bei einer größeren Gegenspannung als Kurve A (gleiche Fotozelle). Was folgt daraus?",
+     "options": [
+      "Das Licht von C ist heller.",
+      "Das Licht von C hat eine größere Wellenlänge.",
+      "Das Licht von C hat eine kürzere Wellenlänge.",
+      "Bei C treffen weniger Photonen auf."
+     ],
+     "answer": 2,
+     "answer_label": "C (Das Licht von C hat eine kürzere Wellenlänge.)",
+     "solution": [
+      "Größere Grenzspannung bedeutet größere E_kin,max = h · f − W_A, also größere Frequenz und kürzere Wellenlänge.",
+      "Die Helligkeit verändert nur den Sättigungsstrom."
+     ]
+    },
+    {
+     "num": 9,
+     "stem": [],
+     "question": "Eine Fotozelle ohne äußere Spannungsquelle lädt sich bei Bestrahlung auf. Was passiert, wenn man die Bestrahlungsstärke halbiert?",
+     "options": [
+      "Die Spannung erreicht nur den halben Endwert.",
+      "Es baut sich gar keine Spannung mehr auf.",
+      "Die Spannung erreicht den doppelten Endwert.",
+      "Die Spannung erreicht denselben Endwert, nur langsamer."
+     ],
+     "answer": 3,
+     "answer_label": "D (Die Spannung erreicht denselben Endwert, nur langsamer.)",
+     "solution": [
+      "Der Endwert ist erreicht, wenn die schnellsten Elektronen gerade nicht mehr ankommen: e · U = h · f − W_A. Darin steht keine Intensität.",
+      "Halb so viele Photonen pro Sekunde laden die Anode nur langsamer auf."
+     ]
+    },
+    {
+     "num": 10,
+     "stem": [],
+     "question": "Warum steht in der Einstein-Gleichung E_kin,**max**?",
+     "options": [
+      "Elektronen aus tieferen Schichten verlieren auf dem Weg zur Oberfläche zusätzlich Energie; die Gleichung gilt nur für die schnellsten.",
+      "Weil die Photonen unterschiedliche Energien haben",
+      "Weil die Austrittsarbeit für jedes Elektron anders ist",
+      "Weil die Elektronen beim Austritt Energie aus dem Metall aufnehmen"
+     ],
+     "answer": 0,
+     "answer_label": "A (Elektronen aus tieferen Schichten verlieren auf dem Weg zur Oberfläche zusätzlich Energie; die Gleichung gilt nur für die schnellsten.)",
+     "solution": [
+      "Im Läufermodell der Folien ist das das Gedränge: Wer weiter hinten startet, kommt langsamer an.",
+      "Bei monochromatischem Licht haben alle Photonen dieselbe Energie."
+     ]
+    },
+    {
+     "num": 11,
+     "stem": [],
+     "question": "Im f-E_kin-Diagramm liegen die Geraden für Caesium und Kalium. Wie verlaufen sie zueinander?",
+     "options": [
+      "Sie schneiden sich in der Grenzfrequenz.",
+      "Parallel; die Kaliumgerade liegt tiefer, weil Kalium die größere Austrittsarbeit hat.",
+      "Die Kaliumgerade ist steiler, weil Kalium mehr Elektronen hat.",
+      "Sie fallen zusammen, weil h eine Naturkonstante ist."
+     ],
+     "answer": 1,
+     "answer_label": "B (Parallel; die Kaliumgerade liegt tiefer, weil Kalium die größere Austrittsarbeit hat.)",
+     "solution": [
+      "Die Steigung ist für alle Metalle **h**. Nur der Achsenabschnitt −W_A unterscheidet sich: Kalium (2,25 eV) liegt 0,31 eV unter Caesium (1,94 eV).",
+      "Die Grenzfrequenzen sind verschieden, die Geraden schneiden sich nicht."
+     ]
+    },
+    {
+     "num": 12,
+     "stem": [],
+     "question": "Welche Größe beim Atom entspricht der Austrittsarbeit beim Metall?",
+     "options": [
+      "Die Ionisierungsenergie",
+      "Die Bindungsenergie des Kerns",
+      "Die Energie des Grundzustands mal zwei",
+      "Die Compton-Wellenlänge"
+     ],
+     "answer": 0,
+     "answer_label": "A (Die Ionisierungsenergie)",
+     "solution": [
+      "Beide sind die Mindestenergie, um ein Elektron abzulösen. Beim Wasserstoff im Grundzustand sind das 13,6 eV.",
+      "In beiden Fällen gilt: Ein einzelnes Photon muss genug Energie mitbringen."
+     ]
+    },
+    {
+     "num": 13,
+     "stem": [],
+     "question": "Welche Beobachtung kann das Wellenmodell beim Fotoeffekt nicht erklären?",
+     "options": [
+      "Unterhalb einer Grenzfrequenz treten auch bei sehr heller Beleuchtung keine Elektronen aus.",
+      "Mit hellerem Licht wird der Fotostrom größer.",
+      "Licht transportiert Energie.",
+      "Licht kann Metalle erwärmen."
+     ],
+     "answer": 0,
+     "answer_label": "A (Unterhalb einer Grenzfrequenz treten auch bei sehr heller Beleuchtung keine Elektronen aus.)",
+     "solution": [
+      "Im Wellenmodell müsste jede Frequenz bei genügend Intensität oder Bestrahlungsdauer genug Energie liefern.",
+      "Der größere Fotostrom bei hellerem Licht passt zu beiden Modellen."
+     ]
+    },
+    {
+     "num": 14,
+     "stem": [],
+     "question": "Schritt 1 von 5: Wie groß ist die Grenzwellenlänge von Natrium?",
+     "options": [
+      "272 nm",
+      "8,7 · 10⁻¹⁷ nm",
+      "1 088 nm",
+      "544 nm"
+     ],
+     "answer": 3,
+     "answer_label": "D (544 nm)",
+     "solution": [
+      "$λ_{G} = \\frac{h · c}{W_{A}} = \\frac{6,626 · 10^{-34} Js · 3,00 · 10^{8} m/s}{2,28 · 1,602 · 10^{-19} J} = 5,44 · 10^{-7} m$",
+      "272 nm entsteht mit einem überflüssigen Faktor 2 im Nenner, 1 088 nm mit der halben Austrittsarbeit. 8,7 · 10⁻¹⁷ nm entsteht, wenn W_A in eV statt in J eingesetzt wird."
+     ],
+     "passage": {
+      "label": "Aufgabe J · Aufgaben 14 bis 18",
+      "title": "Natrium als Kathode",
+      "paras": [
+       "Natrium hat die Austrittsarbeit W_A = 2,28 eV. Die Kathode wird mit Licht verschiedener Wellenlängen bestrahlt.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C, m_e = 9,11 · 10⁻³¹ kg."
+      ]
+     }
+    },
+    {
+     "num": 15,
+     "stem": [],
+     "question": "Schritt 2 von 5: Löst grünes Licht von 530 nm Elektronen aus?",
+     "options": [
+      "Ja, knapp, weil 530 nm kleiner als die Grenzwellenlänge ist",
+      "Nein, weil 530 nm kleiner als die Grenzwellenlänge ist",
+      "Nur bei genügend großer Helligkeit",
+      "Nein, weil grünes Licht nie einen Fotoeffekt auslöst"
+     ],
+     "answer": 0,
+     "answer_label": "A (Ja, knapp, weil 530 nm kleiner als die Grenzwellenlänge ist)",
+     "solution": [
+      "Kleinere Wellenlänge bedeutet größere Photonenenergie: 530 nm entsprechen 2,34 eV > 2,28 eV.",
+      "Die Helligkeit entscheidet nicht darüber, ob Elektronen austreten."
+     ],
+     "passage": {
+      "label": "Aufgabe J · Aufgaben 14 bis 18",
+      "title": "Natrium als Kathode",
+      "paras": [
+       "Natrium hat die Austrittsarbeit W_A = 2,28 eV. Die Kathode wird mit Licht verschiedener Wellenlängen bestrahlt.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C, m_e = 9,11 · 10⁻³¹ kg."
+      ]
+     }
+    },
+    {
+     "num": 16,
+     "stem": [],
+     "question": "Schritt 3 von 5: Welche Energie hat ein Photon von 400 nm?",
+     "options": [
+      "0,82 eV",
+      "4,97 eV",
+      "3,10 eV",
+      "1,55 eV"
+     ],
+     "answer": 2,
+     "answer_label": "C (3,10 eV)",
+     "solution": [
+      "E = h · c / λ = 4,97 · 10⁻¹⁹ J = 3,10 eV.",
+      "4,97 ist der Zahlenwert in 10⁻¹⁹ J, nicht in eV. 0,82 eV wäre schon E_kin,max. 1,55 eV entspricht 800 nm."
+     ],
+     "passage": {
+      "label": "Aufgabe J · Aufgaben 14 bis 18",
+      "title": "Natrium als Kathode",
+      "paras": [
+       "Natrium hat die Austrittsarbeit W_A = 2,28 eV. Die Kathode wird mit Licht verschiedener Wellenlängen bestrahlt.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C, m_e = 9,11 · 10⁻³¹ kg."
+      ]
+     }
+    },
+    {
+     "num": 17,
+     "stem": [],
+     "question": "Schritt 4 von 5: Wie groß ist E_kin,max der Elektronen bei 400 nm?",
+     "options": [
+      "5,38 eV = 8,6 · 10⁻¹⁹ J",
+      "3,10 eV = 4,97 · 10⁻¹⁹ J",
+      "0,82 J",
+      "0,82 eV = 1,32 · 10⁻¹⁹ J"
+     ],
+     "answer": 3,
+     "answer_label": "D (0,82 eV = 1,32 · 10⁻¹⁹ J)",
+     "solution": [
+      "E_kin,max = 3,10 eV − 2,28 eV = 0,82 eV; mal 1,602 · 10⁻¹⁹ J/eV ergibt 1,32 · 10⁻¹⁹ J.",
+      "5,38 eV addiert W_A, 3,10 eV vergisst W_A."
+     ],
+     "passage": {
+      "label": "Aufgabe J · Aufgaben 14 bis 18",
+      "title": "Natrium als Kathode",
+      "paras": [
+       "Natrium hat die Austrittsarbeit W_A = 2,28 eV. Die Kathode wird mit Licht verschiedener Wellenlängen bestrahlt.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C, m_e = 9,11 · 10⁻³¹ kg."
+      ]
+     }
+    },
+    {
+     "num": 18,
+     "stem": [],
+     "question": "Schritt 5 von 5: Wie schnell sind die schnellsten Elektronen, und welche Gegenspannung stoppt sie?",
+     "options": [
+      "v = 2,9 · 10¹¹ m/s; U_G = 0,82 V",
+      "v = 5,4 · 10⁵ m/s; U_G = 0,82 V",
+      "v = 3,8 · 10⁵ m/s; U_G = 1,64 V",
+      "v = 5,4 · 10⁵ m/s; U_G = 3,10 V"
+     ],
+     "answer": 1,
+     "answer_label": "B (v = 5,4 · 10⁵ m/s; U_G = 0,82 V)",
+     "solution": [
+      "$v = \\sqrt{\\frac{2 · E_{kin}}{m_{e}}} = \\sqrt{\\frac{2 · 1,32 · 10^{-19} J}{9,11 · 10^{-31} kg}} = 5,4 · 10^{5} m/s$. U_G = E_kin/e = 0,82 V.",
+      "2,9 · 10¹¹ entsteht ohne Wurzel, 3,8 · 10⁵ ohne den Faktor 2. 3,10 V wäre die Photonenenergie ohne Abzug von W_A."
+     ],
+     "passage": {
+      "label": "Aufgabe J · Aufgaben 14 bis 18",
+      "title": "Natrium als Kathode",
+      "paras": [
+       "Natrium hat die Austrittsarbeit W_A = 2,28 eV. Die Kathode wird mit Licht verschiedener Wellenlängen bestrahlt.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C, m_e = 9,11 · 10⁻³¹ kg."
+      ]
+     }
+    },
+    {
+     "num": 19,
+     "stem": [],
+     "question": "Rotes Wasserstofflicht (656 nm, 1,89 eV pro Photon) fällt auf Caesium (W_A = 1,94 eV). Was geschieht, wenn man eine zehnmal hellere Lampe nimmt?",
+     "options": [
+      "Jetzt treten Elektronen aus, weil zehn Photonen zusammen genug Energie haben.",
+      "Weiterhin treten keine Elektronen aus.",
+      "Es treten Elektronen aus, aber erst nach einer Sammelzeit.",
+      "Die Austrittsarbeit sinkt, und Elektronen treten aus."
+     ],
+     "answer": 1,
+     "answer_label": "B (Weiterhin treten keine Elektronen aus.)",
+     "solution": [
+      "Jedes Photon hat nur 1,89 eV < 1,94 eV. Ein Elektron nimmt immer nur ein Photon auf; mehr Photonen bedeuten nur mehr erfolglose Versuche.",
+      "Die Sammelzeit ist die Vorstellung des Wellenmodells, die der Versuch widerlegt."
+     ]
+    },
+    {
+     "num": 20,
+     "stem": [],
+     "question": "Licht mit 15 µW fällt auf 1 cm² Caesium. Ein Atom fängt etwa 3 · 10⁻²⁰ m² Fläche ab. Was liefert die Abschätzung im Wellenmodell?",
+     "options": [
+      "Ein Atom bekommt die nötige Energie in Nanosekunden, das passt zur Beobachtung.",
+      "Ein Atom könnte nie genug Energie sammeln.",
+      "Ein Atom müsste rund eine Minute Energie sammeln, beobachtet wird aber ein sofortiger Einsatz.",
+      "Die Rechnung bestätigt das Wellenmodell."
+     ],
+     "answer": 2,
+     "answer_label": "C (Ein Atom müsste rund eine Minute Energie sammeln, beobachtet wird aber ein sofortiger Einsatz.)",
+     "solution": [
+      "P_Atom = 15 µW · 3 · 10⁻²⁰ m² / 10⁻⁴ m² ≈ 4,7 · 10⁻²¹ W; t = W_A/P ≈ 3,1 · 10⁻¹⁹ J / 4,7 · 10⁻²¹ W ≈ 66 s.",
+      "Diese Rechnung (Abitur Bayern 2008) ist ein starkes Argument gegen das Wellenmodell."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Test 7 · Fotoeffekt rechnen: Messreihen, Fotostrom, Rechenketten",
+   "level": "Schwerpunkt Fotoeffekt",
+   "minutes": 30,
+   "intro": null,
+   "items": [
+    {
+     "num": 1,
+     "stem": [],
+     "question": "Schritt 1 von 6: Welche Frequenz hat die Linie bei 365 nm?",
+     "options": [
+      "8,22 · 10⁵ Hz",
+      "1,22 · 10⁻¹⁵ Hz",
+      "1,10 · 10¹¹ Hz",
+      "8,22 · 10¹⁴ Hz"
+     ],
+     "answer": 3,
+     "answer_label": "D (8,22 · 10¹⁴ Hz)",
+     "solution": [
+      "f = c/λ = 3,00 · 10⁸ m/s / 365 · 10⁻⁹ m = 8,22 · 10¹⁴ Hz.",
+      "8,22 · 10⁵ Hz entsteht mit λ in nm, 1,22 · 10⁻¹⁵ ist λ/c, 1,10 · 10¹¹ ist c · λ mit λ in nm."
+     ],
+     "passage": {
+      "label": "Aufgabe K · Aufgaben 1 bis 6",
+      "title": "Quecksilberlinien und Planck-Konstante",
+      "paras": [
+       "Eine Fotozelle wird mit vier Linien einer Quecksilberdampflampe bestrahlt. Gemessen werden die Grenzspannungen:",
+       "365 nm: 1,40 V · 405 nm: 1,06 V · 436 nm: 0,85 V · 546 nm: 0,27 V",
+       "Konstanten: c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 2,
+     "stem": [],
+     "question": "Schritt 2 von 6: Welche maximale kinetische Energie gehört zu 1,40 V?",
+     "options": [
+      "1,40 J",
+      "1,40 eV = 8,7 · 10¹⁸ J",
+      "1,40 eV = 2,24 · 10⁻¹⁹ J",
+      "2,80 eV = 4,49 · 10⁻¹⁹ J"
+     ],
+     "answer": 2,
+     "answer_label": "C (1,40 eV = 2,24 · 10⁻¹⁹ J)",
+     "solution": [
+      "E_kin,max = e · U_G. In eV ist der Zahlenwert gleich, in Joule: 1,40 · 1,602 · 10⁻¹⁹ J.",
+      "8,7 · 10¹⁸ entsteht durch Teilen statt Multiplizieren."
+     ],
+     "passage": {
+      "label": "Aufgabe K · Aufgaben 1 bis 6",
+      "title": "Quecksilberlinien und Planck-Konstante",
+      "paras": [
+       "Eine Fotozelle wird mit vier Linien einer Quecksilberdampflampe bestrahlt. Gemessen werden die Grenzspannungen:",
+       "365 nm: 1,40 V · 405 nm: 1,06 V · 436 nm: 0,85 V · 546 nm: 0,27 V",
+       "Konstanten: c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 3,
+     "stem": [],
+     "question": "Schritt 3 von 6: Welche Steigung ergibt sich aus den Punkten 365 nm (8,22 · 10¹⁴ Hz; 1,40 eV) und 546 nm (5,49 · 10¹⁴ Hz; 0,27 eV)?",
+     "options": [
+      "2,4 · 10¹⁴ eVs",
+      "1,7 · 10⁻¹⁵ eVs",
+      "4,1 · 10⁻¹⁵ eVs",
+      "2,4 · 10⁻¹⁵ eVs"
+     ],
+     "answer": 2,
+     "answer_label": "C (4,1 · 10⁻¹⁵ eVs)",
+     "solution": [
+      "$m = \\frac{ΔE}{Δf} = \\frac{1,13 eV}{2,73 · 10^{14} Hz} = 4,1 · 10^{-15} eVs$",
+      "2,4 · 10¹⁴ ist Δf/ΔE. 1,7 · 10⁻¹⁵ teilt nur 1,40 eV durch 8,22 · 10¹⁴ Hz (Ursprungsgerade, W_A vergessen)."
+     ],
+     "passage": {
+      "label": "Aufgabe K · Aufgaben 1 bis 6",
+      "title": "Quecksilberlinien und Planck-Konstante",
+      "paras": [
+       "Eine Fotozelle wird mit vier Linien einer Quecksilberdampflampe bestrahlt. Gemessen werden die Grenzspannungen:",
+       "365 nm: 1,40 V · 405 nm: 1,06 V · 436 nm: 0,85 V · 546 nm: 0,27 V",
+       "Konstanten: c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 4,
+     "stem": [],
+     "question": "Schritt 4 von 6: Welcher Wert für h folgt daraus in Js?",
+     "options": [
+      "6,6 · 10⁻³⁴ Js",
+      "4,1 · 10⁻¹⁵ Js",
+      "2,6 · 10⁴ Js",
+      "6,6 · 10⁻¹⁹ Js"
+     ],
+     "answer": 0,
+     "answer_label": "A (6,6 · 10⁻³⁴ Js)",
+     "solution": [
+      "Umrechnen von eV in J: 4,14 · 10⁻¹⁵ · 1,602 · 10⁻¹⁹ Js = 6,6 · 10⁻³⁴ Js. Abweichung vom Literaturwert unter 1 %.",
+      "4,1 · 10⁻¹⁵ Js ist die richtige Zahl mit falscher Einheit. 2,6 · 10⁴ entsteht durch Teilen statt Multiplizieren."
+     ],
+     "passage": {
+      "label": "Aufgabe K · Aufgaben 1 bis 6",
+      "title": "Quecksilberlinien und Planck-Konstante",
+      "paras": [
+       "Eine Fotozelle wird mit vier Linien einer Quecksilberdampflampe bestrahlt. Gemessen werden die Grenzspannungen:",
+       "365 nm: 1,40 V · 405 nm: 1,06 V · 436 nm: 0,85 V · 546 nm: 0,27 V",
+       "Konstanten: c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 5,
+     "stem": [],
+     "question": "Schritt 5 von 6: Wie groß ist die Austrittsarbeit? (E_kin bei 365 nm: 1,40 eV; h · f = 3,40 eV)",
+     "options": [
+      "etwa 4,8 eV",
+      "etwa 1,4 eV",
+      "etwa 3,4 eV",
+      "etwa 2,0 eV"
+     ],
+     "answer": 3,
+     "answer_label": "D (etwa 2,0 eV)",
+     "solution": [
+      "W_A = h · f − E_kin,max = 3,40 eV − 1,40 eV = 2,0 eV. Grafisch: verlängerte Gerade schneidet die E-Achse bei −2,0 eV.",
+      "4,8 eV addiert, 1,4 eV und 3,4 eV sind jeweils nur einer der beiden Summanden."
+     ],
+     "passage": {
+      "label": "Aufgabe K · Aufgaben 1 bis 6",
+      "title": "Quecksilberlinien und Planck-Konstante",
+      "paras": [
+       "Eine Fotozelle wird mit vier Linien einer Quecksilberdampflampe bestrahlt. Gemessen werden die Grenzspannungen:",
+       "365 nm: 1,40 V · 405 nm: 1,06 V · 436 nm: 0,85 V · 546 nm: 0,27 V",
+       "Konstanten: c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 6,
+     "stem": [],
+     "question": "Schritt 6 von 6: Bis zu welcher Wellenlänge spricht die Zelle an?",
+     "options": [
+      "bis etwa 365 nm",
+      "bis etwa 620 nm (f_G ≈ 4,8 · 10¹⁴ Hz)",
+      "bis etwa 546 nm, weil das der längste Messwert ist",
+      "bis etwa 1 240 nm"
+     ],
+     "answer": 1,
+     "answer_label": "B (bis etwa 620 nm (f_G ≈ 4,8 · 10¹⁴ Hz))",
+     "solution": [
+      "f_G = W_A/h = 2,0 eV / 4,14 · 10⁻¹⁵ eVs = 4,8 · 10¹⁴ Hz; λ_G = c/f_G ≈ 620 nm (orange).",
+      "Bei 546 nm ist E_kin noch 0,27 eV, die Grenze liegt also bei größerer Wellenlänge. 1 240 nm gehört zu 1,0 eV."
+     ],
+     "passage": {
+      "label": "Aufgabe K · Aufgaben 1 bis 6",
+      "title": "Quecksilberlinien und Planck-Konstante",
+      "paras": [
+       "Eine Fotozelle wird mit vier Linien einer Quecksilberdampflampe bestrahlt. Gemessen werden die Grenzspannungen:",
+       "365 nm: 1,40 V · 405 nm: 1,06 V · 436 nm: 0,85 V · 546 nm: 0,27 V",
+       "Konstanten: c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 7,
+     "stem": [],
+     "question": "Schritt 1 von 4: Welche Energie hat ein Photon des Laserpointers?",
+     "options": [
+      "4,91 · 10⁻¹⁹ J = 3,06 eV",
+      "2,68 · 10⁻⁴⁰ J",
+      "1,64 · 10⁻²⁷ J",
+      "4,91 · 10⁻²⁸ J"
+     ],
+     "answer": 0,
+     "answer_label": "A (4,91 · 10⁻¹⁹ J = 3,06 eV)",
+     "solution": [
+      "E = h · c/λ = 6,626 · 10⁻³⁴ · 3,00 · 10⁸ / 405 · 10⁻⁹ J = 4,91 · 10⁻¹⁹ J.",
+      "2,68 · 10⁻⁴⁰ ist h · λ, 1,64 · 10⁻²⁷ ist der Impuls h/λ, 4,91 · 10⁻²⁸ folgt aus λ in nm."
+     ],
+     "passage": {
+      "label": "Aufgabe L · Aufgaben 7 bis 10",
+      "title": "Laserpointer auf Caesium",
+      "paras": [
+       "Ein violetter Laserpointer (λ = 405 nm, P = 1,0 mW) beleuchtet eine Caesium-Kathode. 2,0 % der Photonen lösen ein Elektron aus.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 8,
+     "stem": [],
+     "question": "Schritt 2 von 4: Wie viele Photonen sendet der Laser pro Sekunde aus?",
+     "options": [
+      "2,0 · 10¹⁸",
+      "4,9 · 10⁻²²",
+      "2,0 · 10¹⁵",
+      "4,1 · 10¹³"
+     ],
+     "answer": 2,
+     "answer_label": "C (2,0 · 10¹⁵)",
+     "solution": [
+      "N = P/E = 1,0 · 10⁻³ W / 4,91 · 10⁻¹⁹ J = 2,0 · 10¹⁵ s⁻¹.",
+      "2,0 · 10¹⁸ rechnet mit 1,0 W. 4,1 · 10¹³ ist schon die Zahl der Elektronen."
+     ],
+     "passage": {
+      "label": "Aufgabe L · Aufgaben 7 bis 10",
+      "title": "Laserpointer auf Caesium",
+      "paras": [
+       "Ein violetter Laserpointer (λ = 405 nm, P = 1,0 mW) beleuchtet eine Caesium-Kathode. 2,0 % der Photonen lösen ein Elektron aus.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 9,
+     "stem": [],
+     "question": "Schritt 3 von 4: Wie viele Elektronen werden pro Sekunde ausgelöst?",
+     "options": [
+      "4,1 · 10¹⁵",
+      "2,0 · 10¹³",
+      "1,0 · 10¹⁷",
+      "4,1 · 10¹³"
+     ],
+     "answer": 3,
+     "answer_label": "D (4,1 · 10¹³)",
+     "solution": [
+      "2,0 % = 0,020: N_e = 0,020 · 2,04 · 10¹⁵ s⁻¹ = 4,1 · 10¹³ s⁻¹.",
+      "4,1 · 10¹⁵ rechnet mit 2 statt 0,02, 1,0 · 10¹⁷ teilt durch 0,02."
+     ],
+     "passage": {
+      "label": "Aufgabe L · Aufgaben 7 bis 10",
+      "title": "Laserpointer auf Caesium",
+      "paras": [
+       "Ein violetter Laserpointer (λ = 405 nm, P = 1,0 mW) beleuchtet eine Caesium-Kathode. 2,0 % der Photonen lösen ein Elektron aus.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 10,
+     "stem": [],
+     "question": "Schritt 4 von 4: Wie groß ist der Sättigungsstrom?",
+     "options": [
+      "6,5 mA",
+      "6,5 µA",
+      "2,6 · 10³² A",
+      "0,33 mA"
+     ],
+     "answer": 1,
+     "answer_label": "B (6,5 µA)",
+     "solution": [
+      "I = N_e · e = 4,1 · 10¹³ s⁻¹ · 1,602 · 10⁻¹⁹ C = 6,5 · 10⁻⁶ A.",
+      "2,6 · 10³² A teilt durch e. 0,33 mA würde gelten, wenn jedes Photon ein Elektron auslöste."
+     ],
+     "passage": {
+      "label": "Aufgabe L · Aufgaben 7 bis 10",
+      "title": "Laserpointer auf Caesium",
+      "paras": [
+       "Ein violetter Laserpointer (λ = 405 nm, P = 1,0 mW) beleuchtet eine Caesium-Kathode. 2,0 % der Photonen lösen ein Elektron aus.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 11,
+     "stem": [],
+     "question": "Schritt 1 von 3: Welche Formel für λ ergibt sich aus der Energiebilanz?",
+     "options": [
+      "λ = h · c / (e · U − W_A)",
+      "λ = (e · U + W_A) / (h · c)",
+      "λ = h · c · (e · U + W_A)",
+      "λ = h · c / (e · U + W_A)"
+     ],
+     "answer": 3,
+     "answer_label": "D (λ = h · c / (e · U + W_A))",
+     "solution": [
+      "e · U = h · c/λ − W_A, also h · c/λ = e · U + W_A und damit $λ = \\frac{h · c}{e · U + W_{A}}$.",
+      "Das Minuszeichen entsteht, wenn W_A auf der falschen Seite landet."
+     ],
+     "passage": {
+      "label": "Aufgabe M · Aufgaben 11 bis 13",
+      "title": "Wellenlänge aus der Spannung (Abitur Bayern 2008)",
+      "paras": [
+       "Eine Caesium-Kathode (W_A = 1,94 eV) wird mit einfarbigem Licht bestrahlt. Die Fotozelle lädt sich auf U = 1,0 V auf.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 12,
+     "stem": [],
+     "question": "Schritt 2 von 3: Welche Wellenlänge hat das Licht?",
+     "options": [
+      "422 nm",
+      "1 320 nm",
+      "639 nm",
+      "2,37 · 10⁶ nm"
+     ],
+     "answer": 0,
+     "answer_label": "A (422 nm)",
+     "solution": [
+      "e · U + W_A = 1,0 eV + 1,94 eV = 2,94 eV = 4,71 · 10⁻¹⁹ J. λ = 1,99 · 10⁻²⁵ Jm / 4,71 · 10⁻¹⁹ J = 4,22 · 10⁻⁷ m.",
+      "1 320 nm folgt aus der Differenz 0,94 eV, 639 nm nur aus 1,94 eV. Der riesige Wert ist der Kehrwert."
+     ],
+     "passage": {
+      "label": "Aufgabe M · Aufgaben 11 bis 13",
+      "title": "Wellenlänge aus der Spannung (Abitur Bayern 2008)",
+      "paras": [
+       "Eine Caesium-Kathode (W_A = 1,94 eV) wird mit einfarbigem Licht bestrahlt. Die Fotozelle lädt sich auf U = 1,0 V auf.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 13,
+     "stem": [],
+     "question": "Schritt 3 von 3: Welche Farbe hat das Licht?",
+     "options": [
+      "Violett",
+      "Rot",
+      "Grün",
+      "Infrarot, unsichtbar"
+     ],
+     "answer": 0,
+     "answer_label": "A (Violett)",
+     "solution": [
+      "422 nm liegt am kurzwelligen Ende des sichtbaren Spektrums (380 bis 450 nm violett).",
+      "Rot läge bei 650 bis 780 nm."
+     ],
+     "passage": {
+      "label": "Aufgabe M · Aufgaben 11 bis 13",
+      "title": "Wellenlänge aus der Spannung (Abitur Bayern 2008)",
+      "paras": [
+       "Eine Caesium-Kathode (W_A = 1,94 eV) wird mit einfarbigem Licht bestrahlt. Die Fotozelle lädt sich auf U = 1,0 V auf.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 14,
+     "stem": [],
+     "question": "Schritt 1 von 3: Welche Energie hat ein Photon von 460 nm?",
+     "options": [
+      "3,24 · 10⁻¹⁹ J",
+      "4,32 · 10⁻¹⁹ J",
+      "1,08 · 10⁻¹⁹ J",
+      "3,05 · 10⁻⁴⁰ J"
+     ],
+     "answer": 1,
+     "answer_label": "B (4,32 · 10⁻¹⁹ J)",
+     "solution": [
+      "E = h · c/λ = 1,99 · 10⁻²⁵ Jm / 460 · 10⁻⁹ m = 4,32 · 10⁻¹⁹ J (2,70 eV).",
+      "3,24 · 10⁻¹⁹ J ist W_A, 1,08 · 10⁻¹⁹ J bereits E_kin, 3,05 · 10⁻⁴⁰ ist h · λ."
+     ],
+     "passage": {
+      "label": "Aufgabe N · Aufgaben 14 bis 16",
+      "title": "Blaues Licht (Aufgabenblatt, Aufgabe 3)",
+      "paras": [
+       "Licht der Wellenlänge 460 nm fällt auf ein Metall mit W_A = 3,24 · 10⁻¹⁹ J.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, m_e = 9,11 · 10⁻³¹ kg, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 15,
+     "stem": [],
+     "question": "Schritt 2 von 3: Wie groß ist E_kin,max?",
+     "options": [
+      "7,56 · 10⁻¹⁹ J = 4,72 eV",
+      "1,08 · 10⁻¹⁹ J = 0,67 eV",
+      "4,32 · 10⁻¹⁹ J = 2,70 eV",
+      "1,08 · 10⁻¹⁹ eV"
+     ],
+     "answer": 1,
+     "answer_label": "B (1,08 · 10⁻¹⁹ J = 0,67 eV)",
+     "solution": [
+      "E_kin,max = 4,32 · 10⁻¹⁹ J − 3,24 · 10⁻¹⁹ J = 1,08 · 10⁻¹⁹ J; geteilt durch e: 0,67 eV.",
+      "7,56 · 10⁻¹⁹ J addiert W_A. 1,08 · 10⁻¹⁹ eV verwechselt die Einheit."
+     ],
+     "passage": {
+      "label": "Aufgabe N · Aufgaben 14 bis 16",
+      "title": "Blaues Licht (Aufgabenblatt, Aufgabe 3)",
+      "paras": [
+       "Licht der Wellenlänge 460 nm fällt auf ein Metall mit W_A = 3,24 · 10⁻¹⁹ J.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, m_e = 9,11 · 10⁻³¹ kg, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 16,
+     "stem": [],
+     "question": "Schritt 3 von 3: Wie schnell sind die schnellsten Elektronen?",
+     "options": [
+      "2,4 · 10¹¹ m/s",
+      "4,9 · 10⁵ m/s",
+      "3,4 · 10⁵ m/s",
+      "9,7 · 10⁵ m/s"
+     ],
+     "answer": 1,
+     "answer_label": "B (4,9 · 10⁵ m/s)",
+     "solution": [
+      "$v = \\sqrt{\\frac{2 · 1,08 · 10^{-19} J}{9,11 · 10^{-31} kg}} = 4,9 · 10^{5} m/s$",
+      "2,4 · 10¹¹ m/s ist das Quadrat (Wurzel vergessen), 3,4 · 10⁵ m/s vergisst die 2, 9,7 · 10⁵ m/s rechnet mit der Photonenenergie."
+     ],
+     "passage": {
+      "label": "Aufgabe N · Aufgaben 14 bis 16",
+      "title": "Blaues Licht (Aufgabenblatt, Aufgabe 3)",
+      "paras": [
+       "Licht der Wellenlänge 460 nm fällt auf ein Metall mit W_A = 3,24 · 10⁻¹⁹ J.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, m_e = 9,11 · 10⁻³¹ kg, e = 1,602 · 10⁻¹⁹ C."
+      ]
+     }
+    },
+    {
+     "num": 17,
+     "stem": [],
+     "question": "Halbiert man in Aufgabe N die Bestrahlungsstärke, welche Spannung baut die Fotozelle dann höchstens auf?",
+     "options": [
+      "0,34 V",
+      "1,34 V",
+      "0 V",
+      "Wieder 0,67 V, nur langsamer"
+     ],
+     "answer": 3,
+     "answer_label": "D (Wieder 0,67 V, nur langsamer)",
+     "solution": [
+      "Die Spannung hängt nur von E_kin,max = h · f − W_A ab. Halb so viele Photonen ändern die Energie je Photon nicht.",
+      "0,34 V wäre die Vorstellung des Wellenmodells: halbe Intensität, halbe Energie."
+     ]
+    },
+    {
+     "num": 18,
+     "stem": [],
+     "question": "Eine Kaliumzelle erhält 5,0 mW Licht von 434 nm (4,58 · 10⁻¹⁹ J pro Photon) und liefert 0,21 µA. Wie viele Photonen kommen auf ein ausgelöstes Elektron?",
+     "options": [
+      "etwa 0,00012",
+      "etwa 83",
+      "etwa 8 300",
+      "etwa 1"
+     ],
+     "answer": 2,
+     "answer_label": "C (etwa 8 300)",
+     "solution": [
+      "N_Ph = 5,0 · 10⁻³ W / 4,58 · 10⁻¹⁹ J = 1,09 · 10¹⁶ s⁻¹; N_e = 2,1 · 10⁻⁷ A / 1,602 · 10⁻¹⁹ C = 1,31 · 10¹² s⁻¹; Verhältnis ≈ 8 300.",
+      "0,00012 ist der Kehrwert. Nur ein kleiner Teil der Photonen löst tatsächlich ein Elektron aus."
+     ]
+    },
+    {
+     "num": 19,
+     "stem": [],
+     "question": "Eine Lampe sendet weißes Licht (400 bis 800 nm) mit 10¹² Photonen pro Mikrosekunde aus. Welche Leistung hat sie ungefähr?",
+     "options": [
+      "etwa 0,3 µW",
+      "etwa 3 · 10⁵ W",
+      "etwa 0,3 W",
+      "etwa 3 · 10⁻⁷ W"
+     ],
+     "answer": 2,
+     "answer_label": "C (etwa 0,3 W)",
+     "solution": [
+      "10¹² Photonen pro µs sind 10¹⁸ pro Sekunde. Mit 600 nm als Mittelwert: E = 3,3 · 10⁻¹⁹ J. P = 10¹⁸ s⁻¹ · 3,3 · 10⁻¹⁹ J ≈ 0,3 W.",
+      "Kleine Werte entstehen, wenn man vergisst, von Mikrosekunden auf Sekunden umzurechnen."
+     ]
+    },
+    {
+     "num": 20,
+     "stem": [],
+     "question": "Eine Messreihe ergibt W_A ≈ 1,04 eV und f_G ≈ 2,5 · 10¹⁴ Hz. Welches Licht kann diese Zelle noch nachweisen?",
+     "options": [
+      "Auch Infrarot bis etwa 1,2 µm",
+      "Nur Ultraviolett unterhalb 290 nm",
+      "Nur sichtbares Licht unterhalb 500 nm",
+      "Nur Licht oberhalb 2,5 µm"
+     ],
+     "answer": 0,
+     "answer_label": "A (Auch Infrarot bis etwa 1,2 µm)",
+     "solution": [
+      "λ_G = c/f_G = 3,00 · 10⁸ m/s / 2,5 · 10¹⁴ Hz ≈ 1,2 · 10⁻⁶ m. Alles mit kürzerer Wellenlänge löst Elektronen aus, also das ganze sichtbare Licht und nahes Infrarot.",
+      "Größere Wellenlängen als λ_G wirken gerade nicht."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Test 8 · Probeklausur: Fotoeffekt, Photonenimpuls, Compton, Atommodelle",
+   "level": "Klausurniveau",
+   "minutes": 30,
+   "intro": null,
+   "items": [
+    {
+     "num": 1,
+     "stem": [],
+     "question": "Wie groß ist der Impuls eines Photons von 500 nm?",
+     "options": [
+      "3,3 · 10⁻⁴⁰ kg·m/s",
+      "4,0 · 10⁻¹⁹ kg·m/s",
+      "1,3 · 10⁻²⁷ kg·m/s",
+      "7,5 · 10²⁶ kg·m/s"
+     ],
+     "answer": 2,
+     "answer_label": "C (1,3 · 10⁻²⁷ kg·m/s)",
+     "solution": [
+      "p = h/λ = 6,626 · 10⁻³⁴ Js / 5,00 · 10⁻⁷ m = 1,3 · 10⁻²⁷ kg·m/s.",
+      "3,3 · 10⁻⁴⁰ ist h · λ, 4,0 · 10⁻¹⁹ ist die Energie in J, 7,5 · 10²⁶ ist λ/h."
+     ]
+    },
+    {
+     "num": 2,
+     "stem": [],
+     "question": "Welche Masse lässt sich einem Photon von 500 nm zuordnen?",
+     "options": [
+      "9,11 · 10⁻³¹ kg",
+      "1,3 · 10⁻²⁷ kg",
+      "4,4 · 10⁻³⁶ kg",
+      "0 kg, deshalb hat es keinen Impuls"
+     ],
+     "answer": 2,
+     "answer_label": "C (4,4 · 10⁻³⁶ kg)",
+     "solution": [
+      "m = h/(c · λ) = 6,626 · 10⁻³⁴ / (3,00 · 10⁸ · 5,00 · 10⁻⁷) kg = 4,4 · 10⁻³⁶ kg, rund 200 000-mal weniger als ein Elektron.",
+      "Die **Ruhemasse** ist null; der Impuls ist trotzdem vorhanden. 1,3 · 10⁻²⁷ ist der Impuls, keine Masse."
+     ]
+    },
+    {
+     "num": 3,
+     "stem": [],
+     "question": "Warum kann ein freies, ruhendes Elektron ein Photon von 500 nm nicht vollständig absorbieren?",
+     "options": [
+      "Weil das Photon keinen Impuls hat",
+      "Energie- und Impulssatz lassen sich nicht gleichzeitig erfüllen; das Elektron hätte einen etwa 640-mal größeren Impuls als das Photon.",
+      "Weil das Elektron negativ geladen ist",
+      "Weil die Photonenenergie kleiner als 13,6 eV ist"
+     ],
+     "answer": 1,
+     "answer_label": "B (Energie- und Impulssatz lassen sich nicht gleichzeitig erfüllen; das Elektron hätte einen etwa 640-mal größeren Impuls als das Photon.)",
+     "solution": [
+      "Mit der ganzen Photonenenergie (2,48 eV) hätte das Elektron v = 9,3 · 10⁵ m/s und p = 8,5 · 10⁻²⁵ kg·m/s. Das Photon bringt nur 1,3 · 10⁻²⁷ kg·m/s mit.",
+      "Beim Fotoeffekt nimmt das Metallgitter den überschüssigen Impuls auf. Ein freies Elektron kann das Photon nur streuen: Compton-Effekt."
+     ]
+    },
+    {
+     "num": 4,
+     "stem": [],
+     "question": "Was unterscheidet den Compton-Effekt vom Fotoeffekt?",
+     "options": [
+      "Beim Compton-Effekt wird das Photon gestreut und behält einen Teil seiner Energie; beim Fotoeffekt wird es vernichtet.",
+      "Beim Compton-Effekt wird das Photon vernichtet; beim Fotoeffekt wird es gestreut.",
+      "Beim Compton-Effekt treten keine Elektronen auf.",
+      "Der Compton-Effekt tritt nur bei sichtbarem Licht auf."
+     ],
+     "answer": 0,
+     "answer_label": "A (Beim Compton-Effekt wird das Photon gestreut und behält einen Teil seiner Energie; beim Fotoeffekt wird es vernichtet.)",
+     "solution": [
+      "Fotoeffekt: Photon gibt alles an ein **gebundenes** Elektron ab. Compton: elastischer Stoß mit einem quasi **freien** Elektron, das Photon fliegt mit größerer Wellenlänge weiter.",
+      "Der Compton-Effekt ist nur bei Röntgen- und Gammastrahlung merklich."
+     ]
+    },
+    {
+     "num": 5,
+     "stem": [],
+     "question": "Schritt 1 von 3: Welche Wellenlänge hat die gestreute Strahlung?",
+     "options": [
+      "7,6 pm",
+      "12,4 pm",
+      "10,0 pm",
+      "14,9 pm"
+     ],
+     "answer": 1,
+     "answer_label": "B (12,4 pm)",
+     "solution": [
+      "Δλ = λ_C · (1 − cos 90°) = 2,43 pm · 1 = 2,43 pm; λ' = 10,0 pm + 2,43 pm = 12,4 pm.",
+      "7,6 pm zieht Δλ ab, 14,9 pm rechnet mit 2 λ_C (das gilt nur für 180°)."
+     ],
+     "passage": {
+      "label": "Aufgabe O · Aufgaben 5 bis 7",
+      "title": "Gammaquant am Elektron",
+      "paras": [
+       "Gammastrahlung mit λ = 10,0 pm wird an freien, ruhenden Elektronen unter θ = 90° gestreut.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, λ_C = 2,43 pm, 1 eV = 1,602 · 10⁻¹⁹ J."
+      ]
+     }
+    },
+    {
+     "num": 6,
+     "stem": [],
+     "question": "Schritt 2 von 3: Welche Energie hat das einfallende Quant?",
+     "options": [
+      "124 eV",
+      "124 keV",
+      "1,99 · 10⁻¹⁴ keV",
+      "511 keV"
+     ],
+     "answer": 1,
+     "answer_label": "B (124 keV)",
+     "solution": [
+      "E = h · c/λ = 1,99 · 10⁻²⁵ Jm / 1,00 · 10⁻¹¹ m = 1,99 · 10⁻¹⁴ J = 1,24 · 10⁵ eV = 124 keV.",
+      "1,99 · 10⁻¹⁴ ist der Wert in J, nicht in keV. 511 keV ist die Ruheenergie des Elektrons."
+     ],
+     "passage": {
+      "label": "Aufgabe O · Aufgaben 5 bis 7",
+      "title": "Gammaquant am Elektron",
+      "paras": [
+       "Gammastrahlung mit λ = 10,0 pm wird an freien, ruhenden Elektronen unter θ = 90° gestreut.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, λ_C = 2,43 pm, 1 eV = 1,602 · 10⁻¹⁹ J."
+      ]
+     }
+    },
+    {
+     "num": 7,
+     "stem": [],
+     "question": "Schritt 3 von 3: Welche Energie erhält das Elektron?",
+     "options": [
+      "etwa 100 keV",
+      "etwa 24 keV",
+      "etwa 124 keV",
+      "etwa 2,4 keV"
+     ],
+     "answer": 1,
+     "answer_label": "B (etwa 24 keV)",
+     "solution": [
+      "Gestreutes Quant: E' = h · c/λ' = 99,9 keV. Das Elektron erhält die Differenz 124 keV − 99,9 keV ≈ 24 keV.",
+      "100 keV ist die Energie des gestreuten Quants, 124 keV die des einfallenden."
+     ],
+     "passage": {
+      "label": "Aufgabe O · Aufgaben 5 bis 7",
+      "title": "Gammaquant am Elektron",
+      "paras": [
+       "Gammastrahlung mit λ = 10,0 pm wird an freien, ruhenden Elektronen unter θ = 90° gestreut.",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, λ_C = 2,43 pm, 1 eV = 1,602 · 10⁻¹⁹ J."
+      ]
+     }
+    },
+    {
+     "num": 8,
+     "stem": [],
+     "question": "Wozu diente in Comptons Versuch der Bragg-Drehkristall?",
+     "options": [
+      "Er war der Streukörper, an dem die Elektronen saßen.",
+      "Er erzeugte die Röntgenstrahlung.",
+      "Er absorbierte die gestreuten Elektronen.",
+      "Er zerlegte die gestreute Röntgenstrahlung nach Wellenlängen, damit man λ' messen konnte."
+     ],
+     "answer": 3,
+     "answer_label": "D (Er zerlegte die gestreute Röntgenstrahlung nach Wellenlängen, damit man λ' messen konnte.)",
+     "solution": [
+      "Der Kristall wirkt für Röntgenstrahlung wie ein Gitter; aus dem Reflexionswinkel folgt die Wellenlänge.",
+      "Streukörper war Graphit."
+     ]
+    },
+    {
+     "num": 9,
+     "stem": [],
+     "question": "Im Rutherford-Versuch wird etwa eines von 20 000 Alphateilchen um mehr als 90° gestreut. Was sagt dieser kleine Anteil aus?",
+     "options": [
+      "Die meisten Goldatome haben keinen Kern.",
+      "Der Kern ist negativ geladen.",
+      "Der Kern nimmt nur einen winzigen Bruchteil des Atomvolumens ein.",
+      "Die Elektronen sind schwerer als die Alphateilchen."
+     ],
+     "answer": 2,
+     "answer_label": "C (Der Kern nimmt nur einen winzigen Bruchteil des Atomvolumens ein.)",
+     "solution": [
+      "Nur wer zufällig sehr nah an einen Kern kommt, wird stark abgelenkt. Der Kern ist kleiner als 10⁻¹⁴ m, das Atom etwa 10⁻¹⁰ m groß.",
+      "Elektronen sind etwa 7 000-mal leichter als Alphateilchen und lenken sie kaum ab."
+     ]
+    },
+    {
+     "num": 10,
+     "stem": [],
+     "question": "Thomson fand bei Kathodenstrahlen aus verschiedenen Kathodenmaterialien immer dieselbe spezifische Ladung e/m. Welche Folgerung zog er?",
+     "options": [
+      "Jedes Element hat eigene Elektronen mit eigener Masse.",
+      "Kathodenstrahlen sind elektromagnetische Wellen.",
+      "Atome bestehen nur aus Elektronen.",
+      "Alle Atome enthalten dieselben negativen Bausteine, die Elektronen."
+     ],
+     "answer": 3,
+     "answer_label": "D (Alle Atome enthalten dieselben negativen Bausteine, die Elektronen.)",
+     "solution": [
+      "Ein vom Material unabhängiges e/m zeigt ein universelles Teilchen. Bei Kanalstrahlen (positive Ionen) hängt e/m dagegen vom Gas ab.",
+      "Weil Atome neutral sind, muss es zusätzlich positive Ladung geben."
+     ]
+    },
+    {
+     "num": 11,
+     "stem": [],
+     "question": "Welche Aussage gehört **nicht** zu den Bohrschen Postulaten?",
+     "options": [
+      "Ein Elektron strahlt auf seiner Bahn ständig Licht der Umlauffrequenz ab.",
+      "Das Elektron kann nur bestimmte Energien E_n annehmen.",
+      "Beim Übergang gilt h · f = E_m − E_n.",
+      "Auf erlaubten Bahnen gilt m · r_n · v_n = n · h/(2π)."
+     ],
+     "answer": 0,
+     "answer_label": "A (Ein Elektron strahlt auf seiner Bahn ständig Licht der Umlauffrequenz ab.)",
+     "solution": [
+      "Ständige Abstrahlung ist die klassische Erwartung, die Bohr ausdrücklich ausschließt: Auf erlaubten Bahnen kreist das Elektron **strahlungsfrei**.",
+      "Die anderen drei Aussagen sind die Postulate."
+     ]
+    },
+    {
+     "num": 12,
+     "stem": [],
+     "question": "Schritt 1 von 4: Welche Energie hat das ausgesandte Photon?",
+     "options": [
+      "3,40 eV",
+      "0,54 eV",
+      "3,94 eV",
+      "2,86 eV"
+     ],
+     "answer": 3,
+     "answer_label": "D (2,86 eV)",
+     "solution": [
+      "E₅ = −0,54 eV, E₂ = −3,40 eV; ΔE = −0,54 − (−3,40) = 2,86 eV.",
+      "3,40 eV ist nur |E₂|, 3,94 eV addiert die Beträge."
+     ],
+     "passage": {
+      "label": "Aufgabe Q · Aufgaben 12 bis 15",
+      "title": "Wasserstofflicht auf Caesium",
+      "paras": [
+       "Ein Wasserstoffatom geht von n = 5 nach n = 2 über. Das Licht fällt auf eine Caesium-Kathode (W_A = 1,94 eV). Es gilt E_n = −13,6 eV/n².",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, 1 eV = 1,602 · 10⁻¹⁹ J."
+      ]
+     }
+    },
+    {
+     "num": 13,
+     "stem": [],
+     "question": "Schritt 2 von 4: Welche Wellenlänge hat das Licht?",
+     "options": [
+      "365 nm (Ultraviolett)",
+      "656 nm (Balmer-Serie, rot)",
+      "95 nm (Lyman-Serie)",
+      "434 nm (Balmer-Serie, violett)"
+     ],
+     "answer": 3,
+     "answer_label": "D (434 nm (Balmer-Serie, violett))",
+     "solution": [
+      "λ = h · c/ΔE = 1,99 · 10⁻²⁵ Jm / (2,86 · 1,602 · 10⁻¹⁹ J) = 434 nm. Sprünge auf n = 2 bilden die Balmer-Serie.",
+      "656 nm gehört zu 3 → 2, 95 nm zu 5 → 1, 365 nm zur Ionisierung aus n = 2."
+     ],
+     "passage": {
+      "label": "Aufgabe Q · Aufgaben 12 bis 15",
+      "title": "Wasserstofflicht auf Caesium",
+      "paras": [
+       "Ein Wasserstoffatom geht von n = 5 nach n = 2 über. Das Licht fällt auf eine Caesium-Kathode (W_A = 1,94 eV). Es gilt E_n = −13,6 eV/n².",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, 1 eV = 1,602 · 10⁻¹⁹ J."
+      ]
+     }
+    },
+    {
+     "num": 14,
+     "stem": [],
+     "question": "Schritt 3 von 4: Welche maximale kinetische Energie haben die Fotoelektronen aus Caesium?",
+     "options": [
+      "4,80 eV",
+      "2,86 eV",
+      "1,94 eV",
+      "0,92 eV"
+     ],
+     "answer": 3,
+     "answer_label": "D (0,92 eV)",
+     "solution": [
+      "E_kin,max = h · f − W_A = 2,86 eV − 1,94 eV = 0,92 eV.",
+      "4,80 eV addiert, 2,86 eV vergisst W_A, 1,94 eV ist W_A selbst."
+     ],
+     "passage": {
+      "label": "Aufgabe Q · Aufgaben 12 bis 15",
+      "title": "Wasserstofflicht auf Caesium",
+      "paras": [
+       "Ein Wasserstoffatom geht von n = 5 nach n = 2 über. Das Licht fällt auf eine Caesium-Kathode (W_A = 1,94 eV). Es gilt E_n = −13,6 eV/n².",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, 1 eV = 1,602 · 10⁻¹⁹ J."
+      ]
+     }
+    },
+    {
+     "num": 15,
+     "stem": [],
+     "question": "Schritt 4 von 4: Löst auch die rote Linie (3 → 2, 1,89 eV) Elektronen aus Caesium?",
+     "options": [
+      "Nein, 1,89 eV liegt knapp unter der Austrittsarbeit von 1,94 eV.",
+      "Ja, weil 1,89 eV größer als null ist.",
+      "Ja, wenn die Lampe hell genug ist.",
+      "Ja, aber nur mit Elektronen von 0,05 eV."
+     ],
+     "answer": 0,
+     "answer_label": "A (Nein, 1,89 eV liegt knapp unter der Austrittsarbeit von 1,94 eV.)",
+     "solution": [
+      "Ein Photon von 1,89 eV reicht nicht, und Elektronen können die Energie mehrerer Photonen nicht sammeln.",
+      "0,05 eV ist die Differenz, aber mit falschem Vorzeichen: Es fehlen 0,05 eV."
+     ],
+     "passage": {
+      "label": "Aufgabe Q · Aufgaben 12 bis 15",
+      "title": "Wasserstofflicht auf Caesium",
+      "paras": [
+       "Ein Wasserstoffatom geht von n = 5 nach n = 2 über. Das Licht fällt auf eine Caesium-Kathode (W_A = 1,94 eV). Es gilt E_n = −13,6 eV/n².",
+       "Konstanten: h = 6,626 · 10⁻³⁴ Js, c = 3,00 · 10⁸ m/s, 1 eV = 1,602 · 10⁻¹⁹ J."
+      ]
+     }
+    },
+    {
+     "num": 16,
+     "stem": [],
+     "question": "Welche Wellenlänge braucht ein Photon mindestens, um Wasserstoff aus dem Zustand n = 2 zu ionisieren? Gemeint ist die größte noch wirksame Wellenlänge.",
+     "options": [
+      "etwa 365 nm",
+      "etwa 91 nm",
+      "etwa 656 nm",
+      "etwa 122 nm"
+     ],
+     "answer": 0,
+     "answer_label": "A (etwa 365 nm)",
+     "solution": [
+      "Ionisieren aus n = 2 braucht 3,40 eV. λ = h · c/3,40 eV = 365 nm. Kürzere Wellenlängen ionisieren auch.",
+      "91 nm gilt für den Grundzustand (13,6 eV), 122 nm für den Sprung 1 → 2."
+     ]
+    },
+    {
+     "num": 17,
+     "stem": [],
+     "question": "Ein Wasserstoffatom im Grundzustand wird mit Photonen von genau 10,2 eV bestrahlt. Was geschieht?",
+     "options": [
+      "Das Atom wird ionisiert.",
+      "Das Photon wird absorbiert, das Atom springt nach n = 2.",
+      "Nichts, weil 10,2 eV zu wenig für jeden Übergang sind.",
+      "Das Atom springt nach n = 3."
+     ],
+     "answer": 1,
+     "answer_label": "B (Das Photon wird absorbiert, das Atom springt nach n = 2.)",
+     "solution": [
+      "E₂ − E₁ = −3,40 eV − (−13,6 eV) = 10,2 eV passt genau. Das ist die Umkehrung der Lyman-α-Linie (122 nm).",
+      "Für n = 3 wären 12,1 eV nötig, für die Ionisierung 13,6 eV."
+     ]
+    },
+    {
+     "num": 18,
+     "stem": [],
+     "question": "Lyman-α-Licht (10,2 eV) fällt auf Caesium (W_A = 1,94 eV). Wie groß ist E_kin,max?",
+     "options": [
+      "12,14 eV",
+      "1,94 eV",
+      "8,26 eV",
+      "kein Fotoeffekt, weil UV-Licht nicht wirkt"
+     ],
+     "answer": 2,
+     "answer_label": "C (8,26 eV)",
+     "solution": [
+      "E_kin,max = 10,2 eV − 1,94 eV = 8,26 eV. UV-Licht hat besonders energiereiche Photonen und löst erst recht Elektronen aus.",
+      "12,14 eV addiert die Austrittsarbeit."
+     ]
+    },
+    {
+     "num": 19,
+     "stem": [],
+     "question": "Beim Kupfer-Pionenatom (Z = 29, Pionenmasse = 273 Elektronenmassen) ist die innerste Bahn viel kleiner als beim Wasserstoff. Warum?",
+     "options": [
+      "Weil r_n ~ m · Z gilt",
+      "Weil Pionen positiv geladen sind und abgestoßen werden",
+      "Weil r_n ~ 1/(m · Z) gilt; größere Masse und größere Kernladung verkleinern den Radius um den Faktor 273 · 29.",
+      "Weil das Pion keine de-Broglie-Wellenlänge hat"
+     ],
+     "answer": 2,
+     "answer_label": "C (Weil r_n ~ 1/(m · Z) gilt; größere Masse und größere Kernladung verkleinern den Radius um den Faktor 273 · 29.)",
+     "solution": [
+      "Aus r_n = n² h² ε₀/(π m e² Z) folgt r₁ = 0,53 · 10⁻¹⁰ m / 7 917 ≈ 6,7 · 10⁻¹⁵ m, knapp größer als der Kupferkern (etwa 4,8 fm).",
+      "Das Pion hat die Ladung eines Elektrons und wird angezogen."
+     ]
+    },
+    {
+     "num": 20,
+     "stem": [],
+     "question": "Welche Wellenlänge hat die Balmer-Linie 3 → 2 (ΔE = 1,89 eV)?",
+     "options": [
+      "656 nm",
+      "486 nm",
+      "434 nm",
+      "1 875 nm"
+     ],
+     "answer": 0,
+     "answer_label": "A (656 nm)",
+     "solution": [
+      "λ = h · c/ΔE = 1,99 · 10⁻²⁵ Jm / (1,89 · 1,602 · 10⁻¹⁹ J) = 656 nm, die rote H-α-Linie.",
+      "486 nm ist 4 → 2, 434 nm ist 5 → 2, 1 875 nm ist Paschen 4 → 3."
      ]
     }
    ]

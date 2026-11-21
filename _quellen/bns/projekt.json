@@ -66,16 +66,16 @@
     {
       "ordner": "physik",
       "titel": "Physik",
-      "untertitel": "Elektromagnetische Wellen, Interferenz, Fotoeffekt, Quantenobjekte, Atommodelle",
+      "untertitel": "Schwerpunkt Fotoeffekt · Photonenimpuls, Compton, Atommodelle · Wellen und Interferenz",
       "eyebrow": "BNS Abiturtraining · Physik Q3",
-      "beschreibung": "Klausurthemen (Grundkurs): Hertz'scher Dipol und Spektrum, Polarisation und Totalreflexion, Doppelspalt und Gitter, Fotoeffekt, Compton-Effekt, de Broglie und Quantenobjekte, Atommodelle bis Bohr und Linienspektren. Rechenaufgaben sind in Lösungsschritte zerlegt. Die Tests prüfen unter Zeitdruck, der Lerntrainer übt spielerisch.",
+      "beschreibung": "Klausurschwerpunkt Fotoeffekt (Hallwachs, Gegenfeldmethode, Einstein-Gleichung, Messreihen, Fotostrom), dazu Photonenimpuls, Compton-Effekt und Atommodelle bis Bohr. Wellen und Interferenz zur Wiederholung. Rechenaufgaben sind in Lösungsschritte zerlegt. Die Tests prüfen unter Zeitdruck, der Lerntrainer übt spielerisch.",
       "apps": [
         {
           "ordner": "tests",
           "datei": "tests.html",
           "karte": "Tests",
           "app_titel": "Physik · Übungstests",
-          "untertitel": "5 Tests · je 20 Multiple-Choice-Aufgaben · 30 Minuten · Rechenwege in Schritten"
+          "untertitel": "8 Tests · je 20 Aufgaben · 30 Minuten · Schwerpunkt Fotoeffekt: Tests 3, 6, 7 · Probeklausur: Test 8"
         },
         {
           "ordner": "trainer",
@@ -83,7 +83,7 @@
           "typ": "trainer",
           "karte": "Lerntrainer",
           "app_titel": "Physik · Lerntrainer",
-          "untertitel": "9 Missionen · XP, Combos, Sterne, Abzeichen · Blitzrunde und Fehlertraining"
+          "untertitel": "11 Missionen · davon 3 zum Fotoeffekt · XP, Combos, Sterne, Abzeichen"
         }
       ]
     }
