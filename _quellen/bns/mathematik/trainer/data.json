@@ -1,0 +1,894 @@
+{
+ "key": "bns-mathematik-trainer",
+ "label": "Stochastik · Lerntrainer",
+ "eyebrow": "BNS Abiturtraining · Mathematik Q3",
+ "description": "Neun Missionen zu der Frage, die in der Klausur am meisten zählt: **Wie gehe ich an die Aufgabe heran?** Jede Mission beginnt mit einer Lernkarte zum Vorgehen. Danach übst du, Signalwörter zu erkennen und den passenden Ansatz zu wählen.",
+ "ranks": [
+  {
+   "xp": 0,
+   "name": "Würfelneuling"
+  },
+  {
+   "xp": 200,
+   "name": "Pfadfinder"
+  },
+  {
+   "xp": 450,
+   "name": "Bernoulli-Kenner"
+  },
+  {
+   "xp": 800,
+   "name": "Sigma-Sicherer"
+  },
+  {
+   "xp": 1200,
+   "name": "Testentscheider"
+  },
+  {
+   "xp": 1700,
+   "name": "Glockenformer"
+  },
+  {
+   "xp": 2400,
+   "name": "Stochastik-Profi"
+  }
+ ],
+ "missions": [
+  {
+   "id": "fuenf-schritte",
+   "icon": "🧭",
+   "title": "Der Fahrplan",
+   "subtitle": "Fünf Schritte für jede Stochastikaufgabe",
+   "briefing": [
+    "**1. Zufallsgröße in Worten:** „X: Anzahl der … unter den n …“",
+    "**2. Verteilung begründen:** zwei Ausgänge, gleiches p, unabhängig ⇒ X ist binomialverteilt mit n und p.",
+    "**3. Ereignis übersetzen:** „höchstens 3“ wird zu P(X ≤ 3).",
+    "**4. Rechnen und dokumentieren:** P(X ≤ 3) = F(50; 0,08; 3) ≈ 0,4253, nie nur die Rechnerzahl.",
+    "**5. Antwortsatz** im Sachzusammenhang."
+   ],
+   "questions": [
+    {
+     "q": "Was schreibst du in einer Stochastikaufgabe als Allererstes auf?",
+     "a": "Die Zufallsgröße in Worten",
+     "w": [
+      "Den Rechnerwert",
+      "Den Antwortsatz",
+      "Die Standardabweichung"
+     ],
+     "info": "Ohne festgelegte Zufallsgröße lässt sich kein Ereignis sauber übersetzen."
+    },
+    {
+     "q": "Welche Festlegung von X ist korrekt?",
+     "a": "X: Anzahl der defekten Geräte unter den 50 geprüften",
+     "w": [
+      "X: defekte Geräte",
+      "X: 8 % Ausschuss",
+      "X: die Wahrscheinlichkeit für Ausschuss"
+     ],
+     "info": "X ist immer eine Anzahl (oder eine Messgröße), nie ein Anteil oder eine Wahrscheinlichkeit."
+    },
+    {
+     "q": "Welche drei Bedingungen begründen eine Binomialverteilung?",
+     "a": "Zwei Ausgänge, gleiches p, unabhängige Durchführungen",
+     "w": [
+      "n groß, p klein, σ > 3",
+      "Laplace-Experiment, Symmetrie, Fläche 1",
+      "Erwartungswert ganzzahlig, n gerade, p bekannt"
+     ],
+     "info": "Genau diese drei schreibst du im Sachzusammenhang auf."
+    },
+    {
+     "q": "Wie dokumentierst du ein Rechnerergebnis richtig?",
+     "a": "P(X ≥ 18) = 1 − F(20; 0,8; 17) ≈ 0,2061",
+     "w": [
+      "0,2061",
+      "TR: 0,2061",
+      "Binomial-KD = 0,2061"
+     ],
+     "info": "Ereignis, Parameter und Umformung müssen auf dem Papier stehen; die Zahl allein ist nicht bewertbar."
+    },
+    {
+     "q": "Wozu dient der Antwortsatz?",
+     "a": "Er deutet das Ergebnis im Sachzusammenhang",
+     "w": [
+      "Er wiederholt die Rechnung",
+      "Er ist freiwillig",
+      "Er nennt nur die Zahl"
+     ],
+     "info": "Ohne Antwortsatz geht in fast jeder Teilaufgabe ein Punkt verloren."
+    },
+    {
+     "q": "Du hast eine falsche Zahl heraus, aber Schritte 1 bis 3 stimmen. Was gilt?",
+     "a": "Die Schritte 1 bis 3 bringen trotzdem Punkte",
+     "w": [
+      "Die Aufgabe gibt null Punkte",
+      "Nur der Antwortsatz zählt",
+      "Nur das Endergebnis zählt"
+     ],
+     "info": "Bewertet wird der Weg. Darum lohnt sich der Fahrplan auch unter Zeitdruck."
+    },
+    {
+     "q": "Was bedeutet der Operator „angeben“?",
+     "a": "Ergebnis oder Term ohne Herleitung nennen",
+     "w": [
+      "Ausführlich herleiten",
+      "Mit Rechner berechnen",
+      "Begründen und bewerten"
+     ],
+     "info": "Bei „Geben Sie einen Term an“ genügt der Term; ausrechnen musst du nicht."
+    },
+    {
+     "q": "Was bedeutet der Operator „zeigen“?",
+     "a": "Ein vorgegebenes Ergebnis mit lückenlosem Weg bestätigen",
+     "w": [
+      "Das Ergebnis abschreiben",
+      "Eine Skizze zeichnen",
+      "Das Ergebnis schätzen"
+     ],
+     "info": "Das Ergebnis steht schon da. Die Punkte gibt es für den Weg."
+    }
+   ]
+  },
+  {
+   "id": "signalwoerter",
+   "icon": "🔎",
+   "title": "Signalwort-Detektiv",
+   "subtitle": "höchstens, mindestens, mehr als, weniger als, zwischen",
+   "briefing": [
+    "Der Rechner liefert nur **F(k) = P(X ≤ k)**. Alles andere führst du darauf zurück.",
+    "**höchstens k:** F(k) · **weniger als k:** F(k − 1)",
+    "**mindestens k:** 1 − F(k − 1) · **mehr als k:** 1 − F(k)",
+    "**zwischen a und b (einschließlich):** F(b) − F(a − 1)",
+    "Trick bei Unsicherheit: kurz einen Zahlenstrahl 0, 1, 2, … zeichnen und die gesuchten Werte markieren."
+   ],
+   "questions": [
+    {
+     "q": "„höchstens 7“",
+     "a": "F(7)",
+     "w": [
+      "F(6)",
+      "1 − F(7)",
+      "1 − F(6)"
+     ],
+     "info": "Höchstens 7 heißt 0 bis 7, also P(X ≤ 7)."
+    },
+    {
+     "q": "„weniger als 7“",
+     "a": "F(6)",
+     "w": [
+      "F(7)",
+      "1 − F(6)",
+      "1 − F(7)"
+     ],
+     "info": "Weniger als 7 heißt höchstens 6."
+    },
+    {
+     "q": "„mindestens 7“",
+     "a": "1 − F(6)",
+     "w": [
+      "1 − F(7)",
+      "F(7)",
+      "F(6)"
+     ],
+     "info": "Alles minus die Werte unter 7, also minus F(6)."
+    },
+    {
+     "q": "„mehr als 7“",
+     "a": "1 − F(7)",
+     "w": [
+      "1 − F(6)",
+      "F(8)",
+      "F(7)"
+     ],
+     "info": "Mehr als 7 beginnt bei 8: 1 − P(X ≤ 7)."
+    },
+    {
+     "q": "„zwischen 4 und 9 (einschließlich)“",
+     "a": "F(9) − F(3)",
+     "w": [
+      "F(9) − F(4)",
+      "F(8) − F(4)",
+      "F(10) − F(3)"
+     ],
+     "info": "Bis 9, abzüglich aller Werte unter 4."
+    },
+    {
+     "q": "„mindestens 18 von 20“ bei p = 0,8",
+     "a": "1 − F(20; 0,8; 17)",
+     "w": [
+      "1 − F(20; 0,8; 18)",
+      "F(20; 0,8; 18)",
+      "F(20; 0,8; 17)"
+     ],
+     "info": "1 − F(18) wäre „mehr als 18“ und liefert 0,0692 statt 0,2061."
+    },
+    {
+     "q": "„mindestens eine Sechs“ in n Würfen",
+     "a": "1 − (5/6)ⁿ",
+     "w": [
+      "(5/6)ⁿ",
+      "1 − (1/6)ⁿ",
+      "n · 1/6"
+     ],
+     "info": "Gegenereignis „keine Sechs“: (5/6)ⁿ."
+    },
+    {
+     "q": "„genau 16“",
+     "a": "B(n; p; 16), Binomial-VD",
+     "w": [
+      "F(16), Binomial-KD",
+      "F(16) − F(14)",
+      "1 − F(16)"
+     ],
+     "info": "Für genau einen Wert die Einzelwahrscheinlichkeit verwenden."
+    }
+   ]
+  },
+  {
+   "id": "kenngroessen",
+   "icon": "📏",
+   "title": "Mitte und Streuung",
+   "subtitle": "Erwartungswert, Standardabweichung, faires Spiel",
+   "briefing": [
+    "Binomialverteilung: **μ = n · p**, **σ = √(n · p · (1 − p))**. Erst die Wurzel macht aus der Varianz die Standardabweichung.",
+    "Beliebige Zufallsgröße: **E(X) = Σ x · P(X = x)**.",
+    "**Fair** ist ein Spiel, wenn der erwartete Gewinn 0 ist, also erwartete Auszahlung = Einsatz.",
+    "Bei ganzzahligem μ liegt der höchste Balken genau bei μ."
+   ],
+   "questions": [
+    {
+     "q": "n = 100, p = 0,2: σ = ?",
+     "a": "4",
+     "w": [
+      "16",
+      "20",
+      "0,4"
+     ],
+     "info": "√(100 · 0,2 · 0,8) = √16 = 4."
+    },
+    {
+     "q": "n = 36, p = 0,5: σ = ?",
+     "a": "3",
+     "w": [
+      "9",
+      "18",
+      "6"
+     ],
+     "info": "√(36 · 0,25) = √9 = 3."
+    },
+    {
+     "q": "n = 400, p = 0,5: σ = ?",
+     "a": "10",
+     "w": [
+      "100",
+      "200",
+      "20"
+     ],
+     "info": "√(400 · 0,25) = √100 = 10."
+    },
+    {
+     "q": "n = 50, p = 0,08: Wo liegt der höchste Balken?",
+     "a": "Bei 4",
+     "w": [
+      "Bei 8",
+      "Bei 25",
+      "Bei 3,68"
+     ],
+     "info": "μ = 4 ist ganzzahlig, also dort."
+    },
+    {
+     "q": "Wann ist ein Glücksspiel fair?",
+     "a": "Wenn der erwartete Gewinn 0 ist",
+     "w": [
+      "Wenn jeder gleich oft gewinnt",
+      "Wenn die Auszahlung höher ist als der Einsatz",
+      "Wenn p = 0,5 ist"
+     ],
+     "info": "Gewinn = Auszahlung − Einsatz; im Mittel muss das 0 ergeben."
+    },
+    {
+     "q": "Zwei Würfe, P(genau eine Drei) = ?",
+     "a": "10/36",
+     "w": [
+      "5/36",
+      "1/36",
+      "25/36"
+     ],
+     "info": "Zwei Pfade mit je 1/6 · 5/6. Ohne Faktor 2 fehlt ein Pfad."
+    },
+    {
+     "q": "Einsatz 2 €, Auszahlung 5 € (eine Drei) bzw. x € (zwei Dreien). Fair für x = ?",
+     "a": "22 €",
+     "w": [
+      "47 €",
+      "72 €",
+      "12 €"
+     ],
+     "info": "5 · 10/36 + x/36 = 2 ⇒ x = 22."
+    },
+    {
+     "q": "X Treffer, Y = n − X Nieten. Was haben beide gemeinsam?",
+     "a": "Die Standardabweichung",
+     "w": [
+      "Den Erwartungswert",
+      "Das Histogramm",
+      "Die Trefferwahrscheinlichkeit"
+     ],
+     "info": "n · p · (1 − p) = n · (1 − p) · p."
+    }
+   ]
+  },
+  {
+   "id": "sigma",
+   "icon": "🎯",
+   "title": "Sigma-Zielscheibe",
+   "subtitle": "Sigma-Regeln, Laplace-Bedingung, Runden nach innen",
+   "briefing": [
+    "Nur bei **σ > 3** (Laplace-Bedingung) gelten die Sigma-Regeln zuverlässig.",
+    "**1σ ≈ 68,3 %**, **2σ ≈ 95,4 %**, **3σ ≈ 99,7 %**.",
+    "**1,64σ ≈ 90 %**, **1,96σ ≈ 95 %**, **2,58σ ≈ 99 %**.",
+    "Grenzen **nach innen runden**: untere aufrunden, obere abrunden.",
+    "Ein Ergebnis außerhalb des 2σ-Intervalls ist ungewöhnlich, aber kein Beweis."
+   ],
+   "questions": [
+    {
+     "q": "Welche Wahrscheinlichkeit gehört zu μ ± 2σ?",
+     "a": "Etwa 95,4 %",
+     "w": [
+      "Etwa 68,3 %",
+      "Etwa 99,7 %",
+      "Genau 95 %"
+     ],
+     "info": "95 % gehört zu 1,96σ."
+    },
+    {
+     "q": "Welcher Faktor gehört zu 90 %?",
+     "a": "1,64",
+     "w": [
+      "0,9",
+      "1,96",
+      "2"
+     ],
+     "info": "Faktor und Prozentzahl sind verschiedene Dinge."
+    },
+    {
+     "q": "Welcher Faktor gehört zu 99 %?",
+     "a": "2,58",
+     "w": [
+      "3",
+      "2,33",
+      "1,99"
+     ],
+     "info": "3σ gehört zu 99,7 %."
+    },
+    {
+     "q": "Grenzen 148,69 und 171,31. Welche Trefferzahlen gehören dazu?",
+     "a": "149 bis 171",
+     "w": [
+      "148 bis 172",
+      "148 bis 171",
+      "149 bis 172"
+     ],
+     "info": "Nach innen runden."
+    },
+    {
+     "q": "Für welche Verteilung gilt die Laplace-Bedingung?",
+     "a": "n = 200, p = 0,8",
+     "w": [
+      "n = 36, p = 0,5",
+      "n = 20, p = 0,8",
+      "n = 50, p = 0,08"
+     ],
+     "info": "σ = √32 ≈ 5,66 > 3. Bei n = 36, p = 0,5 ist σ = 3, nicht größer."
+    },
+    {
+     "q": "μ = 160, Varianz 32. Wie groß ist σ?",
+     "a": "Etwa 5,66",
+     "w": [
+      "32",
+      "16",
+      "12,65"
+     ],
+     "info": "σ = √32."
+    },
+    {
+     "q": "145 Treffer bei μ = 160, σ ≈ 5,66. Bewertung?",
+     "a": "Ungewöhnlich, außerhalb des 2σ-Intervalls",
+     "w": [
+      "Unauffällig",
+      "Unmöglich",
+      "Beweis für p < 0,8"
+     ],
+     "info": "Auffällig heißt nicht bewiesen."
+    },
+    {
+     "q": "n = 36, p = 0,5: Welche Werte liegen in μ ± 0,5σ?",
+     "a": "17, 18, 19",
+     "w": [
+      "16 bis 20",
+      "15 bis 21",
+      "Nur 18"
+     ],
+     "info": "μ = 18, 0,5σ = 1,5: [16,5; 19,5]."
+    }
+   ]
+  },
+  {
+   "id": "dreimal-mindestens",
+   "icon": "🧩",
+   "title": "Dreimal mindestens",
+   "subtitle": "n, p oder k gesucht",
+   "briefing": [
+    "Erst die **Bedingung in Worten** aufschreiben: „P(mindestens ein Treffer) ≥ 0,9“.",
+    "**Mindestens ein Treffer:** Gegenereignis ⇒ 1 − (1 − p)ⁿ ≥ 0,9 ⇒ Logarithmus.",
+    "Beim Teilen durch ln einer Zahl unter 1 **dreht sich das Ungleichheitszeichen**.",
+    "n immer **aufrunden** und mit n und n − 1 kontrollieren.",
+    "**Mindestens zwei oder mehr Treffer:** kein Logarithmus, sondern systematisch probieren.",
+    "**k gesucht:** kleinstes k mit F(k) ≥ …, oder größtes k mit F(k) ≤ …"
+   ],
+   "questions": [
+    {
+     "q": "„Wie oft muss man mindestens …?“ Was ist gesucht?",
+     "a": "n",
+     "w": [
+      "p",
+      "k",
+      "σ"
+     ],
+     "info": "Signalwort „wie oft“ ⇒ Stichprobenumfang."
+    },
+    {
+     "q": "„Wie groß muss die Trefferwahrscheinlichkeit mindestens sein …?“",
+     "a": "p",
+     "w": [
+      "n",
+      "k",
+      "μ"
+     ],
+     "info": "Gesucht ist der Parameter p."
+    },
+    {
+     "q": "Mindestens eine Sechs mit 90 %: Bedingung?",
+     "a": "1 − (5/6)ⁿ ≥ 0,9",
+     "w": [
+      "(5/6)ⁿ ≥ 0,9",
+      "1 − (1/6)ⁿ ≥ 0,9",
+      "n/6 ≥ 0,9"
+     ],
+     "info": "Gegenereignis „keine Sechs“."
+    },
+    {
+     "q": "n · ln(5/6) ≤ ln(0,1). Nächster Schritt?",
+     "a": "n ≥ ln(0,1)/ln(5/6)",
+     "w": [
+      "n ≤ ln(0,1)/ln(5/6)",
+      "n ≥ ln(5/6)/ln(0,1)",
+      "n ≤ 0,1/(5/6)"
+     ],
+     "info": "ln(5/6) < 0, also Zeichen umdrehen."
+    },
+    {
+     "q": "n ≥ 12,63. Antwort?",
+     "a": "n = 13",
+     "w": [
+      "n = 12",
+      "n = 12,63",
+      "n = 14"
+     ],
+     "info": "Aufrunden; 12 reicht nicht."
+    },
+    {
+     "q": "Mindestens zwei Treffer mit 90 %: Methode?",
+     "a": "Systematisch probieren mit Binomial-KD",
+     "w": [
+      "Logarithmus wie bei einem Treffer",
+      "Sigma-Regel",
+      "Erwartungswert = 2 setzen"
+     ],
+     "info": "P(X ≤ 1) ist eine Summe zweier Terme."
+    },
+    {
+     "q": "Glücksrad p = 0,2, mindestens ein Gewinn mit 95 %: n = ?",
+     "a": "14",
+     "w": [
+      "13",
+      "5",
+      "20"
+     ],
+     "info": "n ≥ ln(0,05)/ln(0,8) ≈ 13,4."
+    },
+    {
+     "q": "Kleinstes k mit F(50; 0,08; k) ≥ 0,95?",
+     "a": "7",
+     "w": [
+      "6",
+      "4",
+      "8"
+     ],
+     "info": "F(6) ≈ 0,8981, F(7) ≈ 0,9562."
+    }
+   ]
+  },
+  {
+   "id": "alternativtest",
+   "icon": "⚖️",
+   "title": "Im Gerichtssaal der Hypothesen",
+   "subtitle": "Fehlerarten, Entscheidungsregel, Bewertung",
+   "briefing": [
+    "**α = P(Entscheidung für H₁ | H₀ gilt)**, Fehler 1. Art, Irrtumswahrscheinlichkeit.",
+    "**β = P(Entscheidung für H₀ | H₁ gilt)**, Fehler 2. Art.",
+    "Immer mit dem p der Hypothese rechnen, die **in Wirklichkeit gilt**.",
+    "Der Ablehnungsbereich von H₀ liegt auf der **Seite von p₁**.",
+    "Rechtsseitig: kleinstes k mit F(k − 1) ≥ 0,95. Linksseitig: größtes k mit F(k) ≤ 0,05.",
+    "Bei festem n: α runter ⇒ β rauf. Beide runter nur mit **größerem n**."
+   ],
+   "questions": [
+    {
+     "q": "Fehler 1. Art bedeutet …",
+     "a": "H₀ wird verworfen, obwohl H₀ gilt",
+     "w": [
+      "H₀ wird beibehalten, obwohl H₁ gilt",
+      "H₁ wird angenommen, und H₁ gilt",
+      "Die Stichprobe ist zu klein"
+     ],
+     "info": "Deshalb wird α mit p₀ berechnet."
+    },
+    {
+     "q": "β wird berechnet mit …",
+     "a": "dem p von H₁",
+     "w": [
+      "dem p von H₀",
+      "dem Mittelwert beider p",
+      "1 − α"
+     ],
+     "info": "Beim Fehler 2. Art gilt in Wirklichkeit H₁."
+    },
+    {
+     "q": "H₀: p = 0,4, H₁: p = 0,7. Ablehnungsbereich?",
+     "a": "Rechts: X ≥ k",
+     "w": [
+      "Links: X ≤ k",
+      "Beidseitig",
+      "In der Mitte"
+     ],
+     "info": "p₁ > p₀ ⇒ rechts."
+    },
+    {
+     "q": "H₀: p = 0,5, H₁: p = 0,3, n = 20, α ≤ 5 %. Regel?",
+     "a": "Ablehnung von H₀ bei X ≤ 5",
+     "w": [
+      "bei X ≤ 6",
+      "bei X ≤ 7",
+      "bei X ≥ 15"
+     ],
+     "info": "F(5) ≈ 0,0207, F(6) ≈ 0,0577."
+    },
+    {
+     "q": "α = 5,1 % bei „α höchstens 5 %“?",
+     "a": "Nicht erlaubt, die Grenze muss verschoben werden",
+     "w": [
+      "Gilt als gerundet erfüllt",
+      "Ist egal, β zählt",
+      "Erlaubt bei großem n"
+     ],
+     "info": "Höchstens heißt ≤ 0,05, ohne Toleranz."
+    },
+    {
+     "q": "Ablehnungsbereich verkleinert. Folge?",
+     "a": "α sinkt, β steigt",
+     "w": [
+      "Beide sinken",
+      "α steigt, β sinkt",
+      "Nichts ändert sich"
+     ],
+     "info": "Die Wippe der Fehler."
+    },
+    {
+     "q": "Wie senkt man α und β zugleich?",
+     "a": "Größere Stichprobe",
+     "w": [
+      "Kritische Zahl verschieben",
+      "H₀ und H₁ tauschen",
+      "Gar nicht"
+     ],
+     "info": "Mit größerem n überlappen die Verteilungen weniger."
+    },
+    {
+     "q": "„Entscheidung für H₀“ heißt …",
+     "a": "die Stichprobe spricht nicht deutlich gegen H₀",
+     "w": [
+      "H₀ ist bewiesen",
+      "H₁ ist widerlegt",
+      "α ist null"
+     ],
+     "info": "Ein Test beweist nichts."
+    }
+   ]
+  },
+  {
+   "id": "glockenkurve",
+   "icon": "🔔",
+   "title": "Unter der Glocke",
+   "subtitle": "Dichtefunktion, Φ, Normal-KD",
+   "briefing": [
+    "Wahrscheinlichkeit = **Fläche** unter der Dichte. P(X = a) = 0, also ist < gleich ≤.",
+    "Maximum bei **μ**, Höhe **1/(σ√(2π))**, Wendestellen bei **μ ± σ**, Fläche 1, symmetrisch.",
+    "Größeres σ: breiter und flacher. Anderes μ: verschoben.",
+    "**Φ(z)** = Fläche links von z unter der Gaußkurve; Φ(−z) = 1 − Φ(z).",
+    "Standardisieren: **z = (x − μ)/σ**. Am Rechner: Normal-KD(untere, obere, σ, μ)."
+   ],
+   "questions": [
+    {
+     "q": "P(X = 500) bei normalverteiltem X?",
+     "a": "0",
+     "w": [
+      "0,0997",
+      "0,5",
+      "1"
+     ],
+     "info": "Ein Punkt hat keine Fläche."
+    },
+    {
+     "q": "Wendestellen bei 46 und 54. σ = ?",
+     "a": "4",
+     "w": [
+      "8",
+      "54",
+      "16"
+     ],
+     "info": "Abstand Wendestelle zu μ."
+    },
+    {
+     "q": "Φ(1) ≈ 0,8413. Φ(−1) = ?",
+     "a": "0,1587",
+     "w": [
+      "−0,8413",
+      "0,8413",
+      "0,6827"
+     ],
+     "info": "1 − 0,8413."
+    },
+    {
+     "q": "μ = 500, σ = 4: z für 495?",
+     "a": "−1,25",
+     "w": [
+      "−5",
+      "1,25",
+      "−0,01"
+     ],
+     "info": "(495 − 500)/4."
+    },
+    {
+     "q": "σ wird größer. Die Kurve wird …",
+     "a": "breiter und flacher",
+     "w": [
+      "schmaler und höher",
+      "verschoben",
+      "breiter und gleich hoch"
+     ],
+     "info": "Die Fläche bleibt 1."
+    },
+    {
+     "q": "Welche Eigenschaft schließt eine Normalverteilung aus?",
+     "a": "Asymmetrie",
+     "w": [
+      "Breite Kurve",
+      "Niedriges Maximum",
+      "Kein Schnitt mit der x-Achse"
+     ],
+     "info": "Jede Normalverteilung ist symmetrisch zu μ."
+    },
+    {
+     "q": "P(X > 510) mit Normal-KD?",
+     "a": "Untere 510, obere 10⁹⁹",
+     "w": [
+      "Untere −10⁹⁹, obere 510",
+      "Untere 0, obere 510",
+      "Untere 510, obere 500"
+     ],
+     "info": "Fläche rechts."
+    },
+    {
+     "q": "Was gibst du am Rechner ein?",
+     "a": "σ, nicht σ²",
+     "w": [
+      "σ²",
+      "σ/2",
+      "√σ"
+     ],
+     "info": "Eingabe ist die Standardabweichung."
+    }
+   ]
+  },
+  {
+   "id": "rueckwaerts",
+   "icon": "🔁",
+   "title": "Rückwärts denken",
+   "subtitle": "Inverse Normal, μ oder σ gesucht, Näherungsformeln",
+   "briefing": [
+    "**Grenze gesucht:** Wahrscheinlichkeit als **Fläche links** formulieren, dann Inverse Normal.",
+    "„Von 95 % überschritten“ ⇒ Fläche links 0,05.",
+    "**μ oder σ gesucht:** standardisieren, z mit Inverse Normal(p; 1; 0) bestimmen, nach dem Parameter auflösen.",
+    "**Näherung** (σ > 3): lokal P(X = k) ≈ (1/σ) · φ((k − μ)/σ); global P(X ≤ k) ≈ Φ((k + 0,5 − μ)/σ)."
+   ],
+   "questions": [
+    {
+     "q": "„Von 95 % überschritten“: Fläche für Inverse Normal?",
+     "a": "0,05",
+     "w": [
+      "0,95",
+      "0,5",
+      "0,025"
+     ],
+     "info": "Überschritten von 95 % heißt 5 % darunter."
+    },
+    {
+     "q": "„Unter der Grenze liegen 90 %“: Fläche?",
+     "a": "0,9",
+     "w": [
+      "0,1",
+      "0,05",
+      "0,95"
+     ],
+     "info": "Fläche links direkt."
+    },
+    {
+     "q": "μ = 500, σ = 4: Grenze, die 95 % überschreiten?",
+     "a": "Etwa 493,42 ml",
+     "w": [
+      "Etwa 506,58 ml",
+      "475 ml",
+      "Etwa 492,16 ml"
+     ],
+     "info": "Inverse Normal(0,05; 4; 500)."
+    },
+    {
+     "q": "z-Wert für 2 % links?",
+     "a": "Etwa −2,054",
+     "w": [
+      "Etwa 2,054",
+      "0,02",
+      "−2"
+     ],
+     "info": "Inverse Normal(0,02; 1; 0)."
+    },
+    {
+     "q": "−5/σ = −2,054. σ = ?",
+     "a": "Etwa 2,43",
+     "w": [
+      "Etwa 10,27",
+      "Etwa 0,41",
+      "2,5"
+     ],
+     "info": "σ = 5/2,054."
+    },
+    {
+     "q": "(495 − μ)/4 = −2,326. μ = ?",
+     "a": "Etwa 504,31",
+     "w": [
+      "Etwa 485,69",
+      "Etwa 497,33",
+      "Etwa 492,67"
+     ],
+     "info": "μ = 495 + 4 · 2,326."
+    },
+    {
+     "q": "Wozu dient + 0,5 in der globalen Näherung?",
+     "a": "Stetigkeitskorrektur: ganzer Balken über k",
+     "w": [
+      "Aufrunden",
+      "Weil Φ(0) = 0,5",
+      "Wegen der Symmetrie"
+     ],
+     "info": "Der Balken reicht bis k + 0,5."
+    },
+    {
+     "q": "Voraussetzung für die Näherungsformeln?",
+     "a": "σ > 3",
+     "w": [
+      "n > 30",
+      "p = 0,5",
+      "μ ganzzahlig"
+     ],
+     "info": "Laplace-Bedingung."
+    }
+   ]
+  },
+  {
+   "id": "werkzeugwahl",
+   "icon": "🧰",
+   "title": "Werkzeugkasten",
+   "subtitle": "Welcher Ansatz passt zu welcher Frage?",
+   "briefing": [
+    "Lies die Frage zweimal und markiere die Signalwörter.",
+    "**Wahrscheinlichkeit, diskret:** Binomial-VD oder Binomial-KD.",
+    "**Wahrscheinlichkeit, stetig:** Normal-KD. **Grenze gesucht:** Inverse Normal.",
+    "**n, p, k gesucht:** Bedingung als Ungleichung, dann Logarithmus oder Probieren.",
+    "**Entscheiden:** Alternativtest mit α und β.",
+    "**Fair, im Mittel, auf lange Sicht:** Erwartungswert."
+   ],
+   "questions": [
+    {
+     "q": "„Mit welcher Wahrscheinlichkeit ist die Füllmenge kleiner als …?“",
+     "a": "Normal-KD",
+     "w": [
+      "Inverse Normal",
+      "Binomial-KD",
+      "Bernoulli-Formel"
+     ],
+     "info": "Stetig, Wahrscheinlichkeit gesucht."
+    },
+    {
+     "q": "„Welche Füllmenge wird nur von 2 % unterschritten?“",
+     "a": "Inverse Normal",
+     "w": [
+      "Normal-KD",
+      "Sigma-Regel",
+      "Binomial-VD"
+     ],
+     "info": "Grenze gesucht."
+    },
+    {
+     "q": "„Mit welcher Wahrscheinlichkeit genau 16 Treffer?“",
+     "a": "Binomial-VD",
+     "w": [
+      "Binomial-KD",
+      "Normal-KD",
+      "Inverse Normal"
+     ],
+     "info": "Einzelwert, diskret."
+    },
+    {
+     "q": "„Auf lange Sicht ausgeglichen“",
+     "a": "Erwartungswert = Einsatz",
+     "w": [
+      "Sigma-Regel",
+      "Alternativtest",
+      "Logarithmus"
+     ],
+     "info": "Faires Spiel."
+    },
+    {
+     "q": "„Bestimmen Sie die Entscheidungsregel …“",
+     "a": "Kritische Zahl k mit α-Bedingung suchen",
+     "w": [
+      "2σ-Intervall um μ von H₁",
+      "β ≤ 5 % setzen",
+      "n vergrößern"
+     ],
+     "info": "α mit p₀."
+    },
+    {
+     "q": "„Wie oft mindestens …, damit mindestens eine …“",
+     "a": "Gegenereignis und Logarithmus",
+     "w": [
+      "Sigma-Regel",
+      "Normal-KD",
+      "Probieren mit zwei Treffern"
+     ],
+     "info": "n gesucht, ein Treffer."
+    },
+    {
+     "q": "„In welchem symmetrischen Intervall um μ liegt X mit 95 %?“",
+     "a": "μ ± 1,96σ, nach innen runden",
+     "w": [
+      "μ ± 0,95σ",
+      "0,95 · n",
+      "μ ± σ"
+     ],
+     "info": "Sigma-Regel."
+    },
+    {
+     "q": "„Ist das eine Normalverteilungsdichte?“",
+     "a": "Symmetrie, Wendestellen, Höhe und Fläche prüfen",
+     "w": [
+      "Nur auf die Glockenform schauen",
+      "μ ausrechnen",
+      "Binomial-KD verwenden"
+     ],
+     "info": "Höhe · σ · √(2π) muss 1 ergeben."
+    }
+   ]
+  }
+ ]
+}

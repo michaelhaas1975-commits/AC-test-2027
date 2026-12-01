@@ -1,0 +1,2406 @@
+{
+ "key": "bns-mathematik-tests",
+ "label": "Stochastik · Übungstests",
+ "description": "Sechs Tests zur Klausur Q3: Binomialverteilung, Sigma-Regeln, „dreimal mindestens“, Alternativtest und Normalverteilung. Viele Aufgaben zerlegen eine Klausuraufgabe in **Lösungsschritte** oder fragen nach dem **passenden Ansatz**; in jeder Lösung steht, wie du vorgehst und welcher Denkfehler zu welcher falschen Antwort führt.",
+ "rules_title": "So funktionieren die Tests",
+ "rules": [
+  "Tests 1 bis 5 haben je 20 Aufgaben und 30 Minuten, die Probeklausur (Test 6) 45 Minuten. Die Uhr läuft weiter, auch wenn du die App schließt; bei 0:00 wird automatisch abgegeben.",
+  "Halte Taschenrechner und Papier bereit. Rechne mit, statt zu raten: Die falschen Antworten entsprechen typischen Fehlern.",
+  "**Schritt-Aufgaben:** Ein grauer Kasten beschreibt eine Klausuraufgabe. Die folgenden Aufgaben gehen sie Schritt für Schritt durch, vom Festlegen der Zufallsgröße bis zum Antwortsatz. So übst du die Herangehensweise.",
+  "Gezählt wird die zuletzt angetippte Antwort. Mit „Markieren“ merkst du dir Aufgaben für einen zweiten Durchgang. Falsche Antworten kosten keine Punkte.",
+  "In der Auswertung beginnt jede Lösung mit dem Vorgehen. Tipp: Erst die Lösungen der Fehler lesen, dann den Test wiederholen."
+ ],
+ "tests": [
+  {
+   "name": "Test 1 · Bernoulli-Kette und Binomialverteilung: Ansatz und Übersetzung",
+   "level": "Grundlagen",
+   "minutes": 30,
+   "intro": "Die Aufgaben 7 bis 12 zerlegen eine Klausuraufgabe in ihre Lösungsschritte. Der Kasten mit dem Sachverhalt steht bei jedem Schritt dabei. Halte Taschenrechner und Papier bereit.",
+   "items": [
+    {
+     "num": 1,
+     "stem": [],
+     "question": "Welche Situation ist **keine** Bernoulli-Kette, auch nicht näherungsweise?",
+     "options": [
+      "Ein Würfel wird 10-mal geworfen; X zählt die Sechsen.",
+      "Aus einer Urne mit 5 roten und 5 blauen Kugeln werden 4 Kugeln ohne Zurücklegen gezogen; X zählt die roten.",
+      "Eine Münze wird 20-mal geworfen; X zählt, wie oft Kopf fällt.",
+      "Aus der Bevölkerung einer Großstadt werden 200 Personen zufällig ausgewählt; X zählt die Brillenträger."
+     ],
+     "answer": 1,
+     "answer_label": "B (Aus einer Urne mit 5 roten und 5 blauen Kugeln werden 4 Kugeln ohne Zurücklegen gezogen; X zählt die roten.)",
+     "solution": [
+      "**So gehst du vor:** Prüfe die drei Bedingungen. Zwei Ausgänge? Gleiche Trefferwahrscheinlichkeit in jeder Stufe? Unabhängige Durchführungen?",
+      "Bei 10 Kugeln ohne Zurücklegen ändert sich die Wahrscheinlichkeit für Rot nach jedem Zug deutlich (erst 5/10, dann 4/9 oder 5/9). Die Bedingung „gleiches p“ ist verletzt.",
+      "Bei der Großstadt wird zwar auch ohne Zurücklegen gezogen. Die Grundgesamtheit ist aber so groß, dass sich p praktisch nicht ändert; dort darfst du näherungsweise binomial rechnen und musst genau das begründen."
+     ]
+    },
+    {
+     "num": 2,
+     "stem": [],
+     "question": "Eine Aufgabe verlangt: „Begründen Sie, dass X binomialverteilt ist.“ Welche Antwort erfüllt den Operator **begründen** vollständig?",
+     "options": [
+      "X ist binomialverteilt, weil der Erwartungswert n · p beträgt.",
+      "Jeder Wurf endet mit Sechs oder keiner Sechs, die Wahrscheinlichkeit für eine Sechs ist bei jedem Wurf 1/6, und die Würfe beeinflussen sich nicht.",
+      "X ist binomialverteilt, weil n und p gegeben sind.",
+      "Es handelt sich um ein Zufallsexperiment, und alle Wahrscheinlichkeiten ergeben zusammen 1."
+     ],
+     "answer": 1,
+     "answer_label": "B (Jeder Wurf endet mit Sechs oder keiner Sechs, die Wahrscheinlichkeit für eine Sechs ist bei jedem Wurf 1/6, und die Würfe beeinflussen sich nicht.)",
+     "solution": [
+      "**So gehst du vor:** Die drei Bedingungen einer Bernoulli-Kette im Sachzusammenhang nennen: zwei Ausgänge, konstantes p, Unabhängigkeit.",
+      "Dass n und p gegeben sind oder alle Wahrscheinlichkeiten 1 ergeben, gilt für viele Verteilungen. Der Erwartungswert n · p ist eine Folge der Binomialverteilung, keine Begründung dafür."
+     ]
+    },
+    {
+     "num": 3,
+     "stem": [],
+     "question": "Was zählt der Binomialkoeffizient (n über k) in der Bernoulli-Formel $P(X = k) = $ (n über k) $· p^{k} · (1 − p)^{n−k}$?",
+     "options": [
+      "Die Anzahl aller Pfade der Bernoulli-Kette, also $2^{n}$",
+      "Die Anzahl der Pfade im Baumdiagramm mit genau k Treffern",
+      "Die Wahrscheinlichkeit eines einzelnen Pfades mit k Treffern",
+      "Die Anzahl der Treffer, die man im Mittel erwartet"
+     ],
+     "answer": 1,
+     "answer_label": "B (Die Anzahl der Pfade im Baumdiagramm mit genau k Treffern)",
+     "solution": [
+      "Der Faktor $p^{k} · (1 − p)^{n−k}$ ist die Wahrscheinlichkeit **eines** Pfades mit k Treffern (Pfadmultiplikationsregel). Der Binomialkoeffizient zählt, wie viele solcher Pfade es gibt (Pfadadditionsregel).",
+      "Die Anzahl aller Pfade ist $2^{n}$; die mittlere Trefferzahl ist der Erwartungswert n · p."
+     ]
+    },
+    {
+     "num": 4,
+     "stem": [],
+     "question": "Ohne Rechner: Eine faire Münze wird viermal geworfen. Wie groß ist die Wahrscheinlichkeit für genau zweimal Kopf?",
+     "options": [
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{16}$",
+      "$\\frac{1}{4}$"
+     ],
+     "answer": 0,
+     "answer_label": "A ($\\frac{3}{8}$)",
+     "solution": [
+      "(4 über 2) $= \\frac{4 · 3}{2 · 1} = 6$ Pfade, jeder mit der Wahrscheinlichkeit $0,5^{4} = \\frac{1}{16}$. Also $6 · \\frac{1}{16} = \\frac{3}{8}$.",
+      "$\\frac{1}{16}$ ist nur ein einzelner Pfad, der Binomialkoeffizient fehlt. $\\frac{1}{2}$ ist eine Intuition („Hälfte Kopf“), keine Rechnung."
+     ]
+    },
+    {
+     "num": 5,
+     "stem": [],
+     "question": "X ist binomialverteilt mit n = 36 und p = 0,5. Mit welchem Term lässt sich P(X = 27) berechnen?",
+     "options": [
+      "(36 über 27) $· 0,5^{27}$",
+      "$\\frac{27}{36}$",
+      "(36 über 27) $· 0,5^{36}$",
+      "$0,5^{27} · 0,5^{9}$"
+     ],
+     "answer": 2,
+     "answer_label": "C ((36 über 27) $· 0,5^{36}$)",
+     "solution": [
+      "Bernoulli-Formel: (36 über 27) $· 0,5^{27} · 0,5^{9}$, und $0,5^{27} · 0,5^{9} = 0,5^{36}$. Beim Operator „angeben“ genügt der Term.",
+      "Ohne Binomialkoeffizient erhältst du nur einen Pfad. Fehlt $0,5^{9}$, sind die 9 Nieten vergessen. 27/36 ist ein Anteil, keine Wahrscheinlichkeit."
+     ]
+    },
+    {
+     "num": 6,
+     "stem": [],
+     "question": "Ein Basketballspieler trifft Freiwürfe mit p = 0,8 und wirft 20-mal. Wie groß ist die Wahrscheinlichkeit für **genau** 16 Treffer?",
+     "options": [
+      "0,8",
+      "0,00005",
+      "0,2182",
+      "0,5886"
+     ],
+     "answer": 2,
+     "answer_label": "C (0,2182)",
+     "solution": [
+      "P(X = 16) = B(20; 0,8; 16) ≈ 0,2182. Am Rechner: Binomial-VD (Einzelwahrscheinlichkeit).",
+      "0,5886 ist P(X ≤ 16), also die kumulierte Funktion Binomial-KD statt Binomial-VD. 0,8 ist p selbst. 0,00005 ist ein einzelner Pfad ohne Binomialkoeffizient."
+     ]
+    },
+    {
+     "num": 7,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K1 · Aufgaben 7 bis 12",
+      "title": "Rücksendungen im Onlinehandel",
+      "paras": [
+       "Ein Onlinehändler weiß: 8 % aller Bestellungen werden zurückgeschickt. An einem Tag gehen 50 Bestellungen ein. Die Rücksendungen erfolgen unabhängig voneinander.",
+       "Gefragt ist unter anderem nach der Wahrscheinlichkeit, dass höchstens drei Bestellungen zurückgeschickt werden."
+      ]
+     },
+     "question": "Schritt 1 von 6: Wie legst du die Zufallsgröße fest?",
+     "options": [
+      "X: Anzahl der Rücksendungen unter den 50 Bestellungen; X ist binomialverteilt mit n = 50 und p = 0,08.",
+      "X: Anzahl der Bestellungen, die behalten werden; X ist binomialverteilt mit n = 50 und p = 0,08.",
+      "X: Anteil der Rücksendungen von 8 %; X ist binomialverteilt mit n = 50 und p = 0,08.",
+      "X: Anzahl der Bestellungen bis zur ersten Rücksendung; X ist binomialverteilt mit n = 50 und p = 0,08."
+     ],
+     "answer": 0,
+     "answer_label": "A (X: Anzahl der Rücksendungen unter den 50 Bestellungen; X ist binomialverteilt mit n = 50 und p = 0,08.)",
+     "solution": [
+      "**So gehst du vor:** Zufallsgröße als **Anzahl** der Treffer in Worten festlegen, dann n und p nennen. Treffer ist hier „Rücksendung“, also p = 0,08.",
+      "Zählt X die behaltenen Bestellungen, müsste p = 0,92 sein. Ein Anteil oder eine Wartezeit ist keine binomialverteilte Trefferzahl."
+     ]
+    },
+    {
+     "num": 8,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K1 · Aufgaben 7 bis 12",
+      "title": "Rücksendungen im Onlinehandel",
+      "paras": [
+       "Ein Onlinehändler weiß: 8 % aller Bestellungen werden zurückgeschickt. An einem Tag gehen 50 Bestellungen ein. Die Rücksendungen erfolgen unabhängig voneinander.",
+       "Gefragt ist unter anderem nach der Wahrscheinlichkeit, dass höchstens drei Bestellungen zurückgeschickt werden."
+      ]
+     },
+     "question": "Schritt 2 von 6: Wie übersetzt du „höchstens drei Rücksendungen“?",
+     "options": [
+      "P(X ≥ 3) = 1 − F(50; 0,08; 2)",
+      "P(X = 3) = B(50; 0,08; 3)",
+      "P(X ≤ 3) = F(50; 0,08; 3)",
+      "P(X < 3) = F(50; 0,08; 2)"
+     ],
+     "answer": 2,
+     "answer_label": "C (P(X ≤ 3) = F(50; 0,08; 3))",
+     "solution": [
+      "„Höchstens 3“ heißt 0, 1, 2 oder 3, also X ≤ 3. Das liefert die kumulierte Verteilungsfunktion direkt.",
+      "„Weniger als 3“ wäre X ≤ 2, „mindestens 3“ wäre X ≥ 3."
+     ]
+    },
+    {
+     "num": 9,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K1 · Aufgaben 7 bis 12",
+      "title": "Rücksendungen im Onlinehandel",
+      "paras": [
+       "Ein Onlinehändler weiß: 8 % aller Bestellungen werden zurückgeschickt. An einem Tag gehen 50 Bestellungen ein. Die Rücksendungen erfolgen unabhängig voneinander.",
+       "Gefragt ist unter anderem nach der Wahrscheinlichkeit, dass höchstens drei Bestellungen zurückgeschickt werden."
+      ]
+     },
+     "question": "Schritt 3 von 6: Welchen Wert hat P(X ≤ 3)?",
+     "options": [
+      "0,2260",
+      "0,4253",
+      "0,5747",
+      "0,1993"
+     ],
+     "answer": 1,
+     "answer_label": "B (0,4253)",
+     "solution": [
+      "Binomial-KD mit x = 3, N = 50, p = 0,08: F(50; 0,08; 3) ≈ 0,4253.",
+      "0,5747 ist die Gegenwahrscheinlichkeit (mehr als 3). 0,1993 ist P(X = 3). 0,2260 ist P(X ≤ 2), ein Fehler um eins."
+     ]
+    },
+    {
+     "num": 10,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K1 · Aufgaben 7 bis 12",
+      "title": "Rücksendungen im Onlinehandel",
+      "paras": [
+       "Ein Onlinehändler weiß: 8 % aller Bestellungen werden zurückgeschickt. An einem Tag gehen 50 Bestellungen ein. Die Rücksendungen erfolgen unabhängig voneinander.",
+       "Gefragt ist unter anderem nach der Wahrscheinlichkeit, dass höchstens drei Bestellungen zurückgeschickt werden."
+      ]
+     },
+     "question": "Schritt 4 von 6: Wie berechnest du die Wahrscheinlichkeit für **mindestens sechs** Rücksendungen?",
+     "options": [
+      "F(50; 0,08; 6)",
+      "1 − F(50; 0,08; 6)",
+      "1 − B(50; 0,08; 5)",
+      "1 − F(50; 0,08; 5)"
+     ],
+     "answer": 3,
+     "answer_label": "D (1 − F(50; 0,08; 5))",
+     "solution": [
+      "**So gehst du vor:** Bei „mindestens k“ ziehst du alles ab, was kleiner als k ist: P(X ≥ 6) = 1 − P(X ≤ 5) ≈ 1 − 0,7919 = 0,2081.",
+      "1 − F(6) berechnet „mehr als 6“ und lässt X = 6 weg. F(6) ist „höchstens 6“. 1 − B(5) zieht nur den einzelnen Wert 5 ab."
+     ]
+    },
+    {
+     "num": 11,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K1 · Aufgaben 7 bis 12",
+      "title": "Rücksendungen im Onlinehandel",
+      "paras": [
+       "Ein Onlinehändler weiß: 8 % aller Bestellungen werden zurückgeschickt. An einem Tag gehen 50 Bestellungen ein. Die Rücksendungen erfolgen unabhängig voneinander.",
+       "Gefragt ist unter anderem nach der Wahrscheinlichkeit, dass höchstens drei Bestellungen zurückgeschickt werden."
+      ]
+     },
+     "question": "Schritt 5 von 6: Wie berechnest du die Wahrscheinlichkeit für **drei bis sechs** Rücksendungen (einschließlich)?",
+     "options": [
+      "F(50; 0,08; 6) − F(50; 0,08; 2)",
+      "F(50; 0,08; 6) − F(50; 0,08; 3)",
+      "F(50; 0,08; 5) − F(50; 0,08; 2)",
+      "F(50; 0,08; 7) − F(50; 0,08; 2)"
+     ],
+     "answer": 0,
+     "answer_label": "A (F(50; 0,08; 6) − F(50; 0,08; 2))",
+     "solution": [
+      "Alle Werte bis 6, abzüglich aller Werte **unter** 3: F(6) − F(2) ≈ 0,8981 − 0,2260 = 0,6722.",
+      "F(6) − F(3) verliert X = 3. F(5) − F(2) verliert X = 6. F(7) − F(2) nimmt X = 7 hinzu. Ein kurzer Zahlenstrahl mit den markierten Werten verhindert diese Fehler."
+     ]
+    },
+    {
+     "num": 12,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K1 · Aufgaben 7 bis 12",
+      "title": "Rücksendungen im Onlinehandel",
+      "paras": [
+       "Ein Onlinehändler weiß: 8 % aller Bestellungen werden zurückgeschickt. An einem Tag gehen 50 Bestellungen ein. Die Rücksendungen erfolgen unabhängig voneinander.",
+       "Gefragt ist unter anderem nach der Wahrscheinlichkeit, dass höchstens drei Bestellungen zurückgeschickt werden."
+      ]
+     },
+     "question": "Schritt 6 von 6: Welcher Antwortsatz passt zu P(X ≤ 3) ≈ 0,4253?",
+     "options": [
+      "Mit einer Wahrscheinlichkeit von etwa 42,5 % werden an diesem Tag höchstens drei der 50 Bestellungen zurückgeschickt.",
+      "Höchstens 3 % der Bestellungen werden mit einer Wahrscheinlichkeit von 42,5 % zurückgeschickt.",
+      "Etwa 42,5 % der Bestellungen werden zurückgeschickt.",
+      "Es werden etwa 42,5 Bestellungen zurückgeschickt."
+     ],
+     "answer": 0,
+     "answer_label": "A (Mit einer Wahrscheinlichkeit von etwa 42,5 % werden an diesem Tag höchstens drei der 50 Bestellungen zurückgeschickt.)",
+     "solution": [
+      "Der Antwortsatz nennt die Wahrscheinlichkeit und das Ereignis im Sachzusammenhang.",
+      "Die anderen Sätze verwechseln die Wahrscheinlichkeit mit dem Anteil der Rücksendungen (8 %) oder mit einer Anzahl."
+     ]
+    },
+    {
+     "num": 13,
+     "stem": [],
+     "question": "Freiwürfe mit n = 20 und p = 0,8: Wie groß ist die Wahrscheinlichkeit für **weniger als 15** Treffer?",
+     "options": [
+      "0,8042",
+      "0,3704",
+      "0,1958",
+      "0,1091"
+     ],
+     "answer": 2,
+     "answer_label": "C (0,1958)",
+     "solution": [
+      "„Weniger als 15“ heißt X ≤ 14: F(20; 0,8; 14) ≈ 0,1958.",
+      "0,3704 ist F(15), der Fehler um eins. 0,8042 ist das Gegenereignis. 0,1091 ist P(X = 14)."
+     ]
+    },
+    {
+     "num": 14,
+     "stem": [],
+     "question": "Ein Mitschüler rechnet für n = 20, p = 0,8: „P(X ≥ 18) = 1 − F(20; 0,8; 18) ≈ 0,0692“. Wie beurteilst du das?",
+     "options": [
+      "Richtig, so wird „mindestens 18“ übersetzt.",
+      "Falsch: richtig wäre 1 − F(20; 0,8; 19) ≈ 0,0115.",
+      "Falsch: X = 18 gehört dazu; richtig ist 1 − F(20; 0,8; 17) ≈ 0,2061.",
+      "Falsch: richtig wäre F(20; 0,8; 18) ≈ 0,9308."
+     ],
+     "answer": 2,
+     "answer_label": "C (Falsch: X = 18 gehört dazu; richtig ist 1 − F(20; 0,8; 17) ≈ 0,2061.)",
+     "solution": [
+      "**Fehleranalyse:** Verständnisfehler bei der Übersetzung. 1 − F(18) zieht auch X = 18 ab und berechnet damit „mehr als 18“.",
+      "F(18) wäre „höchstens 18“. 1 − F(19) wäre „mindestens 20“."
+     ]
+    },
+    {
+     "num": 15,
+     "stem": [],
+     "question": "Deine Tabelle reicht nur bis p = 0,5. Wie bestimmst du P(X ≤ 15) für n = 20 und p = 0,8?",
+     "options": [
+      "F(20; 0,2; 5)",
+      "Über die Nieten Y = 20 − X mit p = 0,2: P(X ≤ 15) = P(Y ≥ 5) = 1 − F(20; 0,2; 4)",
+      "F(20; 0,2; 15)",
+      "1 − F(20; 0,2; 5)"
+     ],
+     "answer": 1,
+     "answer_label": "B (Über die Nieten Y = 20 − X mit p = 0,2: P(X ≤ 15) = P(Y ≥ 5) = 1 − F(20; 0,2; 4))",
+     "solution": [
+      "X ≤ 15 Treffer bedeutet Y ≥ 5 Nieten. Also 1 − F(20; 0,2; 4) ≈ 1 − 0,6296 = 0,3704; das stimmt mit dem Rechnerwert überein.",
+      "Wer nur p durch 1 − p ersetzt und k stehen lässt, rechnet ein anderes Ereignis. 1 − F(5) ist ein Fehler um eins."
+     ]
+    },
+    {
+     "num": 16,
+     "stem": [],
+     "question": "Wo liegt der höchste Balken im Histogramm der Binomialverteilung mit n = 50 und p = 0,08?",
+     "options": [
+      "Bei k = 8",
+      "Bei k = 25",
+      "Zwischen 3 und 4, bei k = 3,68",
+      "Bei k = 4"
+     ],
+     "answer": 3,
+     "answer_label": "D (Bei k = 4)",
+     "solution": [
+      "Der Erwartungswert ist μ = 50 · 0,08 = 4. Bei ganzzahligem μ liegt der höchste Balken genau dort: P(X = 4) ≈ 0,2037 > P(X = 3) ≈ 0,1993.",
+      "k = 8 verwechselt p in Prozent mit k. k = 25 ist n/2 und gilt nur für p = 0,5. Ein Balken liegt immer bei einer ganzen Zahl."
+     ]
+    },
+    {
+     "num": 17,
+     "stem": [],
+     "question": "Das Histogramm einer Binomialverteilung ist symmetrisch. Was folgt daraus?",
+     "options": [
+      "Der Erwartungswert ist ganzzahlig",
+      "n ist gerade",
+      "n ist groß",
+      "p = 0,5"
+     ],
+     "answer": 3,
+     "answer_label": "D (p = 0,5)",
+     "solution": [
+      "Nur für p = 0,5 sind Treffer und Nieten gleich wahrscheinlich; dann gilt P(X = k) = P(X = n − k), und das Histogramm ist symmetrisch zu μ = n/2.",
+      "Für p ≠ 0,5 ist die Verteilung schief, egal wie groß oder gerade n ist; bei großem n wird sie nur annähernd symmetrisch."
+     ]
+    },
+    {
+     "num": 18,
+     "stem": [],
+     "question": "Ohne Rechner: Eine faire Münze wird dreimal geworfen. Wie groß ist die Wahrscheinlichkeit für **höchstens zweimal** Kopf?",
+     "options": [
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{7}{8}$"
+     ],
+     "answer": 3,
+     "answer_label": "D ($\\frac{7}{8}$)",
+     "solution": [
+      "**So gehst du vor:** Gegenereignis nutzen. „Höchstens zweimal“ ist alles außer „dreimal Kopf“: $1 − 0,5^{3} = 1 − \\frac{1}{8} = \\frac{7}{8}$.",
+      "$\\frac{3}{8}$ ist P(X = 2) allein, $\\frac{1}{8}$ das Gegenereignis selbst."
+     ]
+    },
+    {
+     "num": 19,
+     "stem": [],
+     "question": "Prüfe die Aussagen für eine binomialverteilte Zufallsgröße X.",
+     "statements": [
+      "P(X > 17) = P(X ≥ 18)",
+      "P(X < 15) = P(X ≤ 15)"
+     ],
+     "options": [
+      "Nur Aussage I ist richtig.",
+      "Nur Aussage II ist richtig.",
+      "Beide Aussagen sind richtig.",
+      "Keine der beiden Aussagen ist richtig."
+     ],
+     "answer": 0,
+     "answer_label": "A (Nur I)",
+     "solution": [
+      "**I ist richtig.** X nimmt nur ganze Zahlen an; „mehr als 17“ beginnt bei 18.",
+      "**II ist falsch.** P(X < 15) = P(X ≤ 14). Der Wert 15 fehlt links. Bei der Normalverteilung wäre II richtig, weil dort P(X = 15) = 0 ist."
+     ]
+    },
+    {
+     "num": 20,
+     "stem": [],
+     "question": "Welche Reihenfolge führt in einer Stochastikaufgabe am sichersten zur vollen Punktzahl?",
+     "options": [
+      "Ereignis übersetzen → rechnen → Verteilung begründen → Zufallsgröße festlegen",
+      "Antwortsatz vorformulieren → Zahl einsetzen → Zufallsgröße festlegen",
+      "Rechner bedienen → Ergebnis notieren → Antwortsatz → Zufallsgröße ergänzen",
+      "Zufallsgröße festlegen → Verteilung begründen → Ereignis übersetzen → rechnen und dokumentieren → Antwortsatz"
+     ],
+     "answer": 3,
+     "answer_label": "D (Zufallsgröße festlegen → Verteilung begründen → Ereignis übersetzen → rechnen und dokumentieren → Antwortsatz)",
+     "solution": [
+      "Die fünf Schritte bauen aufeinander auf: Ohne festgelegte Zufallsgröße kannst du kein Ereignis übersetzen, ohne Übersetzung keine Rechnung.",
+      "Auch bei einem falschen Endergebnis bringen Zufallsgröße, Verteilung und Ansatz Punkte. Eine Rechnerzahl ohne Ansatz bringt kaum etwas."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Test 2 · Erwartungswert, Standardabweichung und Sigma-Regeln",
+   "level": "Grundlagen und Anwendung",
+   "minutes": 30,
+   "intro": "Die Aufgaben 10 bis 15 zerlegen eine Klausuraufgabe zu den Sigma-Regeln in Schritte. Halte Taschenrechner und Papier bereit.",
+   "items": [
+    {
+     "num": 1,
+     "stem": [],
+     "question": "Freiwürfe mit n = 20 und p = 0,8: Welche Kenngrößen hat X?",
+     "options": [
+      "μ = 16 und σ = 4",
+      "μ = 16 und σ = 3,2",
+      "μ = 16 und σ ≈ 1,79",
+      "μ = 4 und σ ≈ 1,79"
+     ],
+     "answer": 2,
+     "answer_label": "C (μ = 16 und σ ≈ 1,79)",
+     "solution": [
+      "μ = n · p = 16, σ = $\\sqrt{20 · 0,8 · 0,2}$ = $\\sqrt{3,2}$ ≈ 1,79.",
+      "3,2 ist die Varianz, die Wurzel fehlt. σ = 4 ist $\\sqrt{16}$, also die Wurzel aus μ. μ = 4 entsteht mit n · (1 − p), also durch Zählen der Nieten."
+     ]
+    },
+    {
+     "num": 2,
+     "stem": [],
+     "question": "Ohne Rechner: Welche Standardabweichung hat X bei n = 100 und p = 0,2?",
+     "options": [
+      "σ = 20",
+      "σ = 16",
+      "σ = 2",
+      "σ = 4"
+     ],
+     "answer": 3,
+     "answer_label": "D (σ = 4)",
+     "solution": [
+      "$σ = \\sqrt{100 · 0,2 · 0,8} = \\sqrt{16} = 4$.",
+      "16 ist die Varianz, 20 der Erwartungswert, 2 ist $\\sqrt{4}$ mit einem Rechenfehler bei 0,2 · 0,8."
+     ]
+    },
+    {
+     "num": 3,
+     "stem": [],
+     "question": "Bei welcher Kombination ist σ = 3 genau?",
+     "options": [
+      "n = 9, p = 0,5",
+      "n = 36, p = 0,25",
+      "n = 18, p = 0,5",
+      "n = 36, p = 0,5"
+     ],
+     "answer": 3,
+     "answer_label": "D (n = 36, p = 0,5)",
+     "solution": [
+      "$\\sqrt{36 · 0,5 · 0,5} = \\sqrt{9} = 3$. Solche Kombinationen sind im hilfsmittelfreien Teil beliebt.",
+      "n = 9 liefert σ = 1,5, n = 36 mit p = 0,25 liefert σ ≈ 2,60, n = 18 liefert σ ≈ 2,12."
+     ]
+    },
+    {
+     "num": 4,
+     "stem": [],
+     "question": "Ein Glücksrad wird 100-mal gedreht. X zählt „Blau“ (Wahrscheinlichkeit p), Y zählt „Gelb“ (Wahrscheinlichkeit 1 − p) mit p ≠ 0,5.",
+     "statements": [
+      "X und Y haben dieselbe Standardabweichung.",
+      "X und Y haben denselben Erwartungswert."
+     ],
+     "options": [
+      "Nur Aussage I ist richtig.",
+      "Nur Aussage II ist richtig.",
+      "Beide Aussagen sind richtig.",
+      "Keine der beiden Aussagen ist richtig."
+     ],
+     "answer": 0,
+     "answer_label": "A (Nur I)",
+     "solution": [
+      "**I ist richtig.** $σ_{X} = \\sqrt{100 · p · (1 − p)}$ und $σ_{Y} = \\sqrt{100 · (1 − p) · p}$ sind gleich, weil die Faktoren nur vertauscht sind. Anschaulich: Y = 100 − X ist das gespiegelte Histogramm.",
+      "**II ist falsch.** E(X) = 100p und E(Y) = 100(1 − p) stimmen nur für p = 0,5 überein."
+     ]
+    },
+    {
+     "num": 5,
+     "stem": [],
+     "question": "Für welches p ist die Standardabweichung bei festem n am größten?",
+     "options": [
+      "p = 1",
+      "p = 0,5",
+      "Das hängt von n ab",
+      "p möglichst klein"
+     ],
+     "answer": 1,
+     "answer_label": "B (p = 0,5)",
+     "solution": [
+      "p(1 − p) ist eine nach unten geöffnete Parabel mit dem Scheitel bei p = 0,5. Dort ist die Streuung am größten.",
+      "Für p = 1 (oder p = 0) gibt es gar keine Streuung, weil jedes Ergebnis feststeht."
+     ]
+    },
+    {
+     "num": 6,
+     "stem": [],
+     "question": "Ein Würfelspiel kostet 1 € Einsatz. Bei einer Sechs werden 4 € ausgezahlt, bei einer Fünf 1 €, sonst nichts. Welchen Erwartungswert hat der **Gewinn** G?",
+     "options": [
+      "E(G) = 0 €",
+      "E(G) = −$\\frac{1}{6}$ € ≈ −0,17 €",
+      "E(G) = −1 €",
+      "E(G) = $\\frac{5}{6}$ € ≈ 0,83 €"
+     ],
+     "answer": 1,
+     "answer_label": "B (E(G) = −$\\frac{1}{6}$ € ≈ −0,17 €)",
+     "solution": [
+      "**So gehst du vor:** Gewinn = Auszahlung − Einsatz für jeden Fall, dann Tabelle der Verteilung, dann E(G) = Σ g · P(G = g).",
+      "Gewinne 3 €, 0 €, −1 € mit 1/6, 1/6, 4/6: E(G) = 3/6 + 0 − 4/6 = −1/6.",
+      "5/6 € ist die erwartete **Auszahlung**, der Einsatz ist nicht abgezogen. −1 € wäre der Verlust in jedem Spiel."
+     ]
+    },
+    {
+     "num": 7,
+     "stem": [],
+     "question": "Ein Spiel: Einsatz 1 €, eine faire Münze wird zweimal geworfen. Bei genau einmal Kopf gibt es 1 €, bei zweimal Kopf x €, sonst nichts. Für welches x ist das Spiel fair?",
+     "options": [
+      "x = 4",
+      "x = 1",
+      "x = 3",
+      "x = 2"
+     ],
+     "answer": 3,
+     "answer_label": "D (x = 2)",
+     "solution": [
+      "**So gehst du vor:** Fair heißt: erwartete Auszahlung = Einsatz. P(einmal Kopf) = 2 · 0,5 · 0,5 = 1/2, P(zweimal Kopf) = 1/4.",
+      "1 · 1/2 + x · 1/4 = 1 ⇒ x = 2.",
+      "x = 3 entsteht, wenn bei „einmal Kopf“ der Faktor 2 für die zwei Pfade fehlt (1/4 statt 1/2). x = 4 entsteht, wenn die Auszahlung für einmal Kopf vergessen wird."
+     ]
+    },
+    {
+     "num": 8,
+     "stem": [],
+     "question": "In einer Lösung steht: „E(G) ≈ −0,17 €“. Wie deutest du diesen Wert richtig?",
+     "options": [
+      "In jedem einzelnen Spiel verliert man genau 17 Cent.",
+      "Man verliert mit einer Wahrscheinlichkeit von 17 %.",
+      "Nach 17 Spielen hat man einen Euro verloren.",
+      "Auf lange Sicht verliert man im Mittel etwa 17 Cent pro Spiel."
+     ],
+     "answer": 3,
+     "answer_label": "D (Auf lange Sicht verliert man im Mittel etwa 17 Cent pro Spiel.)",
+     "solution": [
+      "Der Erwartungswert ist der Mittelwert bei sehr vielen Wiederholungen. In einem einzelnen Spiel gewinnt man 3 €, 0 € oder verliert 1 €; −0,17 € kommt nie tatsächlich vor.",
+      "Ein Erwartungswert ist keine Wahrscheinlichkeit."
+     ]
+    },
+    {
+     "num": 9,
+     "stem": [],
+     "question": "Bei welcher Binomialverteilung darfst du die Sigma-Regeln anwenden?",
+     "options": [
+      "n = 200, p = 0,8",
+      "n = 36, p = 0,5",
+      "n = 50, p = 0,08",
+      "n = 20, p = 0,8"
+     ],
+     "answer": 0,
+     "answer_label": "A (n = 200, p = 0,8)",
+     "solution": [
+      "Laplace-Bedingung σ > 3: Für n = 200, p = 0,8 ist σ = $\\sqrt{32}$ ≈ 5,66.",
+      "n = 36, p = 0,5 liefert σ = 3, also **nicht größer** als 3. n = 50, p = 0,08 liefert σ ≈ 1,92, n = 20, p = 0,8 liefert σ ≈ 1,79."
+     ]
+    },
+    {
+     "num": 10,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K2 · Aufgaben 10 bis 15",
+      "title": "Eine Saison an der Freiwurflinie",
+      "paras": [
+       "Ein Basketballspieler trifft Freiwürfe mit einer Wahrscheinlichkeit von 80 %. In einer Saison wirft er 200 Freiwürfe. X ist die Anzahl seiner Treffer.",
+       "Gesucht ist das 2σ-Intervall um den Erwartungswert und eine Bewertung eines Saisonergebnisses."
+      ]
+     },
+     "question": "Schritt 1 von 6: Welche Kenngrößen hat X?",
+     "options": [
+      "μ = 160, σ ≈ 12,65",
+      "μ = 160, σ = 32",
+      "μ = 160, σ ≈ 5,66",
+      "μ = 40, σ ≈ 5,66"
+     ],
+     "answer": 2,
+     "answer_label": "C (μ = 160, σ ≈ 5,66)",
+     "solution": [
+      "μ = 200 · 0,8 = 160, σ = $\\sqrt{200 · 0,8 · 0,2}$ = $\\sqrt{32}$ ≈ 5,66.",
+      "32 ist die Varianz. μ = 40 zählt die Fehlwürfe. 12,65 ist $\\sqrt{160}$."
+     ]
+    },
+    {
+     "num": 11,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K2 · Aufgaben 10 bis 15",
+      "title": "Eine Saison an der Freiwurflinie",
+      "paras": [
+       "Ein Basketballspieler trifft Freiwürfe mit einer Wahrscheinlichkeit von 80 %. In einer Saison wirft er 200 Freiwürfe. X ist die Anzahl seiner Treffer.",
+       "Gesucht ist das 2σ-Intervall um den Erwartungswert und eine Bewertung eines Saisonergebnisses."
+      ]
+     },
+     "question": "Schritt 2 von 6: Darfst du hier die Sigma-Regeln verwenden?",
+     "options": [
+      "Nein, weil n · p größer als 100 ist.",
+      "Ja, denn σ ≈ 5,66 > 3 (Laplace-Bedingung).",
+      "Die Prüfung ist überflüssig, Sigma-Regeln gelten immer.",
+      "Ja, weil n größer als 30 ist."
+     ],
+     "answer": 1,
+     "answer_label": "B (Ja, denn σ ≈ 5,66 > 3 (Laplace-Bedingung).)",
+     "solution": [
+      "Die Bedingung lautet σ > 3. Schreib die Prüfung in der Klausur ausdrücklich hin, sie gibt einen Punkt.",
+      "„n > 30“ ist eine Faustregel aus anderen Zusammenhängen und reicht hier nicht."
+     ]
+    },
+    {
+     "num": 12,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K2 · Aufgaben 10 bis 15",
+      "title": "Eine Saison an der Freiwurflinie",
+      "paras": [
+       "Ein Basketballspieler trifft Freiwürfe mit einer Wahrscheinlichkeit von 80 %. In einer Saison wirft er 200 Freiwürfe. X ist die Anzahl seiner Treffer.",
+       "Gesucht ist das 2σ-Intervall um den Erwartungswert und eine Bewertung eines Saisonergebnisses."
+      ]
+     },
+     "question": "Schritt 3 von 6: Welche Grenzen hat das 2σ-Intervall?",
+     "options": [
+      "[154,34; 165,66]",
+      "[96; 224]",
+      "[148,69; 171,31]",
+      "[156; 164]"
+     ],
+     "answer": 2,
+     "answer_label": "C ([148,69; 171,31])",
+     "solution": [
+      "μ ± 2σ = 160 ± 2 · 5,66 = 160 ± 11,31.",
+      "[96; 224] entsteht mit der Varianz 32 statt σ. Das zweite Intervall ist nur μ ± σ. [156; 164] ist μ ± 4 mit einer erfundenen Breite."
+     ]
+    },
+    {
+     "num": 13,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K2 · Aufgaben 10 bis 15",
+      "title": "Eine Saison an der Freiwurflinie",
+      "paras": [
+       "Ein Basketballspieler trifft Freiwürfe mit einer Wahrscheinlichkeit von 80 %. In einer Saison wirft er 200 Freiwürfe. X ist die Anzahl seiner Treffer.",
+       "Gesucht ist das 2σ-Intervall um den Erwartungswert und eine Bewertung eines Saisonergebnisses."
+      ]
+     },
+     "question": "Schritt 4 von 6: Welche Trefferzahlen liegen im 2σ-Intervall?",
+     "options": [
+      "148 ≤ X ≤ 172",
+      "149 ≤ X ≤ 172",
+      "149 ≤ X ≤ 171",
+      "148 ≤ X ≤ 171"
+     ],
+     "answer": 2,
+     "answer_label": "C (149 ≤ X ≤ 171)",
+     "solution": [
+      "**So gehst du vor:** Nach innen runden. Die untere Grenze 148,69 wird auf 149 aufgerundet, die obere 171,31 auf 171 abgerundet. Nur ganze Zahlen **innerhalb** der Grenzen gehören dazu.",
+      "148 und 172 liegen außerhalb des Intervalls."
+     ]
+    },
+    {
+     "num": 14,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K2 · Aufgaben 10 bis 15",
+      "title": "Eine Saison an der Freiwurflinie",
+      "paras": [
+       "Ein Basketballspieler trifft Freiwürfe mit einer Wahrscheinlichkeit von 80 %. In einer Saison wirft er 200 Freiwürfe. X ist die Anzahl seiner Treffer.",
+       "Gesucht ist das 2σ-Intervall um den Erwartungswert und eine Bewertung eines Saisonergebnisses."
+      ]
+     },
+     "question": "Schritt 5 von 6: Mit welcher Wahrscheinlichkeit liegt X laut Sigma-Regel in diesem Intervall?",
+     "options": [
+      "Etwa 95,4 %",
+      "Etwa 99,7 %",
+      "Etwa 68,3 %",
+      "Genau 95 %"
+     ],
+     "answer": 0,
+     "answer_label": "A (Etwa 95,4 %)",
+     "solution": [
+      "2σ-Regel: etwa 95,4 %. Der exakte Binomialwert F(171) − F(148) beträgt 0,9585; die Sigma-Regel ist eine Näherung.",
+      "68,3 % gehört zu 1σ, 99,7 % zu 3σ, 95 % zu 1,96σ."
+     ]
+    },
+    {
+     "num": 15,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K2 · Aufgaben 10 bis 15",
+      "title": "Eine Saison an der Freiwurflinie",
+      "paras": [
+       "Ein Basketballspieler trifft Freiwürfe mit einer Wahrscheinlichkeit von 80 %. In einer Saison wirft er 200 Freiwürfe. X ist die Anzahl seiner Treffer.",
+       "Gesucht ist das 2σ-Intervall um den Erwartungswert und eine Bewertung eines Saisonergebnisses."
+      ]
+     },
+     "question": "Schritt 6 von 6: Der Spieler trifft in der Saison nur 145-mal. Wie bewertest du das?",
+     "options": [
+      "Bei p = 0,8 sind 145 Treffer unmöglich.",
+      "Das beweist, dass seine Trefferquote unter 80 % gesunken ist.",
+      "145 liegt außerhalb des 2σ-Intervalls; das Ergebnis ist bei p = 0,8 ungewöhnlich und spricht für eine gesunkene Trefferquote.",
+      "145 liegt im 2σ-Intervall und ist deshalb unauffällig."
+     ],
+     "answer": 2,
+     "answer_label": "C (145 liegt außerhalb des 2σ-Intervalls; das Ergebnis ist bei p = 0,8 ungewöhnlich und spricht für eine gesunkene Trefferquote.)",
+     "solution": [
+      "Ein Ergebnis außerhalb des 2σ-Intervalls tritt nur mit etwa 4,6 % Wahrscheinlichkeit auf. Es ist auffällig, aber kein Beweis; genau diese Logik steckt in jedem Hypothesentest.",
+      "Unmöglich ist es nicht, nur unwahrscheinlich."
+     ]
+    },
+    {
+     "num": 16,
+     "stem": [],
+     "question": "Welcher Faktor gehört zum symmetrischen Intervall μ ± c · σ, in dem X mit etwa **95 %** liegt?",
+     "options": [
+      "c = 1,96",
+      "c = 2,58",
+      "c = 2",
+      "c = 1,64"
+     ],
+     "answer": 0,
+     "answer_label": "A (c = 1,96)",
+     "solution": [
+      "1,96σ ↔ 95 %, 1,64σ ↔ 90 %, 2,58σ ↔ 99 %. Der Faktor 2 gehört zu 95,4 %.",
+      "Lies genau, ob die Aufgabe „95 %“ oder „2σ“ verlangt."
+     ]
+    },
+    {
+     "num": 17,
+     "stem": [],
+     "question": "Ein Mitschüler bestimmt das 2σ-Intervall für μ = 160 und Varianz 32 als [160 − 64; 160 + 64]. Welcher Fehler liegt vor?",
+     "options": [
+      "Er hätte nach außen runden müssen.",
+      "Die Rechnung ist richtig.",
+      "Er hätte 2 · 160 rechnen müssen.",
+      "Er hat die Varianz statt der Standardabweichung eingesetzt."
+     ],
+     "answer": 3,
+     "answer_label": "D (Er hat die Varianz statt der Standardabweichung eingesetzt.)",
+     "solution": [
+      "**Fehleranalyse:** Verständnisfehler. 2 · 32 = 64 benutzt die Varianz. Richtig ist 2σ = 2 · $\\sqrt{32}$ ≈ 11,31.",
+      "Ein Intervall von 96 bis 224 Treffern bei 200 Würfen hätte dir als Plausibilitätskontrolle auffallen müssen."
+     ]
+    },
+    {
+     "num": 18,
+     "stem": [],
+     "question": "Ohne Rechner: n = 36, p = 0,5. Welche Werte von X liegen im Intervall [μ − 0,5σ; μ + 0,5σ]?",
+     "options": [
+      "17, 18 und 19",
+      "16 bis 20",
+      "15 bis 21",
+      "Nur 18"
+     ],
+     "answer": 0,
+     "answer_label": "A (17, 18 und 19)",
+     "solution": [
+      "μ = 18, σ = 3, also [18 − 1,5; 18 + 1,5] = [16,5; 19,5]. Darin liegen 17, 18, 19.",
+      "16 bis 20 wäre μ ± σ ohne den Faktor 0,5. 15 bis 21 entsteht mit σ = 3 statt 0,5σ = 1,5 und zusätzlichem Runden nach außen."
+     ]
+    },
+    {
+     "num": 19,
+     "stem": [],
+     "question": "Ohne Rechner: Am Histogramm von B(36; 0,5) liest du ab: P(X = 17) ≈ 0,125, P(X = 18) ≈ 0,13, P(X = 19) ≈ 0,125. Welcher Näherungswert ergibt sich für P(17 ≤ X ≤ 19)?",
+     "options": [
+      "Etwa 0,13",
+      "Etwa 0,38",
+      "Etwa 0,25",
+      "Etwa 0,68"
+     ],
+     "answer": 1,
+     "answer_label": "B (Etwa 0,38)",
+     "solution": [
+      "Balkenhöhen addieren: 0,125 + 0,13 + 0,125 = 0,38. Exakt: 0,3823.",
+      "0,13 ist nur der mittlere Balken, 0,25 nur die beiden äußeren. 0,68 ist die 1σ-Regel, gehört aber nicht zu einem 0,5σ-Intervall."
+     ]
+    },
+    {
+     "num": 20,
+     "stem": [],
+     "question": "Eine Aufgabe fragt: „In welchem zum Erwartungswert symmetrischen Intervall liegt die Trefferzahl mit etwa 90 %?“ Wie gehst du vor?",
+     "options": [
+      "μ ± σ bestimmen und 90 % dazuschreiben",
+      "μ und σ berechnen, σ > 3 prüfen, Grenzen μ ± 1,64σ bestimmen und nach innen runden",
+      "Grenzen μ ± 0,9σ bestimmen",
+      "0,9 · n als obere Grenze nehmen"
+     ],
+     "answer": 1,
+     "answer_label": "B (μ und σ berechnen, σ > 3 prüfen, Grenzen μ ± 1,64σ bestimmen und nach innen runden)",
+     "solution": [
+      "Die Sigma-Regeln ordnen Wahrscheinlichkeiten feste Faktoren zu: 90 % gehört zu 1,64σ.",
+      "Der Faktor ist keine Prozentzahl; 0,9σ hat keine Bedeutung."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Test 3 · Problemlösen: n, p oder k gesucht („dreimal mindestens“)",
+   "level": "Anwendung",
+   "minutes": 30,
+   "intro": "Die Aufgaben 2 bis 7 führen dich Schritt für Schritt durch eine „dreimal mindestens“-Aufgabe. Halte Taschenrechner und Papier bereit.",
+   "items": [
+    {
+     "num": 1,
+     "stem": [],
+     "question": "Du liest: „Wie oft muss man mindestens würfeln, damit man mit einer Wahrscheinlichkeit von mindestens 90 % mindestens eine Sechs erhält?“ Welcher Ansatz passt?",
+     "options": [
+      "Erwartungswert n · 1/6 = 1 setzen und nach n auflösen",
+      "Normalverteilung mit μ = 1 verwenden",
+      "n ist gesucht: 1 − (5/6)ⁿ ≥ 0,9 aufstellen und mit dem Logarithmus lösen",
+      "F(n; 1/6; 1) ≥ 0,9 aufstellen"
+     ],
+     "answer": 2,
+     "answer_label": "C (n ist gesucht: 1 − (5/6)ⁿ ≥ 0,9 aufstellen und mit dem Logarithmus lösen)",
+     "solution": [
+      "**Signalwörter:** „Wie oft mindestens“ heißt n gesucht, „mindestens eine“ heißt Gegenereignis „keine“. Das ergibt 1 − P(X = 0) ≥ 0,9.",
+      "n · 1/6 = 1 beschreibt nur, wann man im Mittel eine Sechs erwartet; über die Wahrscheinlichkeit von 90 % sagt das nichts. F(n; 1/6; 1) ist „höchstens eine“."
+     ]
+    },
+    {
+     "num": 2,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K3 · Aufgaben 2 bis 7",
+      "title": "Mindestens eine Sechs",
+      "paras": [
+       "Ein fairer Würfel wird n-mal geworfen. X ist die Anzahl der Sechsen.",
+       "Bestimme, wie oft man mindestens würfeln muss, damit man mit einer Wahrscheinlichkeit von mindestens 90 % mindestens eine Sechs erhält."
+      ]
+     },
+     "question": "Schritt 1 von 6: Welche Bedingung stellst du auf?",
+     "options": [
+      "P(X ≥ 1) ≥ 0,9",
+      "P(X = 1) ≥ 0,9",
+      "P(X ≤ 1) ≥ 0,9",
+      "P(X ≥ 1) ≤ 0,9"
+     ],
+     "answer": 0,
+     "answer_label": "A (P(X ≥ 1) ≥ 0,9)",
+     "solution": [
+      "**So gehst du vor:** Den Aufgabensatz Wort für Wort übersetzen: „mindestens eine Sechs“ → X ≥ 1, „mit mindestens 90 %“ → ≥ 0,9.",
+      "X = 1 wäre „genau eine“, X ≤ 1 „höchstens eine“."
+     ]
+    },
+    {
+     "num": 3,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K3 · Aufgaben 2 bis 7",
+      "title": "Mindestens eine Sechs",
+      "paras": [
+       "Ein fairer Würfel wird n-mal geworfen. X ist die Anzahl der Sechsen.",
+       "Bestimme, wie oft man mindestens würfeln muss, damit man mit einer Wahrscheinlichkeit von mindestens 90 % mindestens eine Sechs erhält."
+      ]
+     },
+     "question": "Schritt 2 von 6: Wie lautet die Bedingung nach dem Wechsel zum Gegenereignis?",
+     "options": [
+      "1 − $(\\frac{5}{6})^{n}$ ≥ 0,9",
+      "1 − n · $\\frac{1}{6}$ ≥ 0,9",
+      "$(\\frac{5}{6})^{n}$ ≥ 0,9",
+      "1 − $(\\frac{1}{6})^{n}$ ≥ 0,9"
+     ],
+     "answer": 0,
+     "answer_label": "A (1 − $(\\frac{5}{6})^{n}$ ≥ 0,9)",
+     "solution": [
+      "P(X ≥ 1) = 1 − P(X = 0), und P(X = 0) = $(\\frac{5}{6})^{n}$: n-mal hintereinander keine Sechs.",
+      "$(\\frac{1}{6})^{n}$ wäre „n-mal eine Sechs“. Wahrscheinlichkeiten von Würfen werden multipliziert, nicht wie in der letzten Option addiert."
+     ]
+    },
+    {
+     "num": 4,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K3 · Aufgaben 2 bis 7",
+      "title": "Mindestens eine Sechs",
+      "paras": [
+       "Ein fairer Würfel wird n-mal geworfen. X ist die Anzahl der Sechsen.",
+       "Bestimme, wie oft man mindestens würfeln muss, damit man mit einer Wahrscheinlichkeit von mindestens 90 % mindestens eine Sechs erhält."
+      ]
+     },
+     "question": "Schritt 3 von 6: Aus $(\\frac{5}{6})^{n}$ ≤ 0,1 folgt n · ln($\\frac{5}{6}$) ≤ ln(0,1). Was passiert beim Teilen durch ln($\\frac{5}{6}$)?",
+     "options": [
+      "Nichts, das Zeichen bleibt: n ≤ $\\frac{ln(0,1)}{ln(5/6)}$",
+      "Das Ungleichheitszeichen dreht sich um, weil ln($\\frac{5}{6}$) negativ ist: n ≥ $\\frac{ln(0,1)}{ln(5/6)}$",
+      "Man darf nicht durch einen Logarithmus teilen; man muss probieren.",
+      "Das Zeichen dreht sich um, weil ln(0,1) negativ ist."
+     ],
+     "answer": 1,
+     "answer_label": "B (Das Ungleichheitszeichen dreht sich um, weil ln($\\frac{5}{6}$) negativ ist: n ≥ $\\frac{ln(0,1)}{ln(5/6)}$)",
+     "solution": [
+      "Beim Multiplizieren oder Dividieren einer Ungleichung mit einer **negativen** Zahl dreht sich das Zeichen. Entscheidend ist der Divisor ln(5/6) ≈ −0,182, nicht ln(0,1).",
+      "Teilen ist erlaubt; Probieren wäre nur der Umweg."
+     ]
+    },
+    {
+     "num": 5,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K3 · Aufgaben 2 bis 7",
+      "title": "Mindestens eine Sechs",
+      "paras": [
+       "Ein fairer Würfel wird n-mal geworfen. X ist die Anzahl der Sechsen.",
+       "Bestimme, wie oft man mindestens würfeln muss, damit man mit einer Wahrscheinlichkeit von mindestens 90 % mindestens eine Sechs erhält."
+      ]
+     },
+     "question": "Schritt 4 von 6: Es ergibt sich n ≥ 12,63. Welches n ist die Antwort?",
+     "options": [
+      "n = 13",
+      "n = 12,63",
+      "n = 12",
+      "n = 6"
+     ],
+     "answer": 0,
+     "answer_label": "A (n = 13)",
+     "solution": [
+      "n muss ganzzahlig sein und die Bedingung erfüllen, also **aufrunden**, auch wenn die Nachkommastelle klein ist.",
+      "12 erfüllt die Bedingung nicht. n = 6 ist 1/p, die Anzahl, bei der man im Mittel eine Sechs erwartet."
+     ]
+    },
+    {
+     "num": 6,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K3 · Aufgaben 2 bis 7",
+      "title": "Mindestens eine Sechs",
+      "paras": [
+       "Ein fairer Würfel wird n-mal geworfen. X ist die Anzahl der Sechsen.",
+       "Bestimme, wie oft man mindestens würfeln muss, damit man mit einer Wahrscheinlichkeit von mindestens 90 % mindestens eine Sechs erhält."
+      ]
+     },
+     "question": "Schritt 5 von 6: Welche Kontrollrechnung sichert das Ergebnis vollständig ab?",
+     "options": [
+      "13 · 1/6 ≈ 2,17 ≥ 1",
+      "1 − (5/6)¹³ ≈ 0,9065 ≥ 0,9, aber 1 − (5/6)¹² ≈ 0,8878 < 0,9",
+      "(5/6)¹³ ≈ 0,0935 ≥ 0,9",
+      "1 − (5/6)¹³ ≈ 0,9065 ≥ 0,9; damit ist alles gezeigt."
+     ],
+     "answer": 1,
+     "answer_label": "B (1 − (5/6)¹³ ≈ 0,9065 ≥ 0,9, aber 1 − (5/6)¹² ≈ 0,8878 < 0,9)",
+     "solution": [
+      "Gezeigt werden muss zweierlei: 13 reicht, und 12 reicht noch nicht. Erst dann ist 13 die **Mindest**anzahl.",
+      "Der Erwartungswert beantwortet die Frage nicht. (5/6)¹³ ist die Wahrscheinlichkeit für keine Sechs."
+     ]
+    },
+    {
+     "num": 7,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K3 · Aufgaben 2 bis 7",
+      "title": "Mindestens eine Sechs",
+      "paras": [
+       "Ein fairer Würfel wird n-mal geworfen. X ist die Anzahl der Sechsen.",
+       "Bestimme, wie oft man mindestens würfeln muss, damit man mit einer Wahrscheinlichkeit von mindestens 90 % mindestens eine Sechs erhält."
+      ]
+     },
+     "question": "Schritt 6 von 6: Welcher Antwortsatz ist vollständig?",
+     "options": [
+      "Nach 13 Würfen hat man sicher eine Sechs.",
+      "n = 13.",
+      "Mit 90 % Wahrscheinlichkeit braucht man 13 Würfe.",
+      "Man muss mindestens 13-mal würfeln, um mit mindestens 90 % Wahrscheinlichkeit mindestens eine Sechs zu erhalten."
+     ],
+     "answer": 3,
+     "answer_label": "D (Man muss mindestens 13-mal würfeln, um mit mindestens 90 % Wahrscheinlichkeit mindestens eine Sechs zu erhalten.)",
+     "solution": [
+      "Der Antwortsatz greift alle drei „mindestens“ auf: Mindestzahl an Würfen, Mindestwahrscheinlichkeit, mindestens eine Sechs.",
+      "Sicher ist nichts; die Sechs fällt mit etwa 90,7 %. „n = 13“ ohne Satz kostet den Punkt für den Antwortsatz."
+     ]
+    },
+    {
+     "num": 8,
+     "stem": [],
+     "question": "Gesucht ist die Mindestanzahl n an Würfen für **mindestens zwei** Sechsen mit mindestens 90 %. Warum klappt der Logarithmus hier nicht?",
+     "options": [
+      "Weil die Bedingung dann P(X ≥ 2) ≤ 0,9 lautet.",
+      "Doch, man rechnet n ≥ 2 · ln(0,1)/ln(5/6).",
+      "Weil der Logarithmus nur für p = 0,5 erlaubt ist.",
+      "P(X ≤ 1) = P(X = 0) + P(X = 1) ist eine Summe zweier Terme mit n; man löst durch systematisches Probieren."
+     ],
+     "answer": 3,
+     "answer_label": "D (P(X ≤ 1) = P(X = 0) + P(X = 1) ist eine Summe zweier Terme mit n; man löst durch systematisches Probieren.)",
+     "solution": [
+      "Bei „mindestens ein Treffer“ bleibt nach dem Gegenereignis nur ein Term $(1 − p)^{n}$, der sich logarithmieren lässt. Ab zwei Treffern entsteht eine Summe; dann probierst du mit Binomial-KD.",
+      "Einfach mit 2 zu multiplizieren hat keine mathematische Grundlage."
+     ]
+    },
+    {
+     "num": 9,
+     "stem": [],
+     "question": "Fortsetzung: Für P(X ≥ 2) = 1 − F(n; 1/6; 1) liefert der Rechner: n = 20: 0,8696; n = 21: 0,8870; n = 22: 0,9022; n = 23: 0,9155. Welche Mindestanzahl ergibt sich?",
+     "options": [
+      "n = 23",
+      "n = 21",
+      "n = 22",
+      "n = 12"
+     ],
+     "answer": 2,
+     "answer_label": "C (n = 22)",
+     "solution": [
+      "Gesucht ist das **kleinste** n mit Wert ≥ 0,9. Das ist n = 22. In der Klausur dokumentierst du n = 21 (verfehlt) und n = 22 (erfüllt).",
+      "n = 23 erfüllt die Bedingung zwar auch, ist aber nicht die Mindestanzahl. n = 12 entsteht aus dem Erwartungswert: Bei 12 Würfen erwartet man im Mittel zwei Sechsen, das sagt aber nichts über 90 %."
+     ]
+    },
+    {
+     "num": 10,
+     "stem": [],
+     "question": "Mit welcher Trefferwahrscheinlichkeit p muss eine Spielerin mindestens treffen, damit sie bei drei Würfen mit mindestens 99 % mindestens einmal trifft?",
+     "options": [
+      "p ≥ 0,33",
+      "p ≥ 0,9967",
+      "p ≥ 0,7846",
+      "p ≥ 0,2154"
+     ],
+     "answer": 2,
+     "answer_label": "C (p ≥ 0,7846)",
+     "solution": [
+      "**So gehst du vor:** 1 − (1 − p)³ ≥ 0,99 ⇒ (1 − p)³ ≤ 0,01 ⇒ 1 − p ≤ $\\sqrt[3]{0,01}$ ≈ 0,2154 ⇒ p ≥ 0,7846.",
+      "0,2154 ist 1 − p, also der letzte Schritt vergessen. 0,9967 entsteht, wenn man $\\sqrt[3]{0,99}$ rechnet, ohne das Gegenereignis zu bilden."
+     ]
+    },
+    {
+     "num": 11,
+     "stem": [],
+     "question": "Bei einem Glücksrad gewinnt man mit p = 0,2. Wie oft muss man mindestens drehen, um mit mindestens 95 % mindestens einmal zu gewinnen?",
+     "options": [
+      "14-mal",
+      "15-mal",
+      "5-mal",
+      "13-mal"
+     ],
+     "answer": 0,
+     "answer_label": "A (14-mal)",
+     "solution": [
+      "1 − 0,8ⁿ ≥ 0,95 ⇒ 0,8ⁿ ≤ 0,05 ⇒ n ≥ ln(0,05)/ln(0,8) ≈ 13,43 ⇒ n = 14.",
+      "Kontrolle: n = 13 liefert 0,9450 < 0,95, n = 14 liefert 0,9560. 5-mal ist 1/p."
+     ]
+    },
+    {
+     "num": 12,
+     "stem": [],
+     "question": "Ein Mitschüler schreibt: „0,8ⁿ ≤ 0,05 ⇒ n ≤ ln(0,05)/ln(0,8) ≈ 13,4 ⇒ n = 13“. Was ist falsch?",
+     "options": [
+      "Nur die Rundung ist falsch; richtig ist n ≤ 14.",
+      "Nichts, die Rechnung ist richtig.",
+      "Das Ungleichheitszeichen hätte sich umdrehen müssen, und n muss aufgerundet werden: n = 14.",
+      "Er hätte ln(0,95) statt ln(0,05) verwenden müssen."
+     ],
+     "answer": 2,
+     "answer_label": "C (Das Ungleichheitszeichen hätte sich umdrehen müssen, und n muss aufgerundet werden: n = 14.)",
+     "solution": [
+      "**Fehleranalyse:** Zwei Fehler. ln(0,8) < 0, also wird aus ≤ ein ≥. Und eine Mindestanzahl wird aufgerundet.",
+      "Mit n = 13 gewinnt man nur mit etwa 94,5 %, die Bedingung ist verfehlt."
+     ]
+    },
+    {
+     "num": 13,
+     "stem": [],
+     "question": "Ein Händler bekommt 50 Bestellungen, jede wird mit 8 % zurückgeschickt. Wie viele Rücksendungen muss er mindestens einplanen, damit die tatsächliche Zahl mit mindestens 95 % nicht darüber liegt?",
+     "options": [
+      "6",
+      "8",
+      "4",
+      "7"
+     ],
+     "answer": 3,
+     "answer_label": "D (7)",
+     "solution": [
+      "**So gehst du vor:** Gesucht ist das kleinste k mit P(X ≤ k) ≥ 0,95. Probieren: F(6) ≈ 0,8981 < 0,95, F(7) ≈ 0,9562 ≥ 0,95.",
+      "6 reicht nicht. 4 ist nur der Erwartungswert. 8 reicht auch, ist aber nicht die kleinste Zahl."
+     ]
+    },
+    {
+     "num": 14,
+     "stem": [],
+     "question": "X ist binomialverteilt mit n = 100 und p = 0,3. Bestimme das **größte** k mit P(X ≤ k) ≤ 0,05.",
+     "options": [
+      "k = 23",
+      "k = 30",
+      "k = 22",
+      "k = 21"
+     ],
+     "answer": 2,
+     "answer_label": "C (k = 22)",
+     "solution": [
+      "F(22) ≈ 0,0479 ≤ 0,05, aber F(23) ≈ 0,0755 > 0,05. Genau diesen Typ brauchst du für den linksseitigen Test.",
+      "k = 23 überschreitet 0,05. k = 30 ist der Erwartungswert. k = 21 erfüllt die Bedingung, ist aber nicht das größte k."
+     ]
+    },
+    {
+     "num": 15,
+     "stem": [],
+     "question": "Wie oft muss eine Bestellung mit Rücksendequote 8 % mindestens vorkommen, damit mit mindestens 99 % mindestens eine zurückgeschickt wird?",
+     "options": [
+      "100-mal",
+      "55-mal",
+      "13-mal",
+      "56-mal"
+     ],
+     "answer": 3,
+     "answer_label": "D (56-mal)",
+     "solution": [
+      "1 − 0,92ⁿ ≥ 0,99 ⇒ n ≥ ln(0,01)/ln(0,92) ≈ 55,23 ⇒ n = 56.",
+      "Kontrolle: n = 55 liefert 0,9898 < 0,99. 13 entsteht mit 1/0,08 = 12,5."
+     ]
+    },
+    {
+     "num": 16,
+     "stem": [],
+     "question": "Welche Formulierung signalisiert „p gesucht“?",
+     "options": [
+      "„Bestimmen Sie die kleinste Zahl k, für die …“",
+      "„Wie groß muss die Trefferwahrscheinlichkeit mindestens sein, damit …“",
+      "„Wie oft muss man mindestens …, damit …“",
+      "„Mit welcher Wahrscheinlichkeit …?“"
+     ],
+     "answer": 1,
+     "answer_label": "B („Wie groß muss die Trefferwahrscheinlichkeit mindestens sein, damit …“)",
+     "solution": [
+      "Die vier Typen: Wahrscheinlichkeit gesucht („Mit welcher Wahrscheinlichkeit“), n gesucht („Wie oft mindestens“), p gesucht („Wie groß muss die Wahrscheinlichkeit sein“), k gesucht („kleinste/größte Zahl k“).",
+      "Wer den Typ sofort erkennt, wählt den richtigen Ansatz und spart Zeit."
+     ]
+    },
+    {
+     "num": 17,
+     "stem": [],
+     "question": "Prüfe die Aussagen zum Vorgehen.",
+     "statements": [
+      "Bei „n gesucht, mindestens ein Treffer“ wird das Ergebnis immer aufgerundet.",
+      "Bei „kleinstes k mit P(X ≤ k) ≥ 0,95“ sucht man durch Probieren das größte k, das die Bedingung erfüllt."
+     ],
+     "options": [
+      "Nur Aussage I ist richtig.",
+      "Nur Aussage II ist richtig.",
+      "Beide Aussagen sind richtig.",
+      "Keine der beiden Aussagen ist richtig."
+     ],
+     "answer": 0,
+     "answer_label": "A (Nur I)",
+     "solution": [
+      "**I ist richtig.** Jedes kleinere n verfehlt die Mindestwahrscheinlichkeit.",
+      "**II ist falsch.** Gesucht ist das **kleinste** k; da F(k) mit k wächst, erfüllen alle größeren k die Bedingung ebenfalls."
+     ]
+    },
+    {
+     "num": 18,
+     "stem": [],
+     "question": "Wofür stehen die drei „mindestens“ in einer typischen Aufgabe „Wie oft mindestens …, damit mit mindestens 90 % mindestens ein Treffer …“?",
+     "options": [
+      "Dreimal dieselbe Bedingung zur Betonung",
+      "Mindestanzahl der Versuche n, Mindestwahrscheinlichkeit 0,9, mindestens ein Treffer X ≥ 1",
+      "Mindestens n · p Treffer, mindestens σ Abweichung, mindestens 90 % Anteil",
+      "Mindestens drei Versuche, mindestens 90 Treffer, mindestens ein Fehler"
+     ],
+     "answer": 1,
+     "answer_label": "B (Mindestanzahl der Versuche n, Mindestwahrscheinlichkeit 0,9, mindestens ein Treffer X ≥ 1)",
+     "solution": [
+      "Jedes „mindestens“ übersetzt etwas anderes: das Gesuchte (n), die Ungleichung (≥ 0,9) und das Ereignis (X ≥ 1).",
+      "Wer die drei sauber trennt, schreibt die Bedingung P(X ≥ 1) ≥ 0,9 fehlerfrei auf."
+     ]
+    },
+    {
+     "num": 19,
+     "stem": [],
+     "question": "30 % der Kunden zahlen bar. Wie viele Kunden muss man mindestens zufällig auswählen, damit mit mindestens 90 % **mehr als fünf** von ihnen bar zahlen?",
+     "options": [
+      "20",
+      "29",
+      "28",
+      "6"
+     ],
+     "answer": 1,
+     "answer_label": "B (29)",
+     "solution": [
+      "**So gehst du vor:** P(X > 5) = 1 − F(n; 0,3; 5) ≥ 0,9; probieren. n = 28: 0,8872 < 0,9; n = 29: 0,9068 ≥ 0,9.",
+      "„Mehr als fünf“ heißt X ≥ 6, also 1 − F(5). 20 ist n mit Erwartungswert 6. 6 ist die Trefferzahl selbst."
+     ]
+    },
+    {
+     "num": 20,
+     "stem": [],
+     "question": "Womit beginnst du eine Aufgabe, in der n, p oder k gesucht ist, am besten?",
+     "options": [
+      "Direkt mit dem Logarithmus",
+      "Mit der Standardabweichung",
+      "Mit dem Erwartungswert n · p",
+      "Mit der Bedingung als Ungleichung in Worten, etwa „P(mindestens ein Treffer) ≥ 0,9“"
+     ],
+     "answer": 3,
+     "answer_label": "D (Mit der Bedingung als Ungleichung in Worten, etwa „P(mindestens ein Treffer) ≥ 0,9“)",
+     "solution": [
+      "Die Bedingung in Worten entscheidet über alles Weitere: Gegenereignis? Logarithmus oder Probieren? Welches Ungleichheitszeichen?",
+      "Logarithmus und Probieren sind Werkzeuge für den dritten Schritt, nicht der Anfang."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Test 4 · Alternativtest: Fehler, Entscheidungsregel und Bewertung",
+   "level": "Anwendung",
+   "minutes": 30,
+   "intro": "Die Aufgaben 4 bis 9 zerlegen einen Alternativtest mit gegebener Regel, die Aufgaben 10 bis 14 einen Test mit vorgegebener Irrtumswahrscheinlichkeit. Halte Taschenrechner und Papier bereit.",
+   "items": [
+    {
+     "num": 1,
+     "stem": [],
+     "question": "Wie ist die Wahrscheinlichkeit α für den Fehler 1. Art definiert?",
+     "options": [
+      "α = P(Entscheidung für H₀), berechnet unter der Annahme, dass H₁ gilt",
+      "α = P(Entscheidung für H₁), berechnet unter der Annahme, dass H₀ gilt",
+      "α = P(H₀ ist wahr)",
+      "α = P(Entscheidung für H₁), berechnet unter der Annahme, dass H₁ gilt"
+     ],
+     "answer": 1,
+     "answer_label": "B (α = P(Entscheidung für H₁), berechnet unter der Annahme, dass H₀ gilt)",
+     "solution": [
+      "Fehler 1. Art: Man verwirft H₀, obwohl H₀ gilt. Gerechnet wird also mit dem p von H₀.",
+      "Die erste falsche Option beschreibt den Fehler 2. Art (β). Die letzte wäre eine richtige Entscheidung."
+     ]
+    },
+    {
+     "num": 2,
+     "stem": [],
+     "question": "Bei einem Test sei H₀: p = 0,5 und H₁: p = 0,3. Mit welchem p berechnest du die Wahrscheinlichkeit β für den Fehler 2. Art?",
+     "options": [
+      "Mit p = 0,7",
+      "Mit p = 0,5",
+      "Mit p = 0,4, dem Mittelwert",
+      "Mit p = 0,3"
+     ],
+     "answer": 3,
+     "answer_label": "D (Mit p = 0,3)",
+     "solution": [
+      "**Merksatz:** Immer mit dem p der Hypothese rechnen, die **in Wirklichkeit gilt**. Beim Fehler 2. Art gilt H₁, man entscheidet sich aber für H₀.",
+      "p = 0,7 ist 1 − 0,3 und hat hier keine Bedeutung."
+     ]
+    },
+    {
+     "num": 3,
+     "stem": [],
+     "question": "Losbude: H₀: Der Anteil der Gewinnlose beträgt 50 % (Garantie). H₁: Er beträgt 30 % (Gerücht). Was ist der Fehler 2. Art im Sachzusammenhang?",
+     "options": [
+      "Man glaubt dem Gerücht, obwohl tatsächlich 50 % gewinnen.",
+      "Man kauft zu wenige Lose.",
+      "Man glaubt dem Gerücht, und es stimmt.",
+      "Man vertraut weiter auf 50 % Gewinnlose, obwohl tatsächlich nur 30 % gewinnen."
+     ],
+     "answer": 3,
+     "answer_label": "D (Man vertraut weiter auf 50 % Gewinnlose, obwohl tatsächlich nur 30 % gewinnen.)",
+     "solution": [
+      "**Satzmuster:** Fehler 2. Art: Man entscheidet sich für [H₀ im Kontext], obwohl [H₁ im Kontext] gilt.",
+      "Die erste falsche Option ist der Fehler 1. Art. Die zweite ist eine richtige Entscheidung."
+     ]
+    },
+    {
+     "num": 4,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K4 · Aufgaben 4 bis 9",
+      "title": "Welche Saatgutsorte?",
+      "paras": [
+       "Ein Gärtner hat eine Tüte Saatgut ohne Etikett. Sorte A keimt mit 60 %, Sorte B mit 85 %. Er sät 20 Samen aus und testet H₀: p = 0,6 (Sorte A) gegen H₁: p = 0,85 (Sorte B).",
+       "Entscheidungsregel: Keimen mindestens 15 Samen, entscheidet er sich für Sorte B, sonst für Sorte A."
+      ]
+     },
+     "question": "Schritt 1 von 6: Wie lautet die Prüfgröße?",
+     "options": [
+      "X: Anzahl der nicht keimenden Samen; n = 20, p = 0,6",
+      "X: Keimquote der Tüte in Prozent",
+      "X: Anzahl der keimenden Samen unter den 20 ausgesäten; X ist binomialverteilt mit n = 20 und p = 0,6 oder p = 0,85.",
+      "X: Anzahl der Sorten, n = 2"
+     ],
+     "answer": 2,
+     "answer_label": "C (X: Anzahl der keimenden Samen unter den 20 ausgesäten; X ist binomialverteilt mit n = 20 und p = 0,6 oder p = 0,85.)",
+     "solution": [
+      "Die Prüfgröße zählt die Treffer in der Stichprobe. Welches p gilt, ist gerade die unbekannte Frage; deshalb stehen beide Werte zur Wahl.",
+      "Zählst du die nicht keimenden Samen, gehören dazu 0,4 und 0,15."
+     ]
+    },
+    {
+     "num": 5,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K4 · Aufgaben 4 bis 9",
+      "title": "Welche Saatgutsorte?",
+      "paras": [
+       "Ein Gärtner hat eine Tüte Saatgut ohne Etikett. Sorte A keimt mit 60 %, Sorte B mit 85 %. Er sät 20 Samen aus und testet H₀: p = 0,6 (Sorte A) gegen H₁: p = 0,85 (Sorte B).",
+       "Entscheidungsregel: Keimen mindestens 15 Samen, entscheidet er sich für Sorte B, sonst für Sorte A."
+      ]
+     },
+     "question": "Schritt 2 von 6: Welcher Bereich ist der Ablehnungsbereich von H₀?",
+     "options": [
+      "{15; 16; …; 20}",
+      "{0; 1; …; 15}",
+      "{16; …; 20}",
+      "{0; 1; …; 14}"
+     ],
+     "answer": 0,
+     "answer_label": "A ({15; 16; …; 20})",
+     "solution": [
+      "Bei mindestens 15 keimenden Samen entscheidet er sich für Sorte B, also gegen H₀. Der Ablehnungsbereich liegt auf der Seite von p₁ = 0,85, also rechts.",
+      "{0; …; 14} ist der Annahmebereich von H₀."
+     ]
+    },
+    {
+     "num": 6,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K4 · Aufgaben 4 bis 9",
+      "title": "Welche Saatgutsorte?",
+      "paras": [
+       "Ein Gärtner hat eine Tüte Saatgut ohne Etikett. Sorte A keimt mit 60 %, Sorte B mit 85 %. Er sät 20 Samen aus und testet H₀: p = 0,6 (Sorte A) gegen H₁: p = 0,85 (Sorte B).",
+       "Entscheidungsregel: Keimen mindestens 15 Samen, entscheidet er sich für Sorte B, sonst für Sorte A."
+      ]
+     },
+     "question": "Schritt 3 von 6: Wie setzt du die Irrtumswahrscheinlichkeit α an?",
+     "options": [
+      "α = $P_{0,6}$(X ≤ 14) = F(20; 0,6; 14)",
+      "α = $P_{0,85}$(X ≥ 15) = 1 − F(20; 0,85; 14)",
+      "α = $P_{0,6}$(X ≥ 15) = 1 − F(20; 0,6; 14)",
+      "α = 1 − F(20; 0,6; 15)"
+     ],
+     "answer": 2,
+     "answer_label": "C (α = $P_{0,6}$(X ≥ 15) = 1 − F(20; 0,6; 14))",
+     "solution": [
+      "Fehler 1. Art: Sorte A (H₀ gilt), aber Entscheidung für B (X ≥ 15). Also p = 0,6 und Ablehnungsbereich.",
+      "Mit p = 0,85 berechnest du eine richtige Entscheidung. 1 − F(15) verliert X = 15."
+     ]
+    },
+    {
+     "num": 7,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K4 · Aufgaben 4 bis 9",
+      "title": "Welche Saatgutsorte?",
+      "paras": [
+       "Ein Gärtner hat eine Tüte Saatgut ohne Etikett. Sorte A keimt mit 60 %, Sorte B mit 85 %. Er sät 20 Samen aus und testet H₀: p = 0,6 (Sorte A) gegen H₁: p = 0,85 (Sorte B).",
+       "Entscheidungsregel: Keimen mindestens 15 Samen, entscheidet er sich für Sorte B, sonst für Sorte A."
+      ]
+     },
+     "question": "Schritt 4 von 6: Welchen Wert hat α?",
+     "options": [
+      "0,8744",
+      "0,1256",
+      "0,9327",
+      "0,0510"
+     ],
+     "answer": 1,
+     "answer_label": "B (0,1256)",
+     "solution": [
+      "1 − F(20; 0,6; 14) ≈ 1 − 0,8744 = 0,1256, also etwa 12,6 %.",
+      "0,8744 ist die Gegenwahrscheinlichkeit. 0,9327 gehört zu p = 0,85."
+     ]
+    },
+    {
+     "num": 8,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K4 · Aufgaben 4 bis 9",
+      "title": "Welche Saatgutsorte?",
+      "paras": [
+       "Ein Gärtner hat eine Tüte Saatgut ohne Etikett. Sorte A keimt mit 60 %, Sorte B mit 85 %. Er sät 20 Samen aus und testet H₀: p = 0,6 (Sorte A) gegen H₁: p = 0,85 (Sorte B).",
+       "Entscheidungsregel: Keimen mindestens 15 Samen, entscheidet er sich für Sorte B, sonst für Sorte A."
+      ]
+     },
+     "question": "Schritt 5 von 6: Wie groß ist β, die Wahrscheinlichkeit für den Fehler 2. Art?",
+     "options": [
+      "β = 1 − α ≈ 0,8744",
+      "β = 1 − F(20; 0,85; 14) ≈ 0,9327",
+      "β = F(20; 0,85; 14) ≈ 0,0673",
+      "β = F(20; 0,6; 14) ≈ 0,8744"
+     ],
+     "answer": 2,
+     "answer_label": "C (β = F(20; 0,85; 14) ≈ 0,0673)",
+     "solution": [
+      "Fehler 2. Art: Sorte B (H₁ gilt, p = 0,85), aber Entscheidung für A (X ≤ 14).",
+      "β ist nicht 1 − α: α und β werden unter verschiedenen Hypothesen berechnet."
+     ]
+    },
+    {
+     "num": 9,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K4 · Aufgaben 4 bis 9",
+      "title": "Welche Saatgutsorte?",
+      "paras": [
+       "Ein Gärtner hat eine Tüte Saatgut ohne Etikett. Sorte A keimt mit 60 %, Sorte B mit 85 %. Er sät 20 Samen aus und testet H₀: p = 0,6 (Sorte A) gegen H₁: p = 0,85 (Sorte B).",
+       "Entscheidungsregel: Keimen mindestens 15 Samen, entscheidet er sich für Sorte B, sonst für Sorte A."
+      ]
+     },
+     "question": "Schritt 6 von 6: Was bedeutet der Fehler 1. Art hier im Sachzusammenhang?",
+     "options": [
+      "Er sät zu wenige Samen aus.",
+      "Es keimen weniger als 15 Samen.",
+      "Der Gärtner hält das Saatgut für Sorte B, obwohl es Sorte A mit 60 % Keimquote ist.",
+      "Er hält das Saatgut für Sorte A, obwohl es Sorte B ist."
+     ],
+     "answer": 2,
+     "answer_label": "C (Der Gärtner hält das Saatgut für Sorte B, obwohl es Sorte A mit 60 % Keimquote ist.)",
+     "solution": [
+      "Satzmuster: Entscheidung für H₁, obwohl H₀ gilt. Folge: Er erwartet 85 % Keimquote und sät womöglich zu wenig.",
+      "Die erste falsche Option ist der Fehler 2. Art."
+     ]
+    },
+    {
+     "num": 10,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K5 · Aufgaben 10 bis 14",
+      "title": "Entscheidungsregel bei α ≤ 5 %",
+      "paras": [
+       "Gleicher Sachverhalt: H₀: p = 0,6 (Sorte A), H₁: p = 0,85 (Sorte B), 20 Samen.",
+       "Jetzt soll die Entscheidungsregel so festgelegt werden, dass die Irrtumswahrscheinlichkeit höchstens 5 % beträgt."
+      ]
+     },
+     "question": "Schritt 1 von 5: Auf welcher Seite liegt der Ablehnungsbereich von H₀?",
+     "options": [
+      "Rechts: X ≥ k, weil p₁ = 0,85 größer als p₀ = 0,6 ist",
+      "Das hängt von α ab",
+      "Links: X ≤ k, weil H₀ das kleinere p hat",
+      "Beidseitig"
+     ],
+     "answer": 0,
+     "answer_label": "A (Rechts: X ≥ k, weil p₁ = 0,85 größer als p₀ = 0,6 ist)",
+     "solution": [
+      "Der Ablehnungsbereich liegt immer auf der Seite, auf der p₁ liegt. Viele keimende Samen sprechen für Sorte B.",
+      "Beim Alternativtest mit zwei festen Werten ist der Test einseitig."
+     ]
+    },
+    {
+     "num": 11,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K5 · Aufgaben 10 bis 14",
+      "title": "Entscheidungsregel bei α ≤ 5 %",
+      "paras": [
+       "Gleicher Sachverhalt: H₀: p = 0,6 (Sorte A), H₁: p = 0,85 (Sorte B), 20 Samen.",
+       "Jetzt soll die Entscheidungsregel so festgelegt werden, dass die Irrtumswahrscheinlichkeit höchstens 5 % beträgt."
+      ]
+     },
+     "question": "Schritt 2 von 5: Wie formst du die Bedingung $P_{0,6}$(X ≥ k) ≤ 0,05 um?",
+     "options": [
+      "F(20; 0,6; k) ≤ 0,05",
+      "F(20; 0,6; k) ≥ 0,95",
+      "F(20; 0,6; k − 1) ≤ 0,95",
+      "F(20; 0,6; k − 1) ≥ 0,95"
+     ],
+     "answer": 3,
+     "answer_label": "D (F(20; 0,6; k − 1) ≥ 0,95)",
+     "solution": [
+      "1 − F(k − 1) ≤ 0,05 ⇔ F(k − 1) ≥ 0,95. Zwei Dinge kippen: das Zeichen und der Index k − 1.",
+      "F(k) ≥ 0,95 ist ein Fehler um eins; er liefert ein k, das um 1 zu klein ist."
+     ]
+    },
+    {
+     "num": 12,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K5 · Aufgaben 10 bis 14",
+      "title": "Entscheidungsregel bei α ≤ 5 %",
+      "paras": [
+       "Gleicher Sachverhalt: H₀: p = 0,6 (Sorte A), H₁: p = 0,85 (Sorte B), 20 Samen.",
+       "Jetzt soll die Entscheidungsregel so festgelegt werden, dass die Irrtumswahrscheinlichkeit höchstens 5 % beträgt."
+      ]
+     },
+     "question": "Schritt 3 von 5: Der Rechner liefert F(20; 0,6; 15) ≈ 0,9490 und F(20; 0,6; 16) ≈ 0,9840. Welche Entscheidungsregel ergibt sich?",
+     "options": [
+      "Für Sorte B entscheidet er sich ab 17 keimenden Samen.",
+      "Für Sorte B ab 15 keimenden Samen.",
+      "Für Sorte B ab 18 keimenden Samen.",
+      "Für Sorte B ab 16 keimenden Samen."
+     ],
+     "answer": 0,
+     "answer_label": "A (Für Sorte B entscheidet er sich ab 17 keimenden Samen.)",
+     "solution": [
+      "F(15) ≈ 0,9490 < 0,95, erst F(16) ≈ 0,9840 ≥ 0,95. Also k − 1 = 16, k = 17. Die tatsächliche Irrtumswahrscheinlichkeit beträgt 0,0160.",
+      "**Falle:** Ab 16 Samen wäre α ≈ 0,0510, also knapp über 5 %. Ein Wert wie 5,1 % erfüllt „höchstens 5 %“ nicht."
+     ]
+    },
+    {
+     "num": 13,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K5 · Aufgaben 10 bis 14",
+      "title": "Entscheidungsregel bei α ≤ 5 %",
+      "paras": [
+       "Gleicher Sachverhalt: H₀: p = 0,6 (Sorte A), H₁: p = 0,85 (Sorte B), 20 Samen.",
+       "Jetzt soll die Entscheidungsregel so festgelegt werden, dass die Irrtumswahrscheinlichkeit höchstens 5 % beträgt."
+      ]
+     },
+     "question": "Schritt 4 von 5: Wie groß ist β bei dieser Regel?",
+     "options": [
+      "β = F(20; 0,85; 16) ≈ 0,3523",
+      "β = F(20; 0,85; 14) ≈ 0,0673",
+      "β = 1 − F(20; 0,6; 16) ≈ 0,0160",
+      "β = F(20; 0,85; 17) ≈ 0,5951"
+     ],
+     "answer": 0,
+     "answer_label": "A (β = F(20; 0,85; 16) ≈ 0,3523)",
+     "solution": [
+      "Fehler 2. Art: Sorte B, aber höchstens 16 Samen keimen. Also F(20; 0,85; 16).",
+      "Die zweite falsche Option ist α. Die letzte gehört zur alten Regel aus K4."
+     ]
+    },
+    {
+     "num": 14,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K5 · Aufgaben 10 bis 14",
+      "title": "Entscheidungsregel bei α ≤ 5 %",
+      "paras": [
+       "Gleicher Sachverhalt: H₀: p = 0,6 (Sorte A), H₁: p = 0,85 (Sorte B), 20 Samen.",
+       "Jetzt soll die Entscheidungsregel so festgelegt werden, dass die Irrtumswahrscheinlichkeit höchstens 5 % beträgt."
+      ]
+     },
+     "question": "Schritt 5 von 5: Wie bewertest du den Test?",
+     "options": [
+      "Man sollte α weiter senken, dann sinkt auch β.",
+      "Der Test ist gut, weil α ≤ 5 % ist.",
+      "β spielt keine Rolle, weil nur α vorgegeben ist.",
+      "α ist klein, aber β liegt bei etwa 35 %; der Test verwechselt Sorte B häufig mit Sorte A. Abhilfe schafft eine größere Stichprobe."
+     ],
+     "answer": 3,
+     "answer_label": "D (α ist klein, aber β liegt bei etwa 35 %; der Test verwechselt Sorte B häufig mit Sorte A. Abhilfe schafft eine größere Stichprobe.)",
+     "solution": [
+      "Eine Bewertung nennt beide Fehler. Bei festem n wirkt eine Wippe: Sinkt α, steigt β. Nur ein größeres n senkt beide.",
+      "Diese Art Bewertung („interpretieren“, „beurteilen“) gibt in Klausuren eigene Punkte."
+     ]
+    },
+    {
+     "num": 15,
+     "stem": [],
+     "question": "Linksseitiger Test: H₀: p = 0,5, H₁: p = 0,3, n = 20, α ≤ 5 %. Bei wie vielen Treffern wird H₀ abgelehnt?",
+     "options": [
+      "Bei mindestens 15 Treffern",
+      "Bei höchstens 5 Treffern",
+      "Bei höchstens 7 Treffern",
+      "Bei höchstens 6 Treffern"
+     ],
+     "answer": 1,
+     "answer_label": "B (Bei höchstens 5 Treffern)",
+     "solution": [
+      "**So gehst du vor:** p₁ < p₀, also Ablehnung bei X ≤ k. Gesucht ist das **größte** k mit F(20; 0,5; k) ≤ 0,05: F(5) ≈ 0,0207, F(6) ≈ 0,0577.",
+      "Mit X ≤ 6 wäre α ≈ 5,8 %. X ≥ 15 liegt auf der falschen Seite."
+     ]
+    },
+    {
+     "num": 16,
+     "stem": [],
+     "question": "Der Ablehnungsbereich von H₀ wird bei gleichem n verkleinert. Was passiert?",
+     "options": [
+      "α und β sinken.",
+      "α sinkt, β steigt.",
+      "α steigt, β sinkt.",
+      "Beide bleiben gleich."
+     ],
+     "answer": 1,
+     "answer_label": "B (α sinkt, β steigt.)",
+     "solution": [
+      "Weniger Ergebnisse führen zur Ablehnung von H₀, also seltener ein Fehler 1. Art; dafür wird H₀ öfter beibehalten, auch wenn H₁ gilt.",
+      "Beispiel S. 197 (n = 10): Ablehnung ab 6: α ≈ 0,1662, β ≈ 0,1503; ab 8: α ≈ 0,0123, β ≈ 0,6172."
+     ]
+    },
+    {
+     "num": 17,
+     "stem": [],
+     "question": "Wie lassen sich α und β **gleichzeitig** verkleinern?",
+     "options": [
+      "Durch einen größeren Stichprobenumfang",
+      "Durch Vertauschen von H₀ und H₁",
+      "Durch Verschieben der kritischen Zahl",
+      "Gar nicht"
+     ],
+     "answer": 0,
+     "answer_label": "A (Durch einen größeren Stichprobenumfang)",
+     "solution": [
+      "Mit größerem n werden die beiden Verteilungen schmaler im Verhältnis zum Abstand von p₀ und p₁; sie überlappen weniger. Beim Losbuden-Test sind mit n = 50 beide Fehler unter 10 %.",
+      "Verschieben der Grenze tauscht nur α gegen β."
+     ]
+    },
+    {
+     "num": 18,
+     "stem": [],
+     "question": "Ein Medikament soll zugelassen werden, wenn es besser wirkt als das bisherige. Welche Nullhypothese wählt man?",
+     "options": [
+      "H₀: Das neue Medikament wirkt besser.",
+      "Das ist gleichgültig.",
+      "Die Hypothese mit dem größeren p.",
+      "H₀: Das neue Medikament wirkt nicht besser."
+     ],
+     "answer": 3,
+     "answer_label": "D (H₀: Das neue Medikament wirkt nicht besser.)",
+     "solution": [
+      "Nur α lässt sich durch die Regel begrenzen. Deshalb kommt in H₀ die Annahme, deren irrtümliche Ablehnung am schwersten wiegt: die Zulassung eines Mittels, das nicht besser wirkt.",
+      "Die Wahl folgt aus den Folgen der Fehler, nicht aus der Größe von p."
+     ]
+    },
+    {
+     "num": 19,
+     "stem": [],
+     "question": "Prüfe die Aussagen.",
+     "statements": [
+      "Eine Entscheidung für H₀ beweist, dass H₀ zutrifft.",
+      "Die Irrtumswahrscheinlichkeit α lässt sich durch die Wahl der Entscheidungsregel begrenzen."
+     ],
+     "options": [
+      "Nur Aussage I ist richtig.",
+      "Nur Aussage II ist richtig.",
+      "Beide Aussagen sind richtig.",
+      "Keine der beiden Aussagen ist richtig."
+     ],
+     "answer": 1,
+     "answer_label": "B (Nur II)",
+     "solution": [
+      "**I ist falsch.** Eine Entscheidung für H₀ heißt nur, dass die Stichprobe nicht deutlich dagegen spricht. Mit Wahrscheinlichkeit β ist sie falsch.",
+      "**II ist richtig.** Genau so bestimmst du die Entscheidungsregel bei vorgegebenem α."
+     ]
+    },
+    {
+     "num": 20,
+     "stem": [],
+     "question": "Ein Mitschüler berechnet in K4: „β = $P_{0,6}$(X ≤ 14) = F(20; 0,6; 14) ≈ 0,8744“. Welcher Fehler liegt vor?",
+     "options": [
+      "Der Bereich müsste X ≥ 15 sein.",
+      "Kein Fehler.",
+      "Er rechnet mit p = 0,6 statt mit p = 0,85, also mit der falschen Hypothese.",
+      "Er hätte 1 − F(20; 0,6; 14) rechnen müssen."
+     ],
+     "answer": 2,
+     "answer_label": "C (Er rechnet mit p = 0,6 statt mit p = 0,85, also mit der falschen Hypothese.)",
+     "solution": [
+      "**Fehleranalyse:** Verständnisfehler. Beim Fehler 2. Art gilt in Wirklichkeit H₁, also p = 0,85.",
+      "Der Bereich X ≤ 14 stimmt: Es ist die Entscheidung für H₀."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Test 5 · Normalverteilung, Gauß-Funktionen und Näherung",
+   "level": "Anwendung",
+   "minutes": 30,
+   "intro": "Die Aufgaben 7 bis 12 zerlegen eine Klausuraufgabe zur Normalverteilung, auch mit umgekehrter Fragestellung. Halte Taschenrechner und Papier bereit.",
+   "items": [
+    {
+     "num": 1,
+     "stem": [],
+     "question": "Die Füllmenge X ist normalverteilt mit μ = 500 ml. Wie groß ist P(X = 500)?",
+     "options": [
+      "0",
+      "0,5",
+      "Etwa 0,0997",
+      "1"
+     ],
+     "answer": 0,
+     "answer_label": "A (0)",
+     "solution": [
+      "Bei einer stetigen Zufallsgröße ist eine Wahrscheinlichkeit eine Fläche. Über einem einzelnen Punkt hat sie den Inhalt 0. Deshalb ist es bei der Normalverteilung gleich, ob du < oder ≤ schreibst.",
+      "0,0997 ist die **Höhe** der Dichtefunktion bei μ, keine Wahrscheinlichkeit. 0,5 ist P(X ≤ 500)."
+     ]
+    },
+    {
+     "num": 2,
+     "stem": [],
+     "question": "Der Graph einer Normalverteilungsdichte hat sein Maximum bei x = 50 und Wendestellen bei x = 46 und x = 54. Welche Kenngrößen liest du ab?",
+     "options": [
+      "μ = 50, σ = 8",
+      "μ = 50, σ = 16",
+      "μ = 50, σ = 4",
+      "μ = 46, σ = 54"
+     ],
+     "answer": 2,
+     "answer_label": "C (μ = 50, σ = 4)",
+     "solution": [
+      "Das Maximum liegt bei μ, die Wendestellen bei μ − σ und μ + σ. Also σ = 54 − 50 = 4.",
+      "8 ist der Abstand der beiden Wendestellen voneinander, also 2σ. 16 wäre die Varianz."
+     ]
+    },
+    {
+     "num": 3,
+     "stem": [],
+     "question": "Welche Höhe hat das Maximum der Dichtefunktion für σ = 4?",
+     "options": [
+      "$\\frac{1}{4}$ = 0,25",
+      "$\\frac{4}{\\sqrt{2π}}$ ≈ 1,5958",
+      "$\\frac{1}{4\\sqrt{2π}}$ ≈ 0,0997",
+      "$\\frac{1}{\\sqrt{2π}}$ ≈ 0,3989"
+     ],
+     "answer": 2,
+     "answer_label": "C ($\\frac{1}{4\\sqrt{2π}}$ ≈ 0,0997)",
+     "solution": [
+      "Die Höhe ist $\\frac{1}{σ\\sqrt{2π}}$. Damit prüfst du auch, ob ein Graph zu einem bestimmten σ passen kann.",
+      "0,3989 gilt nur für σ = 1. 4/√(2π) wäre größer als 1 und kann bei σ = 4 nicht stimmen, weil die Fläche 1 bleiben muss."
+     ]
+    },
+    {
+     "num": 4,
+     "stem": [],
+     "question": "Wie verändert sich die Glockenkurve, wenn σ größer wird und μ gleich bleibt?",
+     "options": [
+      "Sie verschiebt sich nach rechts.",
+      "Sie wird schmaler und höher.",
+      "Sie wird breiter und flacher.",
+      "Sie wird breiter und behält ihre Höhe."
+     ],
+     "answer": 2,
+     "answer_label": "C (Sie wird breiter und flacher.)",
+     "solution": [
+      "Die Fläche unter der Kurve bleibt 1. Wird die Kurve breiter, muss sie flacher werden; die Höhe $\\frac{1}{σ\\sqrt{2π}}$ sinkt.",
+      "Eine Verschiebung bewirkt μ, nicht σ."
+     ]
+    },
+    {
+     "num": 5,
+     "stem": [],
+     "question": "Ohne Rechner: Es gilt Φ(1) ≈ 0,8413. Wie groß ist Φ(−1)?",
+     "options": [
+      "−0,8413",
+      "0,8413",
+      "0,6827",
+      "0,1587"
+     ],
+     "answer": 3,
+     "answer_label": "D (0,1587)",
+     "solution": [
+      "Symmetrie: Φ(−z) = 1 − Φ(z), also 1 − 0,8413 = 0,1587.",
+      "Φ ist eine Wahrscheinlichkeit und nie negativ. 0,6827 = Φ(1) − Φ(−1) ist die Wahrscheinlichkeit des 1σ-Intervalls."
+     ]
+    },
+    {
+     "num": 6,
+     "stem": [],
+     "question": "X ist normalverteilt mit μ = 500 und σ = 4. Wie lautet P(X ≤ 495) nach der Standardisierung?",
+     "options": [
+      "Φ(−5)",
+      "Φ(−0,01)",
+      "Φ(−1,25)",
+      "Φ(1,25)"
+     ],
+     "answer": 2,
+     "answer_label": "C (Φ(−1,25))",
+     "solution": [
+      "$z = \\frac{x − μ}{σ} = \\frac{495 − 500}{4} = −1,25$. Der z-Wert misst den Abstand zu μ in Standardabweichungen.",
+      "−5 ist der Abstand ohne Teilen durch σ. Φ(1,25) gehört zu 505 ml."
+     ]
+    },
+    {
+     "num": 7,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K6 · Aufgaben 7 bis 12",
+      "title": "Füllmengen von Wasserflaschen",
+      "paras": [
+       "Die Füllmenge X einer Wasserflasche ist normalverteilt mit μ = 500 ml und σ = 4 ml.",
+       "Am Rechner: Normal-KD (untere Grenze, obere Grenze, σ, μ) für Wahrscheinlichkeiten, Inverse Normal (Fläche links, σ, μ) für Grenzen."
+      ]
+     },
+     "question": "Schritt 1 von 6: Mit welcher Wahrscheinlichkeit enthält eine Flasche weniger als 495 ml?",
+     "options": [
+      "0,1056",
+      "0,0000",
+      "0,8944",
+      "0,3773"
+     ],
+     "answer": 0,
+     "answer_label": "A (0,1056)",
+     "solution": [
+      "Normal-KD(−10⁹⁹; 495; 4; 500) ≈ 0,1056, also etwa 10,6 %.",
+      "0,8944 ist P(X > 495). 0,3773 entsteht mit der Varianz 16 statt σ = 4. Den Wert 0 liefert, wer nur P(X = 495) im Kopf hat."
+     ]
+    },
+    {
+     "num": 8,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K6 · Aufgaben 7 bis 12",
+      "title": "Füllmengen von Wasserflaschen",
+      "paras": [
+       "Die Füllmenge X einer Wasserflasche ist normalverteilt mit μ = 500 ml und σ = 4 ml.",
+       "Am Rechner: Normal-KD (untere Grenze, obere Grenze, σ, μ) für Wahrscheinlichkeiten, Inverse Normal (Fläche links, σ, μ) für Grenzen."
+      ]
+     },
+     "question": "Schritt 2 von 6: Mit welcher Wahrscheinlichkeit liegt die Füllmenge zwischen 495 und 505 ml?",
+     "options": [
+      "0,6827",
+      "1,0000",
+      "0,8944",
+      "0,7887"
+     ],
+     "answer": 3,
+     "answer_label": "D (0,7887)",
+     "solution": [
+      "P(495 ≤ X ≤ 505) = Φ(1,25) − Φ(−1,25) ≈ 0,7887. Am Rechner: Normal-KD(495; 505; 4; 500).",
+      "Φ(1,25) allein ist P(X ≤ 505). 0,6827 gehört zum Intervall μ ± σ = [496; 504]."
+     ]
+    },
+    {
+     "num": 9,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K6 · Aufgaben 7 bis 12",
+      "title": "Füllmengen von Wasserflaschen",
+      "paras": [
+       "Die Füllmenge X einer Wasserflasche ist normalverteilt mit μ = 500 ml und σ = 4 ml.",
+       "Am Rechner: Normal-KD (untere Grenze, obere Grenze, σ, μ) für Wahrscheinlichkeiten, Inverse Normal (Fläche links, σ, μ) für Grenzen."
+      ]
+     },
+     "question": "Schritt 3 von 6: Wie berechnest du die Wahrscheinlichkeit für mehr als 510 ml?",
+     "options": [
+      "1 − Φ(10) ≈ 0",
+      "1 − Φ(2,5) ≈ 0,0062",
+      "Φ(−10) ≈ 0",
+      "Φ(2,5) ≈ 0,9938"
+     ],
+     "answer": 1,
+     "answer_label": "B (1 − Φ(2,5) ≈ 0,0062)",
+     "solution": [
+      "z = (510 − 500)/4 = 2,5; „mehr als“ ist die Fläche rechts, also 1 − Φ(2,5). Am Rechner: Normal-KD(510; 10⁹⁹; 4; 500).",
+      "Φ(2,5) ist die Fläche links. Mit 10 statt 2,5 fehlt das Teilen durch σ."
+     ]
+    },
+    {
+     "num": 10,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K6 · Aufgaben 7 bis 12",
+      "title": "Füllmengen von Wasserflaschen",
+      "paras": [
+       "Die Füllmenge X einer Wasserflasche ist normalverteilt mit μ = 500 ml und σ = 4 ml.",
+       "Am Rechner: Normal-KD (untere Grenze, obere Grenze, σ, μ) für Wahrscheinlichkeiten, Inverse Normal (Fläche links, σ, μ) für Grenzen."
+      ]
+     },
+     "question": "Schritt 4 von 6: Welche Füllmenge wird von 95 % der Flaschen **überschritten**?",
+     "options": [
+      "492,16 ml",
+      "493,42 ml",
+      "475 ml",
+      "506,58 ml"
+     ],
+     "answer": 1,
+     "answer_label": "B (493,42 ml)",
+     "solution": [
+      "**So gehst du vor:** Überschritten von 95 % heißt: 5 % liegen darunter. Fläche links 0,05, also Inverse Normal(0,05; 4; 500).",
+      "506,58 ml ist die Grenze, unter der 95 % liegen. 475 = 0,95 · 500 hat mit der Verteilung nichts zu tun. 492,16 gehört zu 2,5 %."
+     ]
+    },
+    {
+     "num": 11,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K6 · Aufgaben 7 bis 12",
+      "title": "Füllmengen von Wasserflaschen",
+      "paras": [
+       "Die Füllmenge X einer Wasserflasche ist normalverteilt mit μ = 500 ml und σ = 4 ml.",
+       "Am Rechner: Normal-KD (untere Grenze, obere Grenze, σ, μ) für Wahrscheinlichkeiten, Inverse Normal (Fläche links, σ, μ) für Grenzen."
+      ]
+     },
+     "question": "Schritt 5 von 6: Bei μ = 500 ml sollen nur 2 % der Flaschen weniger als 495 ml enthalten. Wie groß darf σ höchstens sein?",
+     "options": [
+      "σ = 0,1 ml",
+      "σ ≈ 2,43 ml",
+      "σ = 2,5 ml",
+      "σ ≈ 2,15 ml"
+     ],
+     "answer": 1,
+     "answer_label": "B (σ ≈ 2,43 ml)",
+     "solution": [
+      "**So gehst du vor:** Standardisieren, z-Wert mit Inverse Normal(0,02; 1; 0) ≈ −2,0537 bestimmen, nach σ auflösen: −5/σ = −2,0537 ⇒ σ ≈ 2,43.",
+      "2,5 ml entsteht mit dem gerundeten z = −2, 2,15 ml mit dem z-Wert für 1 % statt 2 %. 0,1 ml entsteht, wenn man 0,02 · 5 rechnet."
+     ]
+    },
+    {
+     "num": 12,
+     "stem": [],
+     "passage": {
+      "label": "Aufgabe K6 · Aufgaben 7 bis 12",
+      "title": "Füllmengen von Wasserflaschen",
+      "paras": [
+       "Die Füllmenge X einer Wasserflasche ist normalverteilt mit μ = 500 ml und σ = 4 ml.",
+       "Am Rechner: Normal-KD (untere Grenze, obere Grenze, σ, μ) für Wahrscheinlichkeiten, Inverse Normal (Fläche links, σ, μ) für Grenzen."
+      ]
+     },
+     "question": "Schritt 6 von 6: Bei σ = 4 ml sollen höchstens 1 % der Flaschen unter 495 ml liegen. Auf welchen Mittelwert μ muss die Maschine mindestens eingestellt werden?",
+     "options": [
+      "μ ≈ 504,31 ml",
+      "μ ≈ 497,33 ml",
+      "μ ≈ 485,69 ml",
+      "μ = 499 ml"
+     ],
+     "answer": 0,
+     "answer_label": "A (μ ≈ 504,31 ml)",
+     "solution": [
+      "(495 − μ)/4 = −2,3263 ⇒ μ = 495 + 4 · 2,3263 ≈ 504,31. Kontrolle: Normal-KD(−10⁹⁹; 495; 4; 504,31) ≈ 0,01.",
+      "485,69 entsteht durch einen Vorzeichenfehler. Ohne den Faktor σ = 4 erhältst du 497,33."
+     ]
+    },
+    {
+     "num": 13,
+     "stem": [],
+     "question": "Ist f(x) = 0,2 · $e^{−\\frac{(x−3)^{2}}{8}}$ die Dichtefunktion einer Normalverteilung?",
+     "options": [
+      "Nein, weil der Graph nicht symmetrisch ist.",
+      "Ja, mit μ = 3 und σ = 4.",
+      "Ja, mit μ = 3 und σ = 8.",
+      "Streng genommen nein: Mit μ = 3 und σ = 2 müsste der Vorfaktor 1/(2√(2π)) ≈ 0,1995 sein; die Fläche wäre ≈ 1,0027."
+     ],
+     "answer": 3,
+     "answer_label": "D (Streng genommen nein: Mit μ = 3 und σ = 2 müsste der Vorfaktor 1/(2√(2π)) ≈ 0,1995 sein; die Fläche wäre ≈ 1,0027.)",
+     "solution": [
+      "**So gehst du vor:** Mit $φ_{μ;σ}$ vergleichen. 2σ² = 8 ⇒ σ = 2. Dann Vorfaktor prüfen: 1/(σ√(2π)) ≈ 0,1995 ≠ 0,2. Die Gesamtfläche 0,2 · 2√(2π) ≈ 1,0027 ist nicht 1.",
+      "σ = 8 oder σ = 4 verwechseln 2σ² mit σ bzw. σ². Symmetrisch zu x = 3 ist der Graph durchaus."
+     ]
+    },
+    {
+     "num": 14,
+     "stem": [],
+     "question": "Welche Eigenschaft eines Graphen schließt eine Normalverteilungsdichte **sicher** aus?",
+     "options": [
+      "Die Wendestellen liegen weit auseinander.",
+      "Der Graph nähert sich der x-Achse, erreicht sie aber nie.",
+      "Das Maximum ist kleiner als 0,1.",
+      "Der Graph ist nicht symmetrisch zu seiner Maximumstelle."
+     ],
+     "answer": 3,
+     "answer_label": "D (Der Graph ist nicht symmetrisch zu seiner Maximumstelle.)",
+     "solution": [
+      "Jede Normalverteilungsdichte ist symmetrisch zu x = μ. Weit auseinanderliegende Wendestellen und ein niedriges Maximum bedeuten nur ein großes σ.",
+      "Die Annäherung an die x-Achse ohne Berührung ist gerade eine Eigenschaft der Glockenkurve."
+     ]
+    },
+    {
+     "num": 15,
+     "stem": [],
+     "question": "Was gibt die Gaußsche Integralfunktion Φ(z) an?",
+     "options": [
+      "Die Fläche rechts von z",
+      "Die Höhe der Glockenkurve an der Stelle z",
+      "Die Fläche unter der Gaußschen Glockenkurve links von z, also P(Z ≤ z) für standardnormalverteiltes Z",
+      "Die Steigung der Glockenkurve an der Stelle z"
+     ],
+     "answer": 2,
+     "answer_label": "C (Die Fläche unter der Gaußschen Glockenkurve links von z, also P(Z ≤ z) für standardnormalverteiltes Z)",
+     "solution": [
+      "Φ(z) ist das Integral über φ(t) von −∞ bis z. Sie wächst von 0 nach 1, Φ(0) = 0,5.",
+      "Die Höhe an der Stelle z ist φ(z), die Dichte."
+     ]
+    },
+    {
+     "num": 16,
+     "stem": [],
+     "question": "Lokale Näherungsformel: Welchen Näherungswert liefert sie für P(X = 160) bei n = 200, p = 0,8?",
+     "options": [
+      "0",
+      "Φ(0) = 0,5",
+      "φ(0) ≈ 0,3989",
+      "$\\frac{1}{σ}$ · φ(0) ≈ 0,0705"
+     ],
+     "answer": 3,
+     "answer_label": "D ($\\frac{1}{σ}$ · φ(0) ≈ 0,0705)",
+     "solution": [
+      "P(X = k) ≈ $\\frac{1}{σ}$ · φ($\\frac{k − μ}{σ}$) mit μ = 160, σ ≈ 5,657. Exakt: 0,0704.",
+      "Ohne den Faktor 1/σ ist der Wert viel zu groß. 0 wäre richtig für eine stetige Zufallsgröße, X ist hier aber binomialverteilt."
+     ]
+    },
+    {
+     "num": 17,
+     "stem": [],
+     "question": "Globale Näherung: Welcher Term nähert P(X ≤ 155) für n = 200, p = 0,8 am besten an?",
+     "options": [
+      "Φ($\\frac{154,5 − 160}{5,657}$)",
+      "Φ($\\frac{155,5 − 160}{5,657}$)",
+      "Φ($\\frac{155 − 160}{32}$)",
+      "Φ($\\frac{155 − 160}{5,657}$)"
+     ],
+     "answer": 1,
+     "answer_label": "B (Φ($\\frac{155,5 − 160}{5,657}$))",
+     "solution": [
+      "Mit Stetigkeitskorrektur + 0,5: ≈ 0,2132; exakt 0,2113. Ohne Korrektur käme 0,1884 heraus.",
+      "154,5 würde den Balken bei 155 abschneiden. 32 ist die Varianz."
+     ]
+    },
+    {
+     "num": 18,
+     "stem": [],
+     "question": "Warum addiert man bei der globalen Näherungsformel 0,5?",
+     "options": [
+      "Der Balken über k reicht von k − 0,5 bis k + 0,5; erst bis k + 0,5 liegt er ganz in der Fläche.",
+      "Weil die Normalverteilung symmetrisch ist.",
+      "Um den Wert sicherheitshalber aufzurunden.",
+      "Weil Φ(0) = 0,5 ist."
+     ],
+     "answer": 0,
+     "answer_label": "A (Der Balken über k reicht von k − 0,5 bis k + 0,5; erst bis k + 0,5 liegt er ganz in der Fläche.)",
+     "solution": [
+      "Das heißt **Stetigkeitskorrektur**: Eine diskrete Verteilung (Balken der Breite 1) wird durch eine stetige Kurve ersetzt.",
+      "Die anderen Gründe klingen plausibel, erklären die Korrektur aber nicht."
+     ]
+    },
+    {
+     "num": 19,
+     "stem": [],
+     "question": "Welche Eingabe in Normal-KD liefert P(X ≥ 510) für μ = 500, σ = 4?",
+     "options": [
+      "Untere Grenze 510, obere Grenze 10⁹⁹, σ = 16, μ = 500",
+      "Untere Grenze 510, obere Grenze 10⁹⁹, σ = 4, μ = 500",
+      "Untere Grenze −10⁹⁹, obere Grenze 510, σ = 4, μ = 500",
+      "Untere Grenze 0, obere Grenze 510, σ = 4, μ = 500"
+     ],
+     "answer": 1,
+     "answer_label": "B (Untere Grenze 510, obere Grenze 10⁹⁹, σ = 4, μ = 500)",
+     "solution": [
+      "„Mindestens“ ist die Fläche rechts; als obere Grenze nimmst du eine sehr große Zahl.",
+      "Am Rechner wird σ eingegeben, nicht σ². Die Grenzen −10⁹⁹ bis 510 oder 0 bis 510 liefern die Fläche links. Die Menübezeichnungen gelten für Casio-Rechner; prüfe sie an deinem Gerät."
+     ]
+    },
+    {
+     "num": 20,
+     "stem": [],
+     "question": "Eine Aufgabe fragt nach einer Grenze oder einem Parameter bei gegebener Wahrscheinlichkeit. Was ist der erste Schritt?",
+     "options": [
+      "Die gegebene Wahrscheinlichkeit als Fläche **links** der gesuchten Grenze formulieren",
+      "Den Erwartungswert als Antwort nehmen",
+      "Sofort Normal-KD verwenden",
+      "Die Wahrscheinlichkeit mit σ multiplizieren"
+     ],
+     "answer": 0,
+     "answer_label": "A (Die gegebene Wahrscheinlichkeit als Fläche **links** der gesuchten Grenze formulieren)",
+     "solution": [
+      "Inverse Normal arbeitet immer mit der Fläche links. Bei „mehr als“ oder „überschritten von“ bildest du zuerst 1 − p.",
+      "Normal-KD rechnet in die andere Richtung: Grenze rein, Wahrscheinlichkeit raus."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Test 6 · Probeklausur: Welcher Ansatz passt?",
+   "level": "Klausurniveau",
+   "minutes": 45,
+   "intro": "Gemischte Aufgaben aus allen Themen, darunter Aufgaben aus dem Unterricht. Bei vielen Aufgaben ist nicht das Rechnen gefragt, sondern die Wahl des richtigen Ansatzes. Halte Taschenrechner und Papier bereit.",
+   "items": [
+    {
+     "num": 1,
+     "stem": [],
+     "question": "Signalwort-Check: „Mit welcher Wahrscheinlichkeit enthält eine Flasche weniger als 495 ml?“ (Füllmenge normalverteilt) Welches Werkzeug wählst du?",
+     "options": [
+      "Inverse Normal mit 495",
+      "Normal-KD mit oberer Grenze 495",
+      "Binomial-KD mit k = 494",
+      "Bernoulli-Formel"
+     ],
+     "answer": 1,
+     "answer_label": "B (Normal-KD mit oberer Grenze 495)",
+     "solution": [
+      "Füllmenge ist stetig und normalverteilt; gesucht ist eine Wahrscheinlichkeit zu einer gegebenen Grenze: Normal-KD.",
+      "Inverse Normal brauchst du, wenn umgekehrt die Grenze gesucht ist. „494“ wäre der Fehler um eins aus der Binomialwelt; bei stetigen Größen gibt es ihn nicht."
+     ]
+    },
+    {
+     "num": 2,
+     "stem": [],
+     "question": "Signalwort-Check: „Bestimmen Sie die Entscheidungsregel so, dass die Irrtumswahrscheinlichkeit höchstens 5 % beträgt.“ Was ist zu tun?",
+     "options": [
+      "β ≤ 0,05 setzen und mit dem p von H₁ rechnen",
+      "Die Seite des Ablehnungsbereichs bestimmen und mit dem p von H₀ die Grenze k durch Probieren mit F suchen",
+      "n so lange vergrößern, bis α ≤ 0,05 ist",
+      "Das 2σ-Intervall um den Erwartungswert von H₁ berechnen"
+     ],
+     "answer": 1,
+     "answer_label": "B (Die Seite des Ablehnungsbereichs bestimmen und mit dem p von H₀ die Grenze k durch Probieren mit F suchen)",
+     "solution": [
+      "Die Irrtumswahrscheinlichkeit ist α; sie wird mit p₀ berechnet. Rechtsseitig: kleinstes k mit F(k − 1) ≥ 0,95; linksseitig: größtes k mit F(k) ≤ 0,05.",
+      "n ist bei dieser Aufgabe vorgegeben."
+     ]
+    },
+    {
+     "num": 3,
+     "stem": [],
+     "question": "Unterrichtsaufgabe (Abitur, ohne Hilfsmittel): Ein fairer Würfel wird zweimal geworfen, Einsatz 2 €. Bei einer Drei gibt es 5 €, bei zwei Dreien x €, sonst nichts. Für welches x ist das Spiel auf lange Sicht ausgeglichen?",
+     "options": [
+      "x = 72",
+      "x = 47",
+      "x = 22",
+      "x = 12"
+     ],
+     "answer": 2,
+     "answer_label": "C (x = 22)",
+     "solution": [
+      "P(keine Drei) = 25/36, P(genau eine) = 2 · 1/6 · 5/6 = 10/36, P(zwei) = 1/36. Erwartete Auszahlung = Einsatz: 5 · 10/36 + x/36 = 2 ⇒ 50 + x = 72 ⇒ x = 22.",
+      "x = 47 entsteht ohne den Faktor 2 (5/36 statt 10/36). x = 72 entsteht, wenn die Auszahlung für genau eine Drei vergessen wird."
+     ]
+    },
+    {
+     "num": 4,
+     "stem": [],
+     "question": "Unterrichtsaufgabe (Abitur, ohne Hilfsmittel): Ein Glücksrad hat 20 gleich große Sektoren, blau oder gelb; es wird 100-mal gedreht. X zählt „Blau“, E(X) ist ganzzahlig, und der höchste Balken im Histogramm liegt bei 75. Wie viele Sektoren sind blau?",
+     "options": [
+      "15",
+      "5",
+      "75",
+      "16"
+     ],
+     "answer": 0,
+     "answer_label": "A (15)",
+     "solution": [
+      "Bei ganzzahligem Erwartungswert liegt der höchste Balken genau bei μ. Also 100p = 75, p = 0,75, und 0,75 · 20 = 15 blaue Sektoren.",
+      "75 ist die erwartete Anzahl blauer Ergebnisse, keine Sektorenzahl. 5 sind die gelben Sektoren."
+     ]
+    },
+    {
+     "num": 5,
+     "stem": [],
+     "question": "Unterrichtsaufgabe (Abitur): X ist binomialverteilt mit n = 36, p = 0,5. Welcher Term berechnet P(X = 27)?",
+     "options": [
+      "(36 über 9) · $0,5^{27}$",
+      "(36 über 27) · $0,5^{27}$",
+      "$0,5^{36}$",
+      "(36 über 27) · $0,5^{36}$"
+     ],
+     "answer": 3,
+     "answer_label": "D ((36 über 27) · $0,5^{36}$)",
+     "solution": [
+      "Bernoulli-Formel mit p = 1 − p = 0,5: (36 über 27) · $0,5^{27}$ · $0,5^{9}$. Da (36 über 9) = (36 über 27), wäre auch (36 über 9) · $0,5^{36}$ richtig, aber nicht mit dem Exponenten 27.",
+      "$0,5^{36}$ allein ist ein einzelner Pfad."
+     ]
+    },
+    {
+     "num": 6,
+     "stem": [],
+     "question": "Losbuden-Test mit n = 50: H₀: p = 0,5, H₁: p = 0,3, Ablehnung von H₀ bei höchstens 19 Gewinnlosen. Lassen sich so beide Fehler unter 10 % halten?",
+     "options": [
+      "Nein, das geht bei keinem n",
+      "Nein: α ≈ 0,1013 liegt über 10 %",
+      "Ja: α ≈ 0,0595, β ≈ 0,0848",
+      "Nein: β ≈ 0,2178 liegt über 10 %"
+     ],
+     "answer": 2,
+     "answer_label": "C (Ja: α ≈ 0,0595, β ≈ 0,0848)",
+     "solution": [
+      "α = $P_{0,5}$(X ≤ 19) = F(50; 0,5; 19), β = $P_{0,3}$(X ≥ 20) = 1 − F(50; 0,3; 19). Beide liegen unter 0,1.",
+      "Die falschen Zahlen gehören zu anderen Grenzen (20 bzw. 17). Mit größerem n lassen sich beide Fehler senken, das zeigt diese Aufgabe."
+     ]
+    },
+    {
+     "num": 7,
+     "stem": [],
+     "question": "Was verlangt der Operator **zeigen** in „Zeigen Sie, dass der Fehler 1. Art etwa 13 % beträgt“?",
+     "options": [
+      "Einen vollständigen Weg mit Prüfgröße, Hypothese, Ansatz und Rechnung, der zu 13 % führt",
+      "Eine Begründung in Worten ohne Rechnung",
+      "Eine Skizze der Verteilung",
+      "Nur die Zahl 13 % aus dem Rechner abschreiben"
+     ],
+     "answer": 0,
+     "answer_label": "A (Einen vollständigen Weg mit Prüfgröße, Hypothese, Ansatz und Rechnung, der zu 13 % führt)",
+     "solution": [
+      "Das Ergebnis steht bereits in der Aufgabe; Punkte gibt es nur für den Weg dorthin.",
+      "Eine Skizze kann helfen, ersetzt den Rechenweg aber nicht."
+     ]
+    },
+    {
+     "num": 8,
+     "stem": [],
+     "question": "200 Personen werden zufällig aus einer Großstadt ausgewählt. Wie begründest du, dass die Anzahl X der Brillenträger näherungsweise binomialverteilt ist?",
+     "options": [
+      "Personen werden immer mit Zurücklegen ausgewählt.",
+      "Weil 200 > 30 ist.",
+      "Weil jede Person eine Brille hat oder nicht.",
+      "Die Grundgesamtheit ist sehr groß im Vergleich zur Stichprobe, daher ändert sich der Anteil durch das Ziehen ohne Zurücklegen kaum."
+     ],
+     "answer": 3,
+     "answer_label": "D (Die Grundgesamtheit ist sehr groß im Vergleich zur Stichprobe, daher ändert sich der Anteil durch das Ziehen ohne Zurücklegen kaum.)",
+     "solution": [
+      "Zwei Ausgänge reichen nicht: Beim Ziehen ohne Zurücklegen ändert sich p streng genommen. Erst die Größe der Grundgesamtheit rechtfertigt die Näherung.",
+      "„200 > 30“ ist keine Begründung für ein konstantes p."
+     ]
+    },
+    {
+     "num": 9,
+     "stem": [],
+     "question": "„Welche Füllmenge wird von 95 % der Flaschen überschritten?“ Welche Eingabe ist richtig (μ = 500, σ = 4)?",
+     "options": [
+      "Normal-KD von 0 bis 0,95",
+      "Inverse Normal mit Fläche 0,95",
+      "Normal-KD von 500 bis 10⁹⁹",
+      "Inverse Normal mit Fläche 0,05"
+     ],
+     "answer": 3,
+     "answer_label": "D (Inverse Normal mit Fläche 0,05)",
+     "solution": [
+      "Überschritten von 95 % heißt: 5 % liegen darunter. Inverse Normal verlangt die Fläche **links**.",
+      "Mit 0,95 erhältst du die Grenze, unter der 95 % liegen. Normal-KD liefert Wahrscheinlichkeiten, keine Grenzen."
+     ]
+    },
+    {
+     "num": 10,
+     "stem": [],
+     "question": "Bei σ = 4 soll P(X < 495) ≤ 0,01 gelten. Welche Gleichung löst du nach μ auf?",
+     "options": [
+      "$\\frac{495 − μ}{4}$ = $Φ^{−1}$(0,01)",
+      "$\\frac{μ − 495}{4}$ = $Φ^{−1}$(0,01)",
+      "$\\frac{495 − μ}{4}$ = 0,01",
+      "495 − μ = 0,01 · 4"
+     ],
+     "answer": 0,
+     "answer_label": "A ($\\frac{495 − μ}{4}$ = $Φ^{−1}$(0,01))",
+     "solution": [
+      "Standardisieren: z = (x − μ)/σ, und z muss der Wert sein, links von dem 1 % liegt: $Φ^{−1}$(0,01) ≈ −2,326. Den liefert Inverse Normal mit μ = 0, σ = 1.",
+      "Die Wahrscheinlichkeit 0,01 ist kein z-Wert. Vertauschte Reihenfolge im Zähler gibt ein falsches Vorzeichen."
+     ]
+    },
+    {
+     "num": 11,
+     "stem": [],
+     "question": "H₀: p = 0,4, H₁: p = 0,7. Auf welcher Seite liegt der Ablehnungsbereich von H₀?",
+     "options": [
+      "Links: wenige Treffer sprechen gegen H₀",
+      "Rechts: viele Treffer sprechen für H₁",
+      "Beidseitig um 0,4",
+      "Er liegt zwischen 0,4 und 0,7"
+     ],
+     "answer": 1,
+     "answer_label": "B (Rechts: viele Treffer sprechen für H₁)",
+     "solution": [
+      "Der Ablehnungsbereich liegt auf der Seite von p₁. Für p₁ > p₀ also bei großen Werten.",
+      "Der Ablehnungsbereich ist eine Menge von Trefferzahlen, keine Wahrscheinlichkeiten."
+     ]
+    },
+    {
+     "num": 12,
+     "stem": [],
+     "question": "Du kommst bei einer Teilaufgabe nicht weiter. Was bringt in der Klausur am meisten Punkte?",
+     "options": [
+      "Ein geschätztes Ergebnis ohne Rechnung hinschreiben",
+      "Die Teilaufgabe leer lassen und am Ende neu anfangen",
+      "So lange weiterrechnen, bis es klappt",
+      "Zufallsgröße, Verteilung und Ansatz aufschreiben, dann zur nächsten Teilaufgabe gehen"
+     ],
+     "answer": 3,
+     "answer_label": "D (Zufallsgröße, Verteilung und Ansatz aufschreiben, dann zur nächsten Teilaufgabe gehen)",
+     "solution": [
+      "Ein korrekter Ansatz bringt oft die Hälfte der Punkte. Spätere Teilaufgaben sind häufig unabhängig lösbar.",
+      "Festbeißen kostet Zeit für sichere Punkte an anderer Stelle."
+     ]
+    },
+    {
+     "num": 13,
+     "stem": [],
+     "question": "n = 200, p = 0,8. Ein Spieler trifft 172-mal. Was folgt mit der 2σ-Regel?",
+     "options": [
+      "Die Sigma-Regeln sind hier nicht anwendbar.",
+      "172 liegt knapp außerhalb von 149 ≤ X ≤ 171; das Ergebnis ist ungewöhnlich hoch.",
+      "172 liegt im 2σ-Intervall und ist unauffällig.",
+      "Das beweist eine Trefferquote über 80 %."
+     ],
+     "answer": 1,
+     "answer_label": "B (172 liegt knapp außerhalb von 149 ≤ X ≤ 171; das Ergebnis ist ungewöhnlich hoch.)",
+     "solution": [
+      "μ = 160, σ ≈ 5,66 > 3, 2σ-Intervall [148,69; 171,31], nach innen gerundet 149 bis 171. 172 liegt außerhalb.",
+      "„Ungewöhnlich“ heißt nicht „bewiesen“."
+     ]
+    },
+    {
+     "num": 14,
+     "stem": [],
+     "question": "Ein Mitschüler notiert nur: „P = 0,2277 (Taschenrechner)“. Was fehlt für die volle Punktzahl?",
+     "options": [
+      "Eine Rundung auf zwei Nachkommastellen",
+      "Nichts, das Ergebnis stimmt",
+      "Nur der Antwortsatz",
+      "Zufallsgröße, Verteilung mit Parametern, das übersetzte Ereignis und der Antwortsatz"
+     ],
+     "answer": 3,
+     "answer_label": "D (Zufallsgröße, Verteilung mit Parametern, das übersetzte Ereignis und der Antwortsatz)",
+     "solution": [
+      "Rechnerergebnisse müssen mit Ansatz dokumentiert werden, etwa: $P_{0,3}$(X ≥ 8) = 1 − F(20; 0,3; 7) ≈ 0,2277. Ohne Ansatz ist die Zahl nicht bewertbar.",
+      "Gerade im Abitur ist diese Dokumentation ausdrücklich verlangt."
+     ]
+    },
+    {
+     "num": 15,
+     "stem": [],
+     "question": "Wie oft muss man mindestens drehen, wenn ein Glücksrad mit p = 0,1 gewinnt und man mit mindestens 80 % mindestens einmal gewinnen will?",
+     "options": [
+      "15-mal",
+      "10-mal",
+      "16-mal",
+      "8-mal"
+     ],
+     "answer": 2,
+     "answer_label": "C (16-mal)",
+     "solution": [
+      "1 − 0,9ⁿ ≥ 0,8 ⇒ n ≥ ln(0,2)/ln(0,9) ≈ 15,28 ⇒ n = 16.",
+      "Kontrolle: n = 15 liefert 0,7941 < 0,8. 10-mal ist 1/p, 8-mal entsteht aus 0,8 · 10."
+     ]
+    },
+    {
+     "num": 16,
+     "stem": [],
+     "question": "Prüfe die Aussagen zur Normalverteilung.",
+     "statements": [
+      "P(X < 495) = P(X ≤ 495)",
+      "Die Wendestellen der Dichtefunktion liegen bei μ − 2σ und μ + 2σ."
+     ],
+     "options": [
+      "Nur Aussage I ist richtig.",
+      "Nur Aussage II ist richtig.",
+      "Beide Aussagen sind richtig.",
+      "Keine der beiden Aussagen ist richtig."
+     ],
+     "answer": 0,
+     "answer_label": "A (Nur I)",
+     "solution": [
+      "**I ist richtig.** Bei stetigen Zufallsgrößen ist P(X = 495) = 0.",
+      "**II ist falsch.** Die Wendestellen liegen bei μ ± σ."
+     ]
+    },
+    {
+     "num": 17,
+     "stem": [],
+     "question": "Binomialverteilt, n = 50, p = 0,08: Mit welcher Wahrscheinlichkeit werden **mehr als zwei** Bestellungen zurückgeschickt?",
+     "options": [
+      "0,8567",
+      "0,7740",
+      "0,5747",
+      "0,2260"
+     ],
+     "answer": 1,
+     "answer_label": "B (0,7740)",
+     "solution": [
+      "„Mehr als zwei“ heißt X ≥ 3: 1 − F(50; 0,08; 2) ≈ 0,7740.",
+      "1 − F(3) lässt X = 3 weg. F(2) ist das Gegenereignis. 1 − B(2) zieht nur den Wert 2 ab."
+     ]
+    },
+    {
+     "num": 18,
+     "stem": [],
+     "question": "Welche Antwort deutet einen β-Fehler von 61,7 % richtig?",
+     "options": [
+      "Die Irrtumswahrscheinlichkeit beträgt 61,7 %.",
+      "Der Test entscheidet sich in 61,7 % aller Fälle falsch.",
+      "Gilt tatsächlich H₁, entscheidet sich der Test in etwa 62 % der Fälle trotzdem für H₀; er ist kaum brauchbar.",
+      "H₁ ist mit 61,7 % wahr."
+     ],
+     "answer": 2,
+     "answer_label": "C (Gilt tatsächlich H₁, entscheidet sich der Test in etwa 62 % der Fälle trotzdem für H₀; er ist kaum brauchbar.)",
+     "solution": [
+      "β ist eine bedingte Wahrscheinlichkeit: unter der Annahme, dass H₁ gilt.",
+      "Die Irrtumswahrscheinlichkeit ist α. Über die Wahrheit einer Hypothese macht der Test keine Wahrscheinlichkeitsaussage."
+     ]
+    },
+    {
+     "num": 19,
+     "stem": [],
+     "question": "Am Histogramm von B(36; 0,5) liegen die Balken bei 17 und 19 gleich hoch. Woran liegt das?",
+     "options": [
+      "An n = 36, weil 36 gerade ist.",
+      "An der Laplace-Bedingung.",
+      "An p = 0,5: Die Verteilung ist symmetrisch zu μ = 18.",
+      "Das ist bei jeder Binomialverteilung so."
+     ],
+     "answer": 2,
+     "answer_label": "C (An p = 0,5: Die Verteilung ist symmetrisch zu μ = 18.)",
+     "solution": [
+      "Für p = 0,5 gilt P(X = k) = P(X = n − k); 17 und 19 liegen gleich weit von 18 entfernt.",
+      "Für p ≠ 0,5 ist die Verteilung schief."
+     ]
+    },
+    {
+     "num": 20,
+     "stem": [],
+     "question": "Welche Antwort auf „Mit welcher Wahrscheinlichkeit …?“ ist klausurtauglich formuliert?",
+     "options": [
+      "Mit einer Wahrscheinlichkeit von etwa 21,1 % trifft der Spieler bei 200 Würfen höchstens 155-mal.",
+      "21,1 % der Würfe sind Treffer.",
+      "Der Spieler trifft 155-mal mit 21,1 %.",
+      "0,2113"
+     ],
+     "answer": 0,
+     "answer_label": "A (Mit einer Wahrscheinlichkeit von etwa 21,1 % trifft der Spieler bei 200 Würfen höchstens 155-mal.)",
+     "solution": [
+      "Ein Antwortsatz nennt die Wahrscheinlichkeit und das Ereignis im Sachzusammenhang.",
+      "Die anderen Formulierungen verwechseln die Wahrscheinlichkeit mit einem Anteil oder lassen das Ereignis offen."
+     ]
+    }
+   ]
+  }
+ ]
+}

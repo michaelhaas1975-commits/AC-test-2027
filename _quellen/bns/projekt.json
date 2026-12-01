@@ -86,6 +86,30 @@
           "untertitel": "11 Missionen · davon 3 zum Fotoeffekt · XP, Combos, Sterne, Abzeichen"
         }
       ]
+    },
+    {
+      "ordner": "mathematik",
+      "titel": "Mathematik",
+      "untertitel": "Stochastik · Binomialverteilung, Alternativtest, Normalverteilung",
+      "eyebrow": "BNS Abiturtraining · Mathematik Q3",
+      "beschreibung": "Klausurthemen: Bernoulli-Kette und Binomialverteilung, Erwartungswert und Sigma-Regeln, Problemlösen („dreimal mindestens“), Alternativtest, Normalverteilung mit Gaußscher Glocken- und Integralfunktion. Schwerpunkt ist die Herangehensweise: Viele Aufgaben zerlegen eine Klausuraufgabe in Lösungsschritte. Die Tests prüfen unter Zeitdruck, der Lerntrainer übt Signalwörter und Ansätze.",
+      "apps": [
+        {
+          "ordner": "tests",
+          "datei": "tests.html",
+          "karte": "Tests",
+          "app_titel": "Mathematik · Übungstests",
+          "untertitel": "6 Tests · je 20 Aufgaben · 30 Minuten, Probeklausur 45 Minuten · mit Schritt-Aufgaben"
+        },
+        {
+          "ordner": "trainer",
+          "datei": "lerntrainer.html",
+          "typ": "trainer",
+          "karte": "Lerntrainer",
+          "app_titel": "Mathematik · Lerntrainer",
+          "untertitel": "9 Missionen zur Herangehensweise · XP, Combos, Sterne, Abzeichen"
+        }
+      ]
     }
   ]
 }
