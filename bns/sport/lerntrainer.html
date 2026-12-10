@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="robots" content="noindex">
+<title>Sport · Lerntrainer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+html{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+
+/* Lerntrainer: Missionen mit XP, Leben, Combo, Sternen und Abzeichen. Für iPad und Handy, hell und dunkel. */
+:root {
+  --bg: #f4f2fb; --surface: #ffffff; --ink: #1b1830; --muted: #625d7a; --line: #dcd7ee;
+  --accent: #5b3fd6; --accent2: #2f80ed; --accent-soft: #ebe6ff; --gold: #e0a100; --gold-soft: #fff4d1;
+  --ok: #1f8a4c; --ok-soft: #def5e7; --bad: #c8372d; --bad-soft: #fde3e0; --lock: #b7b2c9;
+  --f-display: "Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+  --f-body: "Atkinson Hyperlegible", "Helvetica Neue", Arial, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #12101d; --surface: #1d1a2c; --ink: #ece9f7; --muted: #a49fbb; --line: #322d48;
+  --accent: #9b85ff; --accent2: #6aa8ff; --accent-soft: #2a2347; --gold: #ffc83d; --gold-soft: #3a2f10;
+  --ok: #5fd08e; --ok-soft: #153223; --bad: #ff8577; --bad-soft: #3d1a17; --lock: #4b4563; color-scheme: dark } }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font: 17px/1.5 var(--f-body); -webkit-tap-highlight-color: transparent }
+.wrap { max-width: 860px; margin: 0 auto; padding: 18px max(16px, env(safe-area-inset-left, 0px)) 60px max(16px, env(safe-area-inset-right, 0px)) }
+h1, h2, h3 { font-family: var(--f-display); margin: 0; line-height: 1.15; text-wrap: balance }
+h1 { font-size: 2rem; font-weight: 800 } h2 { font-size: 1.3rem } h3 { font-size: 1.05rem }
+p { margin: 0 }
+.eyebrow { font: 700 .74rem/1 var(--f-body); letter-spacing: .12em; text-transform: uppercase; color: var(--muted) }
+.muted { color: var(--muted) }
+button, a.btn { font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; -webkit-appearance: none; appearance: none }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 12px 18px; min-height: 48px; font-weight: 700; text-decoration: none }
+.btn.primary { background: linear-gradient(135deg, #5b3fd6, #2f80ed); border: 0; color: #fff }
+.btn.big { min-height: 56px; font-size: 1.1rem; padding: 14px 26px }
+.btn:disabled { opacity: .45; cursor: default }
+.row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px }
+.top a { color: var(--accent); font-weight: 700; text-decoration: none }
+
+/* Profilkarte */
+.hero { background: linear-gradient(135deg, #5b3fd6, #2f80ed); color: #fff; border-radius: 20px; padding: 22px; display: grid; gap: 14px; box-shadow: 0 10px 30px -18px var(--accent) }
+.hero .eyebrow { color: rgba(255,255,255,.8) }
+.hero p { color: rgba(255,255,255,.9); max-width: 60ch }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px }
+.stat { background: rgba(255,255,255,.16); border-radius: 14px; padding: 10px 12px }
+.stat b { display: block; font: 800 clamp(1rem, 2.4vw, 1.3rem)/1.15 var(--f-display); overflow-wrap: anywhere; hyphens: auto }
+.stat span { font-size: .8rem; opacity: .9 }
+@media (max-width: 560px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
+.xpbar { height: 12px; background: rgba(255,255,255,.25); border-radius: 99px; overflow: hidden }
+.xpbar i { display: block; height: 100%; background: var(--gold); border-radius: 99px; transition: width .6s }
+
+/* Missionen */
+.sec { margin: 26px 0 12px; display: flex; justify-content: space-between; align-items: baseline; gap: 10px }
+.map { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px }
+.mis { position: relative; text-align: left; background: var(--surface); border: 2px solid var(--line); border-radius: 16px; padding: 16px; display: grid; gap: 6px; min-height: 140px }
+.mis .ic { font-size: 1.8rem; line-height: 1 }
+.mis .no { position: absolute; top: 12px; right: 14px; font: 700 .8rem var(--f-mono); color: var(--muted) }
+.mis .st { color: var(--gold); letter-spacing: 2px; font-size: 1.05rem }
+.mis .st .off { color: var(--lock) }
+.mis.done { border-color: var(--accent) }
+.mis.next { border-color: var(--gold); box-shadow: 0 0 0 4px var(--gold-soft) }
+.mis.locked { opacity: .55; cursor: default }
+.modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px }
+.mode { text-align: left; background: var(--surface); border: 2px solid var(--line); border-radius: 16px; padding: 16px; display: grid; gap: 4px }
+.mode:disabled { opacity: .5; cursor: default }
+.badges { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px }
+.badge { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px; display: grid; gap: 2px; text-align: center }
+.badge .e { font-size: 1.8rem } .badge b { font-size: .92rem } .badge span { font-size: .78rem; color: var(--muted) }
+.badge.off { filter: grayscale(1); opacity: .45 }
+
+/* Spiel */
+.hud { display: flex; align-items: center; gap: 12px; margin-bottom: 14px }
+.prog { flex: 1; height: 12px; background: var(--line); border-radius: 99px; overflow: hidden }
+.prog i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent2)); transition: width .3s }
+.hearts { font-size: 1.25rem; letter-spacing: 2px; white-space: nowrap }
+.hearts .off { filter: grayscale(1); opacity: .3 }
+.pill { font: 700 .9rem var(--f-mono); padding: 6px 10px; border-radius: 99px; background: var(--gold-soft); color: var(--gold); white-space: nowrap }
+.pill.combo { background: var(--accent-soft); color: var(--accent) }
+.pill.time { font-size: 1.1rem }
+.pill.time.low { background: var(--bad-soft); color: var(--bad) }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px; display: grid; gap: 16px }
+.q { font: 700 1.25rem/1.35 var(--f-display) }
+.opts { display: grid; gap: 10px }
+.opt { text-align: left; border: 2px solid var(--line); background: var(--surface); border-radius: 14px; padding: 14px 16px; min-height: 58px; display: flex; gap: 12px; align-items: center }
+.opt .l { flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font: 700 .95rem var(--f-mono); background: var(--bg) }
+.opt.ok { border-color: var(--ok); background: var(--ok-soft) } .opt.ok .l { background: var(--ok); color: #fff }
+.opt.bad { border-color: var(--bad); background: var(--bad-soft) } .opt.bad .l { background: var(--bad); color: #fff }
+.opt[disabled] { cursor: default }
+.fb { border-radius: 14px; padding: 14px 16px; display: grid; gap: 6px }
+.fb.ok { background: var(--ok-soft) } .fb.bad { background: var(--bad-soft) }
+.fb h3 { color: var(--ok) } .fb.bad h3 { color: var(--bad) }
+.brief { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none }
+.brief li { background: var(--accent-soft); border-radius: 12px; padding: 12px 14px }
+.result { text-align: center; display: grid; gap: 14px; justify-items: center; padding-top: 10px }
+.stars { font-size: 3rem; letter-spacing: 6px; color: var(--gold) } .stars .off { color: var(--lock) }
+.gain { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; width: 100%; max-width: 520px }
+.gain div { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px }
+.gain b { display: block; font: 800 1.5rem var(--f-display) }
+.newb { background: var(--gold-soft); border-radius: 14px; padding: 12px 16px; width: 100%; max-width: 520px; text-align: left }
+.pop { position: fixed; left: 50%; top: 22%; transform: translateX(-50%); font: 800 1.6rem var(--f-display); color: var(--gold); pointer-events: none; z-index: 30 }
+.veil { position: fixed; inset: 0; background: rgba(10,8,20,.5); display: grid; place-items: center; z-index: 40; padding: 16px }
+.dialog { background: var(--surface); border-radius: 16px; padding: 22px; max-width: 440px; display: grid; gap: 14px }
+.confetti { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 35 }
+.confetti i { position: absolute; top: -12px; width: 9px; height: 14px; border-radius: 2px }
+@media (prefers-reduced-motion: no-preference) {
+  .opt, .mis, .mode { transition: transform .12s, border-color .12s, background .12s }
+  .opt:not([disabled]):active, .mis:not(.locked):active, .mode:not(:disabled):active { transform: scale(.98) }
+  .shake { animation: shake .35s } @keyframes shake { 25% { transform: translateX(-6px) } 75% { transform: translateX(6px) } }
+  .bump { animation: bump .4s } @keyframes bump { 50% { transform: scale(1.04) } }
+  .pop { animation: pop 1s forwards } @keyframes pop { from { opacity: 0; transform: translate(-50%, 10px) } 20% { opacity: 1 } to { opacity: 0; transform: translate(-50%, -40px) } }
+  .confetti i { animation: fall 2.4s linear forwards } @keyframes fall { to { transform: translateY(110vh) rotate(720deg) } }
+}
+@media (prefers-reduced-motion: reduce) { .pop { display: none } .confetti { display: none } }
+</style>
+</head>
+<body>
+
+<div id="app"><div class="wrap"><h1>Sport · Lerntrainer</h1>
+<p>Diese Seite braucht JavaScript. Öffne sie in einem Browser, der Skripte ausführt.</p></div></div>
+<div id="err" hidden style="position:fixed;left:0;right:0;bottom:0;z-index:99;background:#b23a2e;color:#fff;padding:12px 16px;font:14px/1.4 system-ui"></div>
+
+<script>
+window.onerror = function (m, src, line) { var e = document.getElementById('err'); if (e) { e.hidden = false; e.textContent = 'Fehler in der App: ' + m + ' (Zeile ' + line + '). Bitte diesen Text weitergeben.' } };
+</script>
+<script>
+const DATA = {"key": "bns-sport-trainer", "label": "Sport · Lerntrainer", "eyebrow": "BNS Abiturtraining · Sport", "description": "Elf Missionen von Belastungsnormativen bis zur spielgemäßen Methode. Sammle XP, halte deine Combo, schalte Missionen frei und hol dir Abzeichen.", "ranks": [{"xp": 0, "name": "Einsteiger"}, {"xp": 200, "name": "Aufwärmer"}, {"xp": 450, "name": "Techniker"}, {"xp": 800, "name": "Athlet"}, {"xp": 1200, "name": "Leistungssportler"}, {"xp": 1700, "name": "Kaderathlet"}, {"xp": 2400, "name": "Sportwissenschaftler"}], "missions": [{"id": "belastung", "icon": "🏋️", "title": "Reiz und Anpassung", "subtitle": "Kondition, Belastungsnormative, Reizschwelle, Superkompensation", "briefing": ["**Kondition** = körperliche Leistungsvoraussetzungen (lat. condicio). Strukturmodell: Ausdauer, Kraft, Schnelligkeit, Beweglichkeit, koordinative Fähigkeiten.", "**Fünf Belastungsnormative:** Umfang, Dauer, Dichte (Belastung zu Erholung), Häufigkeit, Intensität.", "**Reizschwelle:** unterschwellig = Abbau, leicht = Erhaltung, stark = Verbesserung, zu stark = Schädigung.", "**Superkompensation:** nächster Reiz in die Phase des erhöhten Niveaus. Zu früh = Übertraining, zu spät = verpufft."], "questions": [{"q": "Was bedeutet lat. condicio?", "a": "Beschaffenheit, Zustand", "w": ["Ausdauer", "Bewegung", "Wettkampf"], "info": "Kondition meint die körperlichen Leistungsvoraussetzungen, nicht nur Ausdauer."}, {"q": "Belastungsdichte ist …", "a": "das Verhältnis von Belastung und Erholung.", "w": ["die Zahl der Einheiten pro Woche.", "die Höhe des Gewichts.", "die Zeit pro Einheit."], "info": "Einheiten pro Woche = Häufigkeit. Typischer Fehler!"}, {"q": "Drei Trainingstage pro Woche beschreiben die …", "a": "Häufigkeit", "w": ["Dichte", "Intensität", "Dauer"], "info": "Häufigkeit = Anzahl der Einheiten pro Tag, Woche oder Monat."}, {"q": "Laufgeschwindigkeit ist ein Maß für die …", "a": "Intensität", "w": ["Dichte", "Häufigkeit", "Dauer"], "info": "Intensität: Herzfrequenz, Watt, Gewicht, Geschwindigkeit."}, {"q": "Hohe Intensität geht nur mit …", "a": "geringem Umfang.", "w": ["hohem Umfang.", "kurzen Pausen.", "hoher Häufigkeit."], "info": "Umfang und Intensität stehen in Wechselwirkung (Musterlösung der Lehrkraft)."}, {"q": "Ein unterschwelliger Reiz führt zu …", "a": "Abbau.", "w": ["Erhaltung.", "Verbesserung.", "Verletzung."], "info": "Reizschwellengesetz, Folie 6."}, {"q": "Ein überschwellig starker Reiz führt zu …", "a": "Verbesserung.", "w": ["Erhaltung.", "Abbau.", "keinem Effekt."], "info": "Zu stark wäre Schädigung."}, {"q": "Der nächste Reiz kommt zu spät. Folge?", "a": "Der Effekt verpufft.", "w": ["Übertraining", "Doppelte Superkompensation", "Verletzung"], "info": "Das Niveau ist schon wieder auf den Ausgangswert gesunken."}, {"q": "Welcher Faktor ist endogen?", "a": "Trainingszustand", "w": ["Ernährung", "Massage", "Eistonne"], "info": "Endogen: Alter, Geschlecht, Trainingszustand. Exogen: Ernährung, Alkohol, Nikotin, Eistonne, Massagen."}, {"q": "Was folgt daraus, dass die Reizschwelle mit dem Training steigt?", "a": "Progressive Belastungssteigerung", "w": ["Training einstellen", "Immer gleiche Reize setzen", "Nur noch Ausdauer trainieren"], "info": "Was früher stark war, wirkt später nur noch erhaltend."}]}, {"id": "herz", "icon": "❤️", "title": "Das Sportherz", "subtitle": "Herz-Kreislauf-System und Anpassungen", "briefing": ["**Systole:** Herz kontrahiert und pumpt. **Diastole:** Herz entspannt, Blut strömt nach.", "**Arterien** führen vom Herzen weg, **Venen** zum Herzen hin. Großer Kreislauf = Körperkreislauf, kleiner = Lungenkreislauf.", "**Funktionell:** höheres Herzminutenvolumen, bessere Blutumverteilung, Kapillarisierung.", "**Morphologisch:** Herzvergrößerung (etwa 300 g → 500 g) durch Dilatation und Hypertrophie, höherer Sauerstoffpuls, mehr Herzkranzgefäße."], "questions": [{"q": "Wie heißt die Phase, in der das Herz Blut auswirft?", "a": "Systole", "w": ["Diastole", "Dilatation", "Fibrinolyse"], "info": "In der Diastole entspannt der Herzmuskel."}, {"q": "Venen führen Blut …", "a": "zum Herzen hin.", "w": ["vom Herzen weg.", "nur zur Lunge.", "nur in die Beine."], "info": "Die Richtung ist das sichere Unterscheidungsmerkmal."}, {"q": "Der kleine Kreislauf ist der …", "a": "Lungenkreislauf.", "w": ["Körperkreislauf.", "Pfortaderkreislauf.", "Herzkranzkreislauf."], "info": "Großer Kreislauf = Körperkreislauf."}, {"q": "Herzminutenvolumen = …", "a": "Herzfrequenz × Schlagvolumen", "w": ["Schlagvolumen − Herzfrequenz", "Blutdruck × Puls", "Sauerstoffpuls × Puls"], "info": "Es steigt bei Belastung, um den Nährstoffbedarf zu decken."}, {"q": "Erweiterung der Herzhöhlen heißt …", "a": "Dilatation", "w": ["Hypertrophie", "Kapillarisierung", "Arbeitshypertonie"], "info": "Hypertrophie = Dickenwachstum der Herzmuskelfasern."}, {"q": "Wie schwer wird ein Sportherz laut Folie etwa?", "a": "Etwa 500 g", "w": ["Etwa 300 g", "Etwa 1 000 g", "Etwa 150 g"], "info": "Ausgangswert etwa 300 g."}, {"q": "Was misst der Sauerstoffpuls?", "a": "Sauerstoff pro Herzschlag", "w": ["Herzschläge pro Minute", "Blutdruck in Ruhe", "Sauerstoff im Muskel"], "info": "Er steigt durch Ausdauertraining."}, {"q": "Blutdruckanstieg während der Belastung heißt …", "a": "Arbeitshypertonie", "w": ["Dilatation", "Fibrinolyse", "Insulinsensitivität"], "info": "Langfristig sinkt der Ruheblutdruck."}, {"q": "Was ist Fibrinolyse?", "a": "Auflösung von Blutgerinnseln", "w": ["Bildung neuer Kapillaren", "Fettspeicherung im Muskel", "Senkung der Herzfrequenz"], "info": "Gesundheitlicher Effekt, Folie 13."}, {"q": "Welche Anpassung ist funktionell?", "a": "Selektive Durchblutung der Arbeitsmuskulatur", "w": ["Herzvergrößerung", "Mehr Herzkranzgefäße", "Hypertrophie der Herzfasern"], "info": "Funktionell = Arbeitsweise, morphologisch = Gestalt."}]}, {"id": "koordination", "icon": "🤹", "title": "Sieben Fähigkeiten", "subtitle": "Koordination, Hirtz, Meinel/Schnabel/Blume, Training", "briefing": ["**Koordination:** Körperteile arbeiten zeitlich abgestimmt zusammen, die Bewegung läuft flüssig.", "**Hirtz (5):** Gleichgewicht, kinästhetische Differenzierung, Orientierung, Rhythmisierung, Reaktion. **Meinel/Schnabel/Blume** ergänzen Umstellung und Kopplung.", "**Steuerungsfähigkeit** und **Anpassungsfähigkeit** sind die allgemeinen koordinativen Fähigkeiten.", "**Übungsprinzipien:** zielgerichtete Variation und Vielfältigkeit. **Stufen:** allgemein → sportartgerichtet → sportartspezifisch → Spezialtraining."], "questions": [{"q": "Ball stoppen mit „Ballgefühl“ zeigt die …", "a": "kinästhetische Differenzierungsfähigkeit.", "w": ["Rhythmisierungsfähigkeit.", "Umstellungsfähigkeit.", "Reaktionsfähigkeit."], "info": "Teilbewegungen über den Bewegungssinn fein dosieren."}, {"q": "Rebound fangen und den freien Mitspieler finden zeigt die …", "a": "Orientierungsfähigkeit.", "w": ["Gleichgewichtsfähigkeit.", "Kopplungsfähigkeit.", "Rhythmisierungsfähigkeit."], "info": "Lage des Körpers in Bezug zu Ball und Mitspieler erkennen und verändern."}, {"q": "Hürdensprint verlangt vor allem …", "a": "Rhythmisierungsfähigkeit.", "w": ["Umstellungsfähigkeit.", "Differenzierungsfähigkeit.", "Reaktionsfähigkeit."], "info": "Rhythmus erfassen und motorisch umsetzen."}, {"q": "Kugelstoß: Angleiten, Rumpfrotation, Stoßarm verbinden =", "a": "Kopplungsfähigkeit", "w": ["Orientierungsfähigkeit", "Gleichgewichtsfähigkeit", "Reaktionsfähigkeit"], "info": "Teilkörperbewegungen zweckmäßig verbinden."}, {"q": "Wer ergänzte Umstellungs- und Kopplungsfähigkeit?", "a": "Meinel, Schnabel und Blume", "w": ["Hirtz", "Neumaier und Mechling", "Göhner"], "info": "Hirtz hatte fünf Fähigkeiten statistisch ermittelt."}, {"q": "Skifahren, wenn die Piste in Tiefschnee übergeht, verlangt …", "a": "Anpassungsfähigkeit.", "w": ["Steuerungsfähigkeit.", "Maximalkraft.", "Frequenzschnelligkeit."], "info": "Schnell mit neuen Situationen zurechtkommen."}, {"q": "Laufen mit Knieheben, Anfersen, kurzen und langen Schritten ist …", "a": "zielgerichtete Variation.", "w": ["Vielfältigkeit.", "Spezialtraining.", "Konfrontationsmethode."], "info": "Eine beherrschte Fertigkeit wird systematisch verändert."}, {"q": "Ganz neue oder erfundene Bewegungen üben =", "a": "Vielfältigkeit", "w": ["Zielgerichtete Variation", "Graduelle Annäherung", "Wiederholungsmethode"], "info": "Vielfältigkeit: viele verschiedene Bewegungen, ungewohnte Kombinationen."}, {"q": "Welche Stufe passt zur Grundschule?", "a": "Allgemeines Koordinationstraining", "w": ["Koordinatives Spezialtraining", "Sportartspezifisches Training", "Hochleistungstraining"], "info": "Vielfältig, sportartunspezifisch."}, {"q": "Ein allgemeiner Koordinationstest aus dem Buch heißt …", "a": "Kastenbumerang-Lauf", "w": ["Harvard-Step-Test", "Fallstab-Test", "Hand-Tapping"], "info": "Er prüft mehrere Fähigkeiten zugleich. Der Harvard-Step-Test ist laut Checkliste nicht Klausurstoff."}]}, {"id": "kar", "icon": "🎛️", "title": "Am Mischpult", "subtitle": "KAR-Modell: Informationsanforderungen und Druckbedingungen", "briefing": ["**KAR-Modell** (Neumaier/Mechling): beschreibt die **äußeren** Anforderungen einer Koordinationsaufgabe, nicht die Fähigkeiten der Person.", "**Informationsanforderungen:** optisch, akustisch, taktil, kinästhetisch, vestibulär, dazu Gleichgewicht.", "**Fünf Druckbedingungen (Lehrkraft):** Präzision, Zeit, Komplexität, Situation, Belastung. Die Gelbe Reihe teilt Belastung in physisch und psychisch und zählt sechs.", "**Schieberegler:** Einen Regler verändern, die anderen gleich lassen, ergibt eine Übungsfolge mit klarem Schwerpunkt."], "questions": [{"q": "Darts verlangt vor allem …", "a": "Präzisionsdruck.", "w": ["Zeitdruck.", "Situationsdruck.", "Komplexitätsdruck."], "info": "Ziel- oder Ausführungsgenauigkeit."}, {"q": "Elfmeterabwehr steht im Buch für …", "a": "Zeitdruck.", "w": ["Präzisionsdruck.", "Komplexitätsdruck.", "Belastungsdruck."], "info": "Aufgabe in kürzester Zeit lösen."}, {"q": "Eine Turnübung mit vielen Teilbewegungen erzeugt …", "a": "Komplexitätsdruck.", "w": ["Situationsdruck.", "Zeitdruck.", "Belastungsdruck."], "info": "Viele Teilbewegungen nacheinander oder gleichzeitig."}, {"q": "Wenden und Halsen beim Windsurfen erzeugt …", "a": "Situationsdruck.", "w": ["Präzisionsdruck.", "Komplexitätsdruck.", "Zeitdruck."], "info": "Veränderliche, komplexe Umgebung."}, {"q": "Wie viele Druckbedingungen zählt deine Lehrkraft?", "a": "Fünf", "w": ["Sechs", "Vier", "Sieben"], "info": "Sechs sind es in der Gelben Reihe, weil der Belastungsdruck geteilt wird."}, {"q": "Das Startsignal betrifft den …", "a": "akustischen Analysator.", "w": ["taktilen Analysator.", "vestibulären Analysator.", "optischen Analysator."], "info": "Weitere Beispiele: Zurufe, Musik im Eiskunstlauf."}, {"q": "Lageempfinden und Drehbewegungen meldet der …", "a": "vestibuläre Analysator.", "w": ["kinästhetische Analysator.", "akustische Analysator.", "taktile Analysator."], "info": "Gleichgewichtsorgan im Innenohr."}, {"q": "Ringen und Judo stellen vor allem … Anforderungen.", "a": "taktile", "w": ["akustische", "vestibuläre", "optische"], "info": "Druck und Berührung über die Haut."}, {"q": "Afferenz bedeutet …", "a": "Rückmeldung zum Zentralnervensystem.", "w": ["Befehl an den Muskel.", "Muskelkontraktion.", "Ermüdung."], "info": "Efferenz = Steuerbefehl vom ZNS zum Muskel."}, {"q": "Koordinative Fähigkeiten sind im Unterschied zum KAR-Modell …", "a": "personeninterne Voraussetzungen.", "w": ["äußere Druckbedingungen.", "Messwerte.", "Trainingsmethoden."], "info": "Fähigkeiten = Person; Druckbedingungen = Aufgabe. Nicht verwechseln."}]}, {"id": "beschreibung", "icon": "🔍", "title": "Genau hinsehen", "subtitle": "Bewegungsbeschreibung und qualitative Merkmale", "briefing": ["**Bewegungsbeschreibung:** Bezeichnung → Aktionsskizze → Verlaufsbeschreibung.", "**Acht qualitative Merkmale:** Rhythmus, Kopplung, Fluss, Präzision, Umfang, Tempo, Stärke, Konstanz.", "Umfang und Stärke sollen **optimal, nicht maximal** sein.", "Alle Merkmale im optimalen Verhältnis = **Bewegungsharmonie** (ohne Maßeinheit)."], "questions": [{"q": "„Anlaufen, unterlaufen, abspringen, steigen, floppen, landen“ ist eine …", "a": "Aktionsskizze.", "w": ["Verlaufsbeschreibung.", "Funktionsphasenanalyse.", "Bildreihe."], "info": "Auf das Wesentliche reduzierte Aufzählung."}, {"q": "Reihenfolge, Dynamik und beteiligte Körperteile gehören in die …", "a": "Verlaufsbeschreibung.", "w": ["Aktionsskizze.", "Bezeichnung.", "Bewertung."], "info": "Erklärungen sind erlaubt, wenn sie Fehler von Varianten abgrenzen."}, {"q": "Optimales Verhältnis von Spannung und Entspannung =", "a": "Bewegungsrhythmus", "w": ["Bewegungsfluss", "Bewegungskonstanz", "Bewegungsumfang"], "info": "Beispiel: gleichmäßiger Zyklus beim Rudern."}, {"q": "Der Kopf leitet die Delfinbewegung. Welches Merkmal?", "a": "Bewegungskopplung", "w": ["Bewegungstempo", "Bewegungspräzision", "Bewegungsstärke"], "info": "Steuerfunktion des Kopfes ist Teil der Kopplung."}, {"q": "Eckstoß, Heber, Stoppball zeigen die …", "a": "Bewegungsstärke.", "w": ["Bewegungskonstanz.", "Bewegungskopplung.", "Bewegungsrhythmus."], "info": "Dosierung des Krafteinsatzes, optimal statt maximal."}, {"q": "Eine nur angedeutete Finte wirkt nicht. Welches Merkmal ist zu klein?", "a": "Bewegungsumfang", "w": ["Bewegungstempo", "Bewegungsfluss", "Bewegungskonstanz"], "info": "Räumliche Ausdehnung, optimal nicht maximal."}, {"q": "Trittfrequenz beim Radfahren beschreibt das …", "a": "Bewegungstempo.", "w": ["Bewegungsrhythmus.", "Bewegungsumfang.", "Bewegungsfluss."], "info": "Bei zyklischen Bewegungen zeigt sich das Tempo in der Frequenz."}, {"q": "Korbwurf und Balken im Weitsprung stehen für …", "a": "Bewegungspräzision.", "w": ["Bewegungsstärke.", "Bewegungsumfang.", "Bewegungstempo."], "info": "Ziel- und Ablaufgenauigkeit."}, {"q": "Wenn das Tempo steigt, sinkt oft die …", "a": "Präzision.", "w": ["Konstanz der Pausen.", "Kraft der Beine.", "Herzfrequenz."], "info": "Überhasteter Korbwurf."}, {"q": "Alle Merkmale im optimalen Verhältnis heißen …", "a": "Bewegungsharmonie.", "w": ["Bewegungskonstanz.", "Superkompensation.", "Feinkoordination."], "info": "Eine Maßeinheit dafür gibt es nicht."}]}, {"id": "biomechanik", "icon": "⚙️", "title": "Physik im Sprung", "subtitle": "Biomechanische Prinzipien nach Hochmuth", "briefing": ["**Prinzip ≠ Gesetz:** Prinzipien fassen beobachtete Regelmäßigkeiten zusammen.", "**Anfangskraft:** Ausholen in Gegenrichtung, fließender Übergang. **Optimaler Beschleunigungsweg:** optimal, nicht maximal.", "**Optimale Tendenz:** Zeit minimieren → früh beschleunigen (Fechten); Endgeschwindigkeit → Maximum am Ende (Kugel).", "**Teilimpulse:** kinematische Kette Hüfte → Schulter → Ellbogen → Hand. **Gegenwirkung:** actio = reactio. **Impulserhaltung:** Drehimpuls = Trägheitsmoment × Winkelgeschwindigkeit.", "In der Klausur: Name, Kern, Stelle in der Bewegung, Wirkung. Nie nur aufzählen."], "questions": [{"q": "Countermovementjump höher als Squatjump wegen …", "a": "Anfangskraft", "w": ["Gegenwirkung", "Impulserhaltung", "Teilimpulsen"], "info": "Die Ausholbewegung erhöht die Kraft zu Beginn der Streckung."}, {"q": "Aus mittlerer Hocke springt man höher als aus tiefster wegen …", "a": "optimalem Beschleunigungsweg", "w": ["Anfangskraft", "Gegenwirkung", "Impulserhaltung"], "info": "In kleinen Gelenkwinkeln entfaltet der Muskel wenig Kraft."}, {"q": "Kugelstoß: Beschleunigungsmaximum liegt …", "a": "am Ende.", "w": ["am Anfang.", "in der Mitte.", "vor dem Angleiten."], "info": "Ziel ist eine hohe Endgeschwindigkeit."}, {"q": "Arme hochreißen beim Absprung zum Angriffsschlag =", "a": "Teilimpulse", "w": ["Gegenwirkung", "Impulserhaltung", "Anfangskraft"], "info": "Musterlösung der Lehrkraft: Schwungunterstützung durch Teilmassen."}, {"q": "Laufen mit Gegenarm statt Passgang zeigt …", "a": "Gegenwirkung.", "w": ["Anfangskraft.", "Impulserhaltung.", "optimalen Beschleunigungsweg."], "info": "Actio = reactio zwischen Körperteilen."}, {"q": "Pirouette: Arme anziehen → schneller drehen wegen …", "a": "Impulserhaltung", "w": ["Anfangskraft", "Gegenwirkung", "optimaler Tendenz"], "info": "Kleineres Massenträgheitsmoment, gleicher Drehimpuls."}, {"q": "Der Impuls der Schlagbewegung geht auf den Ball über. Musterlösung:", "a": "Impulserhaltung", "w": ["Anfangskraft", "Gegenwirkung", "optimaler Beschleunigungsweg"], "info": "So steht es in der Musterlösung zum Angriffsschlag."}, {"q": "Ein Gesetz wie F = m · a beschreibt …", "a": "einen vollständig bekannten Ursache-Wirkungs-Zusammenhang.", "w": ["eine beobachtete Regelmäßigkeit.", "eine Trainingsempfehlung.", "ein Bewegungsmerkmal."], "info": "Prinzipien gelten dort, wo nicht alle Ursachen bekannt sind."}, {"q": "Wo liegen Ausholbewegungen im Phasenmodell?", "a": "In der Vorbereitungsphase", "w": ["In der Hauptphase", "In der Endphase", "In der Zwischenphase"], "info": "Die Anfangskraft wirkt dann zu Beginn der Hauptphase."}, {"q": "Ein Fechter will schnell treffen. Er sollte …", "a": "früh hoch beschleunigen.", "w": ["spät hoch beschleunigen.", "weit ausholen.", "langsam beginnen."], "info": "Optimale Tendenz bei Zeitminimierung."}]}, {"id": "phasen", "icon": "🧩", "title": "In Phasen denken", "subtitle": "Meinel/Schnabel und Göhner", "briefing": ["**Meinel/Schnabel azyklisch:** Vorbereitungs-, Haupt-, Endphase. **Zyklisch:** Haupt- und Zwischenphase.", "**Beziehungen:** Ergebnis-, Zweck-, ursächliche Beziehung.", "**Kombinationen:** Sukzessivkombination (nacheinander, Phasenverschmelzung), Simultankombination (gleichzeitig).", "**Göhner:** Hauptfunktionsphase + Hilfsfunktionsphasen (vorbereitend, unterstützend, überleitend) mit Ordnungen. Je näher an der HFP, desto geringer die Ordnung."], "questions": [{"q": "Wie viele Phasen hat eine azyklische Bewegung nach Meinel/Schnabel?", "a": "Drei", "w": ["Zwei", "Vier", "Beliebig viele"], "info": "Vorbereitungs-, Haupt- und Endphase."}, {"q": "Zyklisch verschmelzen End- und Vorbereitungsphase zur …", "a": "Zwischenphase.", "w": ["Hauptphase.", "Hauptfunktionsphase.", "Flugphase."], "info": "Es bleibt eine Zweiphasenstruktur."}, {"q": "Die Hauptphase erzwingt die Endphase. Das ist die …", "a": "ursächliche Beziehung.", "w": ["Ergebnisbeziehung.", "Zweckbeziehung.", "Simultankombination."], "info": "Beispiel: Beschleunigung muss abgefangen werden."}, {"q": "Ausholen dient dem Schuss. Das ist die …", "a": "Zweckbeziehung.", "w": ["Ergebnisbeziehung.", "ursächliche Beziehung.", "Sukzessivkombination."], "info": "Die Vorbereitungsphase dient der Hauptphase."}, {"q": "Fangen und Werfen direkt hintereinander =", "a": "Sukzessivkombination", "w": ["Simultankombination", "Zwischenphase", "Hauptfunktionsphase"], "info": "Die Endphase der ersten Bewegung ist Vorbereitung der nächsten."}, {"q": "Fangen und Passen im Lauf (Handball) =", "a": "Simultankombination", "w": ["Sukzessivkombination", "Ergebnisbeziehung", "Zweckbeziehung"], "info": "Gleichzeitige Ausführung."}, {"q": "Ansatzlose Würfe sind eine …", "a": "unterdrückte Ausholbewegung.", "w": ["Simultankombination.", "Zwischenphase.", "überleitende Hilfsfunktion."], "info": "Aus taktischen Gründen fällt die Ausholbewegung weg."}, {"q": "Göhner geht aus vom …", "a": "Zweck der Bewegung.", "w": ["zeitlichen Ablauf.", "Körpergewicht.", "Rhythmus."], "info": "Meinel/Schnabel gehen vom zeitlichen Ablauf aus."}, {"q": "Hauptfunktionsphase beim Kugelstoß:", "a": "Streckung des Stoßarms", "w": ["Angleiten", "Tiefgehen", "Abfangen"], "info": "Angleiten und Tiefgehen sind vorbereitend, Abfangen überleitend."}, {"q": "Eine Hilfsfunktionsphase, die direkt auf die HFP wirkt, hat …", "a": "Ordnung 1.", "w": ["Ordnung 2.", "Ordnung 0.", "keine Ordnung."], "info": "Wirkt sie auf eine HiFP 1. Ordnung, hat sie Ordnung 2."}]}, {"id": "schnelligkeit", "icon": "⚡", "title": "Schneller als der Schuss", "subtitle": "Schnelligkeitsleistungen, Reaktion, Muskelfasern", "briefing": ["**Schnelligkeit:** Aktionen oder Reaktionen **ermüdungsfrei** in kürzester Zeit.", "**100 m:** Reaktion → Beschleunigung (0–30 m) → maximale Bewegungsschnelligkeit (30–60 m) → Schnelligkeitsausdauer (60–100 m).", "**Reaktion:** etwa 125 ms beim Spitzensprinter; unter 100 ms = Fehlstart. **Antizipation** setzt vor dem Reiz an.", "**Intramuskulär:** Nerv und ein Muskel. **Intermuskulär:** Agonist, Synergist, Antagonist. **FT-Fasern** sind für Schnelligkeit entscheidend."], "questions": [{"q": "Sprintstart = …", "a": "Einfachreaktion", "w": ["Wahlreaktion", "Antizipation", "Schnelligkeitsausdauer"], "info": "Ein festgelegter Ablauf auf ein Signal."}, {"q": "Torwart liest die Ausholbewegung des Schützen =", "a": "Antizipation", "w": ["Einfachreaktion", "Frequenzschnelligkeit", "Kopplung"], "info": "Er leitet die Antwort schon vor dem Schuss ein."}, {"q": "Schmetterschlag im Badminton =", "a": "Aktionsschnelligkeit", "w": ["Frequenzschnelligkeit", "Schnelligkeitsausdauer", "Beschleunigungsfähigkeit"], "info": "Azyklisch gegen geringe Widerstände."}, {"q": "400-m-Lauf verlangt vor allem …", "a": "Schnelligkeitsausdauer.", "w": ["Aktionsschnelligkeit.", "Einfachreaktion.", "Antizipation."], "info": "Bereich 200 bis 800 m, bis etwa 2 Minuten."}, {"q": "Fehlstart, wenn die Reaktion früher kommt als …", "a": "100 ms", "w": ["50 ms", "200 ms", "1 s"], "info": "Kontrollgeräte messen den Druck auf den Block."}, {"q": "Reaktionszeiten je nach Alternativen laut Folie:", "a": "0,1 bis 0,5 s", "w": ["0,01 bis 0,05 s", "1 bis 2 s", "2 bis 5 s"], "info": "Mehr Antwortalternativen = längere Reaktionszeit."}, {"q": "Schnelle Muskelfasern heißen …", "a": "FT-Fasern (Typ II).", "w": ["ST-Fasern (Typ I).", "Synergisten.", "Motoneurone."], "info": "In den Notizen zu Folie 7 steht vermutlich irrtümlich ST."}, {"q": "Antagonisten sollten bei schnellen Bewegungen …", "a": "gehemmt werden.", "w": ["maximal mitspannen.", "zuerst aktiviert werden.", "ermüden."], "info": "Sonst bremsen sie die Bewegung."}, {"q": "Zahl und Reihenfolge aktivierter Fasern in einem Muskel =", "a": "intramuskuläre Koordination", "w": ["intermuskuläre Koordination", "Kopplungsfähigkeit", "Rhythmisierung"], "info": "Mehr aktivierte Fasern = mehr Kraft."}, {"q": "Nervenleitgeschwindigkeit laut Buch bis …", "a": "120 m/s", "w": ["12 m/s", "1 200 m/s", "1,2 m/s"], "info": "Voraussetzung der schnellen Kontraktion."}]}, {"id": "sprinttraining", "icon": "🏃", "title": "Sprinttraining planen", "subtitle": "Methoden, Grundsätze, Einflussgrößen, Sportspiel", "briefing": ["**Wiederholungsmethode:** maximale Intensität, wenige Wiederholungen, vollständige Pausen. Ausnahme: Schnelligkeitsausdauer mit unvollständigen Pausen.", "**Grundsätze (TL 103.2):** erholt, 15–20 min intensiv aufwärmen, genaue Technik, motiviert und konzentriert, ständige Rückmeldung.", "**Aufwärmen:** +2 °C bis zu 20 % schnellere Kontraktion, im 100-m-Sprint bis zu 0,3 s.", "**Spiel:** Handlungsschnelligkeit als Oberbegriff; Schwerpunkt Beschleunigung, Antritte, Richtungswechsel."], "questions": [{"q": "Bergaufsprints und Schleppläufe trainieren vor allem die …", "a": "Beschleunigungsfähigkeit.", "w": ["Reaktionsfähigkeit.", "Schnelligkeitsausdauer.", "Antizipation."], "info": "Widerstandsläufe für Beschleunigung."}, {"q": "Bergabläufe mit Zugunterstützung heißen …", "a": "supramaximale Läufe.", "w": ["Überdistanzsprints.", "Widerstandsläufe.", "Tempowechselläufe."], "info": "Schneller als aus eigener Kraft möglich."}, {"q": "Überdistanzsprints für 100-m-Sprinter:", "a": "120–200 m", "w": ["20–30 m", "400–800 m", "1 000 m"], "info": "Sie trainieren die Schnelligkeitsausdauer."}, {"q": "Starts nach verschiedenen Signalen trainieren die …", "a": "Reaktionsfähigkeit.", "w": ["Schnelligkeitsausdauer.", "Maximalkraft.", "Beweglichkeit."], "info": "Höchste Konzentration, 1–5 Serien mit 8–15 Wdh."}, {"q": "Wie lange soll man vor Schnelligkeitstraining aufwärmen?", "a": "15–20 Minuten intensiv", "w": ["3–5 Minuten locker", "60 Minuten", "Gar nicht"], "info": "Grundsatz 2 nach TL 103.2."}, {"q": "+2 °C Körpertemperatur bringen bis zu …", "a": "20 % schnellere Kontraktion.", "w": ["2 % schnellere Kontraktion.", "50 % mehr Kraft.", "0,03 s im 100-m-Sprint."], "info": "Im 100-m-Sprint bis zu 0,3 s."}, {"q": "Pausen zwischen Serien im Beschleunigungstraining: mindestens …", "a": "4 Minuten", "w": ["30 Sekunden", "1 Minute", "keine"], "info": "Zwischen Wiederholungen 2 Minuten."}, {"q": "Oberbegriff der Schnelligkeit im Sportspiel:", "a": "Handlungsschnelligkeit", "w": ["Frequenzschnelligkeit", "Schnelligkeitsausdauer", "Maximalkraft"], "info": "Technisch-taktische und konditionelle Möglichkeiten zusammen."}, {"q": "Schnell die effektivste Option wählen =", "a": "Entscheidungsschnelligkeit", "w": ["Wahrnehmungsschnelligkeit", "Aktionsschnelligkeit", "Bewegungsschnelligkeit"], "info": "Komponente der Spielschnelligkeit (TL S. 103)."}, {"q": "Reaktionstest mit einem 30-cm-Lineal heißt …", "a": "Fallstab-Test", "w": ["Hand-Tapping", "Kastenbumerang-Lauf", "20-m-Sprint"], "info": "Hand-Tapping misst Frequenzschnelligkeit."}]}, {"id": "lernen", "icon": "🧠", "title": "Wie Bewegung gelernt wird", "subtitle": "Lernmodelle und Stufenmodell", "briefing": ["**Motorisches Lernen:** Rückmeldungen verkleinern die Soll-Ist-Abweichung; das motorische Programm wird angepasst und gespeichert.", "**Sechs Lernmodelle:** Habituation, klassische und operante Konditionierung, Versuch und Irrtum, Lernen am Modell, Lernen durch Einsicht.", "**Stufen nach Meinel/Schnabel:** Grobkoordination (optisch, äußerer Regelkreis) → Feinkoordination (kinästhetisch, innerer Regelkreis) → situativ-variable Verfügbarkeit.", "Stufen haben fließende Übergänge, Plateaus und Rückschritte."], "questions": [{"q": "Gedankliche Vorwegnahme einer Bewegung =", "a": "Bewegungsvorstellung", "w": ["Motorisches Programm", "Habituation", "Efferenz"], "info": "In sie fließen gespeicherte Erfahrungen ein."}, {"q": "Basketball: ohne Anleitung probieren, hohe Flugbahn klappt besser =", "a": "Versuch und Irrtum", "w": ["Lernen am Modell", "Habituation", "Klassische Konditionierung"], "info": "Anfangs hohe Variabilität."}, {"q": "Taekwondo-Fußangriff nach Demonstration =", "a": "Lernen am Modell", "w": ["Lernen durch Einsicht", "Operante Konditionierung", "Habituation"], "info": "Beobachten und nachahmen."}, {"q": "Lob nach gelungener Rolle macht das Verhalten häufiger =", "a": "operante Konditionierung", "w": ["klassische Konditionierung", "Habituation", "Versuch und Irrtum"], "info": "Verstärkung von außen."}, {"q": "Bei welchen Modellen spielen Denkprozesse eine Rolle?", "a": "Imitation und Einsicht", "w": ["Habituation und Konditionierung", "Nur Habituation", "Bei keinem"], "info": "Die anderen sind Reiz-Reaktions-Modelle."}, {"q": "Grobkoordination: Korrekturen laufen vor allem über …", "a": "das Sehen.", "w": ["das Bewegungsgefühl.", "das Gehör.", "den Gleichgewichtssinn."], "info": "Optischer Analysator, äußerer Regelkreis, oft zu spät."}, {"q": "Feinkoordination: An Bedeutung gewinnt der …", "a": "kinästhetische Analysator.", "w": ["optische Analysator.", "akustische Analysator.", "taktile Analysator."], "info": "Innerer Regelkreis, Abweichungen werden schneller erkannt."}, {"q": "Sprungwurf gelingt auch gegen aktive Abwehr. Lernstufe?", "a": "Situativ-variable Verfügbarkeit", "w": ["Feinkoordination", "Grobkoordination", "Habituation"], "info": "Stabile Feinform unter wechselnden Bedingungen."}, {"q": "Ursache der Fehler in der Grobkoordination:", "a": "Keine brauchbare Bewegungsvorstellung", "w": ["Zu wenig Maximalkraft", "Zu hohe Motivation", "Zu viele FT-Fasern"], "info": "Unzureichende Verarbeitung afferenter Signale."}, {"q": "Wo sitzen die Rezeptoren des kinästhetischen Analysators?", "a": "In Muskeln, Sehnen und Gelenken", "w": ["Im Auge", "Im Innenohr", "In der Haut der Fußsohle"], "info": "Er liefert das Bewegungsgefühl."}]}, {"id": "methodik", "icon": "🧭", "title": "Der richtige Weg", "subtitle": "Vermittlung, Übungsreihen, Spielreihen", "briefing": ["**Deduktiv:** Leitbild, normorientiert, lehrerzentriert. **Induktiv:** offene Aufgabe, normsuchend, selbstständig.", "**Ganzheitsmethode:** Parameterveränderung. **Analytisch-synthetisch:** Programmlänge oder Programmbreite verkürzen; nach Roth nur bei gut isolierbaren Teilen.", "**Übungsreihen:** graduelle Annäherung, verminderte Lernhilfe, Aufgliederung in funktionelle Teileinheiten.", "**Spielreihen nach Dietrich:** Zergliederungs-, Konfrontations-, spielgemäße Methode (Hauptstraße und Nebenstraßen)."], "questions": [{"q": "Überkopf-Clear nach Bildreihe üben =", "a": "deduktiv", "w": ["induktiv", "Konfrontationsmethode", "Versuch und Irrtum"], "info": "Das Leitbild ist vorgegeben."}, {"q": "Speerwurf aus dem Angehen statt aus dem Anlauf =", "a": "Parameterveränderung", "w": ["Programmbreite", "Programmlänge", "Konfrontationsmethode"], "info": "Ganzheitsmethode: langsamer."}, {"q": "Hochsprung: Lattenüberquerung vom Kasten üben =", "a": "Verkürzung der Programmlänge", "w": ["Verringerung der Programmbreite", "Parameterveränderung", "Verminderte Lernhilfe"], "info": "Nacheinander ablaufende Phasen werden weggelassen."}, {"q": "Flop in Anlauf, Absprung, Lattenüberquerung, Landung zerlegen =", "a": "Aufgliederung in funktionelle Teileinheiten", "w": ["Graduelle Annäherung", "Verminderte Lernhilfe", "Induktive Vermittlung"], "info": "Analytisch-synthetisch."}, {"q": "Warum ist Zergliederung bei Würfen problematisch?", "a": "Der Rhythmus geht verloren.", "w": ["Würfe sind zu leicht.", "Würfe haben keine Phasen.", "Würfe lernt man nur induktiv."], "info": "Enge Wechselwirkungen zwischen den Teilen."}, {"q": "„Spielen lernt man durch Spielen“ =", "a": "Konfrontationsmethode", "w": ["Zergliederungsmethode", "spielgemäße Methode", "deduktive Methode"], "info": "Rein, aufbereitet oder indirekt über Kleine Spiele."}, {"q": "Erst Technik, dann Taktik, Zielspiel am Ende =", "a": "Zergliederungsmethode", "w": ["Konfrontationsmethode", "spielgemäße Methode", "Ganzheitsmethode"], "info": "Elementhaft-synthetisch."}, {"q": "Basketball: Schrittregel kommt erst nach und nach dazu =", "a": "aufbereitete Konfrontation", "w": ["reine Konfrontation", "Zergliederungsmethode", "graduelle Annäherung"], "info": "Regeln werden schrittweise eingeführt."}, {"q": "Pritschen und Baggern sind in der spielgemäßen Methode …", "a": "Nebenstraßen.", "w": ["die Hauptstraße.", "das Zielspiel.", "unwichtig."], "info": "Techniken, die situativ ins Spiel eingefügt werden."}, {"q": "Grössing empfiehlt für Spielreihen …", "a": "von kleinen zu größeren Mannschaften.", "w": ["sofort regelgerechte Felder.", "von komplizierten zu einfachen Regeln.", "immer dieselben Spielgeräte."], "info": "Auch: kleine zu regelgerechten Feldern, einfache zu komplizierten Regeln."}]}], "rules": ["Jeder Test hat 20 Aufgaben und 30 Minuten. Die Uhr läuft weiter, auch wenn du die App schließt; bei 0:00 wird automatisch abgegeben.", "Gezählt wird die zuletzt angetippte Antwort. Über die Nummernleiste springst du zu jeder Aufgabe, mit „Markieren“ merkst du dir Aufgaben für einen zweiten Durchgang.", "Falsche Antworten kosten keine Punkte; lass also keine Aufgabe leer.", "Am Ende siehst du zu jeder Aufgabe die Lösung mit Begründung. Tipp: Erst die Lösungen der Fehler lesen, dann den Test wiederholen."], "rules_title": "So funktionieren die Tests", "back": {"href": "index.html", "label": "Übersicht Sport"}};
+const LS = "ac-app-" + DATA.key;
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(LS + k); return v ? JSON.parse(v) : d } catch (e) { return d } },
+  set(k, v) { try { localStorage.setItem(LS + k, JSON.stringify(v)) } catch (e) {} },
+  del(k) { try { localStorage.removeItem(LS + k) } catch (e) {} }
+};
+const app = document.getElementById("app");
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a };
+const M = DATA.missions;
+const RANKS = DATA.ranks || [{ xp: 0, name: "Neuling" }];
+const XP_RIGHT = 10, XP_COMBO = 5, XP_STAR = 10, XP_BLITZ = 5, BLITZ_SEC = 60;
+
+function blank() { return { xp: 0, mis: {}, wrong: [], fixed: 0, maxCombo: 0, blitzBest: 0, badges: [], last: null, streak: 0 } }
+let P = Object.assign(blank(), store.get("p", {}));
+const save = () => store.set("p", P);
+
+const BADGES = [
+  { id: "erster", e: "🎯", name: "Erster Einsatz", how: "Schließe eine Mission ab", ok: () => done() >= 1 },
+  { id: "perfekt", e: "💎", name: "Fehlerfrei", how: "Eine Mission mit drei Sternen", ok: () => M.some(m => (P.mis[m.id] || {}).stars === 3) },
+  { id: "combo5", e: "🔥", name: "Im Flow", how: "Fünf richtige Antworten in Folge", ok: () => P.maxCombo >= 5 },
+  { id: "combo10", e: "⚡", name: "Unaufhaltsam", how: "Zehn richtige Antworten in Folge", ok: () => P.maxCombo >= 10 },
+  { id: "halbzeit", e: "🧭", name: "Halbzeit", how: "Vier Missionen abgeschlossen", ok: () => done() >= 4 },
+  { id: "alle", e: "🏆", name: "Missionsziel", how: "Alle Missionen abgeschlossen", ok: () => done() === M.length },
+  { id: "sterne", e: "🌟", name: "Sternenjäger", how: "Überall drei Sterne", ok: () => stars() === M.length * 3 },
+  { id: "blitz", e: "⏱️", name: "Blitzmerker", how: "Zehn Treffer in einer Blitzrunde", ok: () => P.blitzBest >= 10 },
+  { id: "fehler", e: "🛠️", name: "Aus Fehlern gelernt", how: "Zehn Fehler im Fehlertraining ausgebügelt", ok: () => P.fixed >= 10 },
+  { id: "serie", e: "📅", name: "Dranbleiber", how: "An drei Tagen in Folge geübt", ok: () => P.streak >= 3 },
+  { id: "legende", e: "👑", name: "Legende", how: "Den höchsten Rang erreichen", ok: () => P.xp >= RANKS[RANKS.length - 1].xp },
+];
+
+function done() { return M.filter(m => (P.mis[m.id] || {}).stars > 0).length }
+function stars() { return M.reduce((n, m) => n + ((P.mis[m.id] || {}).stars || 0), 0) }
+function unlocked(i) { return i === 0 || (P.mis[M[i - 1].id] || {}).stars > 0 }
+function rank() { let r = 0; RANKS.forEach((x, i) => { if (P.xp >= x.xp) r = i }); return r }
+function starStr(n, size) { return [0, 1, 2].map(i => i < n ? "★" : `<span class="off">★</span>`).join("") }
+function today() { const d = new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate() }
+function touchStreak() {
+  const t = today(); if (P.last === t) return;
+  const y = new Date(Date.now() - 864e5); const ys = y.getFullYear() + "-" + (y.getMonth() + 1) + "-" + y.getDate();
+  P.streak = P.last === ys ? P.streak + 1 : 1; P.last = t;
+}
+function newBadges() { const n = BADGES.filter(b => !P.badges.includes(b.id) && b.ok()); n.forEach(b => P.badges.push(b.id)); return n }
+function qkey(mi, qi) { return M[mi].id + ":" + qi }
+function fromKey(k) { const [id, qi] = k.split(":"); const mi = M.findIndex(m => m.id === id); return mi < 0 || !M[mi].questions[+qi] ? null : { mi, qi: +qi } }
+
+/* ---------- Startseite ---------- */
+function clearFx() { document.querySelectorAll(".pop,.confetti").forEach(x => x.remove()) }
+function home() {
+  stopTimer(); clearFx();
+  const r = rank(), cur = RANKS[r], nxt = RANKS[r + 1];
+  const pct = nxt ? Math.round((P.xp - cur.xp) / (nxt.xp - cur.xp) * 100) : 100;
+  const nextIdx = M.findIndex((m, i) => unlocked(i) && !((P.mis[m.id] || {}).stars > 0));
+  const wrongN = P.wrong.filter(fromKey).length;
+  app.innerHTML = `<div class="wrap">
+    <div class="top">${DATA.back ? `<a href="${esc(DATA.back.href)}">← ${esc(DATA.back.label)}</a>` : "<span></span>"}<button class="btn" id="reset">Fortschritt löschen</button></div>
+    <div class="hero"><span class="eyebrow">${esc(DATA.eyebrow || "Lerntrainer")}</span><h1>${esc(DATA.label)}</h1>
+      <p>${md(DATA.description || "")}</p>
+      <div class="stats"><div class="stat"><b>${esc(cur.name)}</b><span>Rang ${r + 1} von ${RANKS.length}</span></div>
+        <div class="stat"><b>${P.xp}</b><span>XP</span></div><div class="stat"><b>${stars()} / ${M.length * 3}</b><span>Sterne</span></div>
+        <div class="stat"><b>${P.streak || 0} 🔥</b><span>Tage in Folge</span></div></div>
+      <div><div class="xpbar"><i style="width:${pct}%"></i></div>
+        <p style="font-size:.85rem;margin-top:6px">${nxt ? `Noch ${nxt.xp - P.xp} XP bis „${esc(nxt.name)}“` : "Höchster Rang erreicht. Respekt."}</p></div></div>
+    <div class="sec"><h2>Missionen</h2><span class="muted">${done()} von ${M.length} geschafft</span></div>
+    <div class="map">${M.map((m, i) => {
+      const s = (P.mis[m.id] || {}).stars || 0, lock = !unlocked(i);
+      return `<button class="mis${s ? " done" : ""}${i === nextIdx ? " next" : ""}${lock ? " locked" : ""}" data-m="${i}" ${lock ? 'aria-disabled="true"' : ""}>
+        <span class="no">${i + 1}</span><span class="ic">${lock ? "🔒" : m.icon || "📜"}</span><h3>${esc(m.title)}</h3>
+        <span class="muted" style="font-size:.9rem">${esc(m.subtitle || "")}</span><span class="st">${starStr(s)}</span></button>`
+    }).join("")}</div>
+    <div class="sec"><h2>Spezialmodi</h2></div>
+    <div class="modes">
+      <button class="mode" id="blitz" ${done() ? "" : "disabled"}><span style="font-size:1.6rem">⏱️</span><h3>Blitzrunde</h3>
+        <span class="muted">${BLITZ_SEC} Sekunden, so viele Treffer wie möglich. Falsch kostet 3 Sekunden. Rekord: <strong>${P.blitzBest}</strong></span>
+        ${done() ? "" : `<span class="muted" style="font-size:.85rem">Schalte zuerst eine Mission frei.</span>`}</button>
+      <button class="mode" id="fix" ${wrongN ? "" : "disabled"}><span style="font-size:1.6rem">🛠️</span><h3>Fehlertraining</h3>
+        <span class="muted">${wrongN ? `${wrongN} ${wrongN === 1 ? "Frage wartet" : "Fragen warten"} auf eine zweite Chance.` : "Keine offenen Fehler. Stark!"}</span></button>
+    </div>
+    <div class="sec"><h2>Abzeichen</h2><span class="muted">${P.badges.length} von ${BADGES.length}</span></div>
+    <div class="badges">${BADGES.map(b => `<div class="badge${P.badges.includes(b.id) ? "" : " off"}"><span class="e">${b.e}</span><b>${esc(b.name)}</b><span>${esc(b.how)}</span></div>`).join("")}</div>
+  </div>`;
+  app.querySelectorAll(".mis").forEach(b => b.onclick = () => { const i = +b.dataset.m; if (unlocked(i)) briefing(i) });
+  app.querySelector("#blitz").onclick = blitz;
+  app.querySelector("#fix").onclick = fixRound;
+  app.querySelector("#reset").onclick = () => confirmBox("Fortschritt löschen?", "XP, Sterne, Abzeichen und Fehlerliste dieses Trainers werden gelöscht.", "Ja, löschen", () => { P = blank(); save(); home() });
+  window.scrollTo({ top: 0 });
+}
+
+function confirmBox(title, text, yes, fn) {
+  const v = document.createElement("div"); v.className = "veil";
+  v.innerHTML = `<div class="dialog" role="dialog" aria-modal="true"><h2>${esc(title)}</h2><p>${esc(text)}</p>
+    <div class="row"><button class="btn" id="no">Abbrechen</button><button class="btn primary" id="yes">${esc(yes)}</button></div></div>`;
+  document.body.appendChild(v);
+  v.querySelector("#no").onclick = () => v.remove();
+  v.querySelector("#yes").onclick = () => { v.remove(); fn() };
+}
+
+/* ---------- Briefing ---------- */
+function briefing(mi) {
+  clearFx();
+  const m = M[mi], best = (P.mis[m.id] || {}).stars || 0;
+  app.innerHTML = `<div class="wrap">
+    <div class="top"><a href="#" id="back">← Missionen</a><span class="pill">Bestleistung ${starStr(best)}</span></div>
+    <div class="card"><span class="eyebrow">Mission ${mi + 1} · Briefing</span>
+      <h1><span aria-hidden="true">${m.icon || "📜"}</span> ${esc(m.title)}</h1>
+      <p class="muted">${esc(m.subtitle || "")}. Lies dir das kurz durch, dann geht es los.</p>
+      <ul class="brief">${m.briefing.map(b => `<li>${md(b)}</li>`).join("")}</ul>
+      <p class="muted">${m.questions.length} Fragen · 3 Leben · ab drei Richtigen in Folge gibt es Combo-Bonus. Fehlerfrei bringt drei Sterne.</p>
+      <div class="row"><button class="btn primary big" id="go">Mission starten</button></div></div></div>`;
+  app.querySelector("#back").onclick = e => { e.preventDefault(); home() };
+  app.querySelector("#go").onclick = () => play({ mode: "mission", mi, queue: shuffle(m.questions.map((_, qi) => ({ mi, qi }))) });
+  window.scrollTo({ top: 0 });
+}
+
+/* ---------- Spielrunde ---------- */
+let G = null, timer = null;
+function stopTimer() { clearInterval(timer); timer = null }
+
+function play(cfg) {
+  G = Object.assign({ pos: 0, lives: 3, combo: 0, right: 0, errors: 0, xp: 0, maxCombo: 0 }, cfg);
+  if (G.mode === "blitz") { G.end = Date.now() + BLITZ_SEC * 1000; stopTimer(); timer = setInterval(tickBlitz, 250) }
+  question();
+}
+
+function current() { return G.queue[G.pos] }
+
+function question() {
+  if (G.mode === "blitz" && G.pos >= G.queue.length) G.queue = G.queue.concat(blitzQueue());
+  const c = current(), m = M[c.mi], Q = m.questions[c.qi];
+  const opts = shuffle([Q.a].concat(Q.w));
+  const total = G.queue.length;
+  app.innerHTML = `<div class="wrap">
+    <div class="hud"><button class="btn" id="quit" aria-label="Runde abbrechen">✕</button>
+      ${G.mode === "blitz" ? `<span class="pill time" id="time">${BLITZ_SEC}</span><span class="pill">Treffer ${G.right}</span>`
+        : `<div class="prog" aria-hidden="true"><i style="width:${Math.round(G.pos / total * 100)}%"></i></div>`}
+      ${G.mode === "mission" ? `<span class="hearts" aria-label="${G.lives} Leben">${[0, 1, 2].map(i => i < G.lives ? "❤️" : `<span class="off">❤️</span>`).join("")}</span>` : ""}
+      ${G.combo >= 2 ? `<span class="pill combo">🔥 ${G.combo}</span>` : ""}</div>
+    <div class="card" id="card"><span class="eyebrow">${G.mode === "blitz" ? "Blitzrunde" : G.mode === "fix" ? "Fehlertraining" : "Mission " + (c.mi + 1)} · ${esc(m.title)}${G.mode !== "blitz" ? ` · Frage ${G.pos + 1} von ${total}` : ""}</span>
+      <div class="q" id="qtext">${md(Q.q)}</div>
+      <div class="opts">${opts.map((o, i) => `<button class="opt" data-i="${i}"><span class="l">${"ABCDEF"[i]}</span><span>${md(o)}</span></button>`).join("")}</div>
+      <div id="fb" aria-live="polite"></div></div></div>`;
+  app.querySelector("#quit").onclick = () => confirmBox("Runde abbrechen?", "Bereits gesammelte XP bleiben erhalten.", "Abbrechen", () => { save(); home() });
+  app.querySelectorAll(".opt").forEach(b => b.onclick = () => answer(b, opts[+b.dataset.i] === Q.a, opts.indexOf(Q.a)));
+  if (G.mode === "blitz") tickBlitz();
+  window.scrollTo({ top: 0 });
+}
+
+function popText(t) { const d = document.createElement("div"); d.className = "pop"; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 1000) }
+
+function answer(btn, ok, okIdx) {
+  if (G.locked) return; G.locked = true;
+  const c = current(), Q = M[c.mi].questions[c.qi], key = qkey(c.mi, c.qi);
+  const buttons = app.querySelectorAll(".opt");
+  buttons.forEach(b => b.disabled = true);
+  buttons[okIdx].classList.add("ok");
+  let gained = 0;
+  if (ok) {
+    G.right++; G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo); P.maxCombo = Math.max(P.maxCombo, G.combo);
+    gained = G.mode === "blitz" ? XP_BLITZ : XP_RIGHT;
+    if (G.combo >= 3 && G.mode !== "blitz") gained += XP_COMBO;
+    const wi = P.wrong.indexOf(key);
+    if (wi >= 0) { P.wrong.splice(wi, 1); if (G.mode === "fix") P.fixed++ }
+    btn.classList.add("bump");
+  } else {
+    G.errors++; G.combo = 0; btn.classList.add("bad", "shake");
+    if (!P.wrong.includes(key)) P.wrong.push(key);
+    if (G.mode === "mission") G.lives--;
+    if (G.mode === "blitz") G.end -= 3000;
+  }
+  G.xp += gained; P.xp += gained; save();
+  if (gained) popText("+" + gained + " XP" + (G.combo >= 3 && G.mode !== "blitz" ? " · Combo!" : ""));
+  if (G.mode === "blitz") { setTimeout(() => { G.locked = false; G.pos++; if (G.end > Date.now()) question() }, ok ? 450 : 900); return }
+  const last = G.pos === G.queue.length - 1 || (G.mode === "mission" && G.lives <= 0);
+  document.getElementById("fb").innerHTML = `<div class="fb ${ok ? "ok" : "bad"}">
+    <h3>${ok ? ["Richtig!", "Genau so.", "Sitzt!", "Stark!"][Math.floor(Math.random() * 4)] : "Leider daneben."}</h3>
+    ${ok ? "" : `<p><strong>Richtig ist:</strong> ${md(Q.a)}</p>`}
+    <p>${md(Q.info)}</p></div>
+    <div class="row" style="margin-top:12px"><button class="btn primary big" id="next">${last ? "Auswertung" : "Weiter"}</button></div>`;
+  const nb = document.getElementById("next"); nb.focus({ preventScroll: true });
+  nb.onclick = () => { G.locked = false; if (last) finish(); else { G.pos++; question() } };
+  nb.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+/* ---------- Auswertung ---------- */
+function finish() {
+  stopTimer(); clearFx();
+  const prevRank = rank();
+  let title, sub, starsNow = null, extra = 0;
+  if (G.mode === "mission") {
+    const m = M[G.mi], rec = P.mis[m.id] || { stars: 0, plays: 0 };
+    rec.plays = (rec.plays || 0) + 1;
+    if (G.lives > 0) {
+      starsNow = G.errors === 0 ? 3 : G.errors === 1 ? 2 : 1;
+      extra = Math.max(0, starsNow - (rec.stars || 0)) * XP_STAR;
+      rec.stars = Math.max(rec.stars || 0, starsNow);
+      title = starsNow === 3 ? "Perfekte Mission!" : "Mission geschafft!";
+      sub = `${G.right} von ${G.queue.length} richtig.${extra ? ` Sterne-Bonus: +${extra} XP.` : ""}`;
+    } else {
+      title = "Mission gescheitert"; sub = "Alle Leben weg. Die gesammelten XP behältst du. Lies das Briefing noch einmal und versuch es erneut.";
+    }
+    P.mis[m.id] = rec;
+  } else if (G.mode === "blitz") {
+    const rec = G.right > P.blitzBest; P.blitzBest = Math.max(P.blitzBest, G.right);
+    title = rec ? "Neuer Rekord!" : "Zeit abgelaufen"; sub = `${G.right} Treffer, ${G.errors} Fehler. Dein Rekord: ${P.blitzBest}.`;
+  } else {
+    title = "Fehlertraining beendet"; sub = `${G.right} von ${G.queue.length} sitzen jetzt.${P.wrong.length ? ` Noch offen: ${P.wrong.filter(fromKey).length}.` : " Deine Fehlerliste ist leer."}`;
+  }
+  P.xp += extra; touchStreak();
+  const nb = newBadges(); save();
+  const up = rank() > prevRank;
+  app.innerHTML = `<div class="wrap"><div class="card result">
+    <span class="eyebrow">${G.mode === "mission" ? "Mission " + (G.mi + 1) + " · " + esc(M[G.mi].title) : G.mode === "blitz" ? "Blitzrunde" : "Fehlertraining"}</span>
+    ${starsNow !== null ? `<div class="stars" aria-label="${starsNow} Sterne">${starStr(starsNow)}</div>` : `<div class="stars" style="font-size:2.6rem">${G.mode === "blitz" ? "⏱️" : G.mode === "fix" ? "🛠️" : "💔"}</div>`}
+    <h1>${esc(title)}</h1><p class="muted">${esc(sub)}</p>
+    <div class="gain"><div><b>+${G.xp + extra}</b><span class="muted">XP</span></div><div><b>${G.maxCombo}</b><span class="muted">beste Combo</span></div><div><b>${esc(RANKS[rank()].name)}</b><span class="muted">${up ? "Aufgestiegen!" : "Rang"}</span></div></div>
+    ${nb.length ? `<div class="newb"><strong>Neues Abzeichen${nb.length > 1 ? "" : ""}:</strong> ${nb.map(b => b.e + " " + esc(b.name)).join(" · ")}</div>` : ""}
+    <div class="row" style="justify-content:center">
+      ${G.mode === "mission" ? `<button class="btn" id="again">Nochmal</button>${starsNow && G.mi < M.length - 1 ? `<button class="btn primary" id="nextm">Nächste Mission</button>` : ""}` : ""}
+      ${G.mode === "blitz" ? `<button class="btn" id="again">Noch eine Runde</button>` : ""}
+      <button class="btn${G.mode === "mission" && starsNow && G.mi < M.length - 1 ? "" : " primary"}" id="home">Zur Übersicht</button></div></div></div>`;
+  const a = document.getElementById("again"); if (a) a.onclick = () => G.mode === "blitz" ? blitz() : briefing(G.mi);
+  const n = document.getElementById("nextm"); if (n) n.onclick = () => briefing(G.mi + 1);
+  document.getElementById("home").onclick = home;
+  if (starsNow === 3 || up || (G.mode === "blitz" && G.right >= 10)) confetti();
+  window.scrollTo({ top: 0 });
+}
+
+function confetti() {
+  const c = document.createElement("div"); c.className = "confetti";
+  const col = ["#5b3fd6", "#2f80ed", "#e0a100", "#1f8a4c", "#c8372d", "#ff7ab6"];
+  for (let i = 0; i < 60; i++) { const s = document.createElement("i"); s.style.left = Math.random() * 100 + "%"; s.style.background = col[i % col.length]; s.style.animationDelay = Math.random() * .8 + "s"; c.appendChild(s) }
+  document.body.appendChild(c); setTimeout(() => c.remove(), 3500);
+}
+
+/* ---------- Spezialmodi ---------- */
+function blitzQueue() {
+  const pool = [];
+  M.forEach((m, mi) => { if ((P.mis[m.id] || {}).stars > 0) m.questions.forEach((_, qi) => pool.push({ mi, qi })) });
+  return shuffle(pool);
+}
+function blitz() { const q = blitzQueue(); if (!q.length) return home(); play({ mode: "blitz", queue: q }) }
+function tickBlitz() {
+  if (!G || G.mode !== "blitz") return stopTimer();
+  const left = Math.max(0, Math.ceil((G.end - Date.now()) / 1000));
+  const t = document.getElementById("time"); if (t) { t.textContent = left + " s"; t.classList.toggle("low", left <= 10) }
+  if (left <= 0) { stopTimer(); G.locked = true; finish() }
+}
+function fixRound() {
+  const q = shuffle(P.wrong.map(fromKey).filter(Boolean)).slice(0, 10);
+  if (!q.length) return home();
+  play({ mode: "fix", queue: q });
+}
+
+home();
+</script>
+
+</body>
+</html>

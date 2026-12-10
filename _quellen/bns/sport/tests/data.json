@@ -1,0 +1,1694 @@
+{
+ "key": "bns-sport-tests",
+ "label": "Sport · Übungstests",
+ "description": "Fünf Tests zu je 20 Aufgaben und 30 Minuten: Kondition und Koordination, Struktur sportlicher Bewegung, Schnelligkeitstraining, Lernen sportlicher Bewegung. Test 5 prüft Operatoren und Querverbindungen auf Klausurniveau.",
+ "tests": [
+  {
+   "name": "Test 1 · Kondition, Belastung und Koordination (Q1.1)",
+   "level": "Grundlagen",
+   "minutes": 30,
+   "intro": null,
+   "items": [
+    {
+     "num": 1,
+     "stem": [],
+     "question": "Was bezeichnet der Begriff Kondition im Unterricht?",
+     "options": [
+      "Nur die Ausdauerfähigkeit eines Sportlers",
+      "Die Fähigkeit, neue Bewegungen schnell zu lernen",
+      "Die psychische Belastbarkeit im Wettkampf",
+      "Die körperlichen Leistungsvoraussetzungen (lat. condicio: Beschaffenheit, Zustand)"
+     ],
+     "answer": 3,
+     "answer_label": "D (Die körperlichen Leistungsvoraussetzungen (lat. condicio: Beschaffenheit, Zustand))",
+     "solution": [
+      "Kondition ist nicht gleich Ausdauer. Das Strukturmodell der Folie 2 fasst Ausdauer, Kraft, Schnelligkeit, Beweglichkeit und koordinative Fähigkeiten zusammen.",
+      "Viele Lehrbücher stellen die Koordination neben die Kondition im engeren Sinn. Schreib in der Klausur, welche Sicht du verwendest."
+     ]
+    },
+    {
+     "num": 2,
+     "stem": [],
+     "question": "Welche Fähigkeit taucht im Strukturmodell Kondition (Folie 2) zweimal auf?",
+     "options": [
+      "Die Gleichgewichtsfähigkeit",
+      "Die Schnellkraft",
+      "Die Kraftausdauer",
+      "Die Reaktionsfähigkeit"
+     ],
+     "answer": 3,
+     "answer_label": "D (Die Reaktionsfähigkeit)",
+     "solution": [
+      "Die Reaktionsfähigkeit steht bei der Schnelligkeit und bei den koordinativen Fähigkeiten.",
+      "Das ist kein Fehler: Schnelligkeit ist eine Mischfähigkeit aus konditionellen und koordinativen Anteilen."
+     ]
+    },
+    {
+     "num": 3,
+     "stem": [],
+     "question": "Was gibt die Belastungsdichte an?",
+     "options": [
+      "Die Zahl der Trainingseinheiten pro Woche",
+      "Die Zeit, die eine Trainingseinheit dauert",
+      "Die Stärke des einzelnen Reizes",
+      "Das Verhältnis von Belastung und Erholung"
+     ],
+     "answer": 3,
+     "answer_label": "D (Das Verhältnis von Belastung und Erholung)",
+     "solution": [
+      "Dichte = Verhältnis von Belastung und Erholung, etwa Pause zu Arbeitssätzen.",
+      "Die Zahl der Einheiten pro Woche ist die **Häufigkeit**. Diese Verwechslung ist ein typischer Klausurfehler. Die Zeit pro Einheit ist die Dauer, die Reizstärke die Intensität."
+     ]
+    },
+    {
+     "num": 4,
+     "stem": [],
+     "question": "Welche Angabe beschreibt im Krafttraining die Belastungsintensität?",
+     "options": [
+      "Die Höhe des Gewichts",
+      "Die Gesamtzahl aller Wiederholungen",
+      "Die Länge der Trainingseinheit",
+      "Drei Trainingstage pro Woche"
+     ],
+     "answer": 0,
+     "answer_label": "A (Die Höhe des Gewichts)",
+     "solution": [
+      "Intensität = Stärke des Reizes: Gewicht, Geschwindigkeit, Watt, Herzfrequenz.",
+      "Gesamtzahl der Wiederholungen = Umfang, Länge der Einheit = Dauer, Trainingstage pro Woche = Häufigkeit."
+     ]
+    },
+    {
+     "num": 5,
+     "stem": [],
+     "question": "Wie hängen Umfang und Intensität laut Musterlösung der Lehrkraft zusammen?",
+     "options": [
+      "Beide steigen in jedem Training gemeinsam an.",
+      "Sie sind voneinander unabhängig.",
+      "Hohe Intensität ist nur bei geringem Umfang möglich und umgekehrt.",
+      "Der Umfang ist in jedem Training wichtiger als die Intensität."
+     ],
+     "answer": 2,
+     "answer_label": "C (Hohe Intensität ist nur bei geringem Umfang möglich und umgekehrt.)",
+     "solution": [
+      "Umfang und Intensität stehen in starker Wechselwirkung. Je nach Trainingsziel wird das eine an das andere angepasst.",
+      "Beispiel: Ein Sprinter arbeitet mit maximaler Intensität und deshalb mit wenigen Wiederholungen, ein Langstreckler mit niedriger Intensität und hohem Umfang."
+     ]
+    },
+    {
+     "num": 6,
+     "stem": [],
+     "question": "Was bewirkt nach dem Reizschwellengesetz (Folie 6) ein überschwelliger, aber leichter Reiz?",
+     "options": [
+      "Er verbessert das Leistungsniveau.",
+      "Er führt zum Abbau.",
+      "Er führt zur Verletzung.",
+      "Er erhält das Leistungsniveau."
+     ],
+     "answer": 3,
+     "answer_label": "D (Er erhält das Leistungsniveau.)",
+     "solution": [
+      "Unterschwellig: kein Effekt, Abbau. Überschwellig leicht: Erhaltung. Überschwellig stark: Verbesserung. Überschwellig zu stark: Schädigung."
+     ]
+    },
+    {
+     "num": 7,
+     "stem": [],
+     "question": "Ein Reiz, der vor drei Monaten stark war, wirkt heute nur noch erhaltend. Warum?",
+     "options": [
+      "Die Superkompensation endet grundsätzlich nach drei Monaten.",
+      "Die Reizschwelle verschiebt sich mit dem Trainingszustand nach oben.",
+      "Der Körper baut nach drei Monaten Muskelfasern ab.",
+      "Die Reizstärke wird mit der Zeit physikalisch kleiner."
+     ],
+     "answer": 1,
+     "answer_label": "B (Die Reizschwelle verschiebt sich mit dem Trainingszustand nach oben.)",
+     "solution": [
+      "Was für einen Anfänger ein starker Reiz ist, ist für einen Trainierten nur noch erhaltend. Daraus folgt das Prinzip der **progressiven Belastungssteigerung**.",
+      "Die Folie nennt nur die Reizstufen; die Verschiebung der Schwelle ist eine Ergänzung aus der Trainingslehre (oft Arndt-Schulz-Regel genannt)."
+     ]
+    },
+    {
+     "num": 8,
+     "stem": [],
+     "question": "Was geschieht nach dem Modell der Superkompensation, wenn der nächste Trainingsreiz zu früh kommt?",
+     "options": [
+      "Der Effekt verpufft, weil das Niveau schon wieder gesunken ist.",
+      "Die Ermüdung summiert sich, es droht Übertraining.",
+      "Die Leistung steigt besonders stark an.",
+      "Die Phase der Superkompensation verlängert sich."
+     ],
+     "answer": 1,
+     "answer_label": "B (Die Ermüdung summiert sich, es droht Übertraining.)",
+     "solution": [
+      "Zu früh: Der Körper hat sich noch nicht erholt, Ermüdung addiert sich.",
+      "Zu spät: Das erhöhte Niveau ist wieder auf den Ausgangswert gesunken, der Effekt verpufft. Optimal ist ein Reiz in der Phase der Superkompensation."
+     ]
+    },
+    {
+     "num": 9,
+     "stem": [],
+     "question": "Welcher Faktor ist laut Folie 7 ein exogener Einflussfaktor der Anpassung?",
+     "options": [
+      "Alter",
+      "Geschlecht",
+      "Ernährung",
+      "Trainingszustand"
+     ],
+     "answer": 2,
+     "answer_label": "C (Ernährung)",
+     "solution": [
+      "Exogen (von außen): Ernährung, Alkohol, Nikotin, Eistonne, Massagen.",
+      "Endogen (von innen): Alter, Geschlecht, Trainingszustand."
+     ]
+    },
+    {
+     "num": 10,
+     "stem": [],
+     "question": "Wodurch steigert das Herz bei Belastung das Herzminutenvolumen?",
+     "options": [
+      "Allein durch eine sinkende Herzfrequenz",
+      "Über Herzfrequenz und Schlagvolumen",
+      "Durch eine Engstellung der Herzkranzgefäße",
+      "Durch eine Senkung des systolischen Blutdrucks"
+     ],
+     "answer": 1,
+     "answer_label": "B (Über Herzfrequenz und Schlagvolumen)",
+     "solution": [
+      "Herzminutenvolumen = Herzfrequenz × Schlagvolumen. Bei Belastung steigt es, um den gesteigerten Nährstoffbedarf der Muskulatur zu decken."
+     ]
+    },
+    {
+     "num": 11,
+     "stem": [],
+     "question": "Welche Anpassung des Herzens ist morphologisch?",
+     "options": [
+      "Optimale Blutumverteilung zur Arbeitsmuskulatur",
+      "Vergrößerung des Herzens durch Dilatation und Hypertrophie",
+      "Blutdruckanstieg während der Belastung",
+      "Höhere Insulinsensitivität der Muskulatur"
+     ],
+     "answer": 1,
+     "answer_label": "B (Vergrößerung des Herzens durch Dilatation und Hypertrophie)",
+     "solution": [
+      "Morphologisch = Veränderung der Gestalt: größere Herzhöhlen (Dilatation), dickere Herzmuskelfasern (Hypertrophie), etwa 300 g → 500 g; dazu mehr und weitere Herzkranzgefäße.",
+      "Blutumverteilung ist eine funktionelle Anpassung, der Blutdruckanstieg eine akute Reaktion, die Insulinsensitivität ein gesundheitlicher Effekt (Folie 13)."
+     ]
+    },
+    {
+     "num": 12,
+     "stem": [],
+     "question": "Was unterscheidet Arterien und Venen eindeutig?",
+     "options": [
+      "Arterien führen Blut vom Herzen weg, Venen zum Herzen hin.",
+      "Arterien führen immer sauerstoffreiches Blut.",
+      "Venen führen Blut vom Herzen zu den Organen.",
+      "Venen haben Segelklappen, Arterien nicht."
+     ],
+     "answer": 0,
+     "answer_label": "A (Arterien führen Blut vom Herzen weg, Venen zum Herzen hin.)",
+     "solution": [
+      "Die Richtung ist das Unterscheidungsmerkmal.",
+      "Die Folie nennt Arterien „sauerstoffreich“. Das gilt nur im Körperkreislauf; die Lungenarterie führt sauerstoffarmes Blut zur Lunge."
+     ]
+    },
+    {
+     "num": 13,
+     "stem": [],
+     "question": "Zu welcher Koordinationsleistung gehört das Jonglieren?",
+     "options": [
+      "Interpersonal",
+      "Intrapersonal, Auge-Hand",
+      "Intrapersonal, intermanuell",
+      "Intrapersonal, Ganzkörper"
+     ],
+     "answer": 2,
+     "answer_label": "C (Intrapersonal, intermanuell)",
+     "solution": [
+      "Intermanuell heißt: linke und rechte Hand werden aufeinander abgestimmt, der Takt ist die gemeinsame Zeitbasis (TL S. 86–87).",
+      "Interpersonal wären Partner wie im Tanz, Ganzkörper etwa der Schlagballwurf aus dem Anlauf."
+     ]
+    },
+    {
+     "num": 14,
+     "stem": [],
+     "question": "Was bezeichnet das Buch als Regelung?",
+     "options": [
+      "Die Nutzung von Rückmeldungen aus Sinnessystemen wie Muskelspindeln und Sehnenorganen",
+      "Muskelbefehle zum richtigen Zeitpunkt, in richtiger Reihenfolge und Intensität",
+      "Das bewusste Erkennen von Gegenständen",
+      "Die Abstimmung der Bewegungen zwischen Sportpartnern"
+     ],
+     "answer": 0,
+     "answer_label": "A (Die Nutzung von Rückmeldungen aus Sinnessystemen wie Muskelspindeln und Sehnenorganen)",
+     "solution": [
+      "Regelung = Rückmeldung über Muskellänge und Muskelspannung. Steuerung = die Muskelbefehle selbst.",
+      "Steuerung und Regelung sind die zentralen Prozesse der Bewegungskoordination."
+     ]
+    },
+    {
+     "num": 15,
+     "stem": [],
+     "question": "Welche Fähigkeit gehört **nicht** zu den fünf koordinativen Fähigkeiten nach Hirtz?",
+     "options": [
+      "Gleichgewichtsfähigkeit",
+      "Rhythmisierungsfähigkeit",
+      "Orientierungsfähigkeit",
+      "Kopplungsfähigkeit"
+     ],
+     "answer": 3,
+     "answer_label": "D (Kopplungsfähigkeit)",
+     "solution": [
+      "Hirtz: Gleichgewichts-, kinästhetische Differenzierungs-, Orientierungs-, Rhythmisierungs- und Reaktionsfähigkeit.",
+      "Meinel, Schnabel und Blume ergänzten **Umstellungs- und Kopplungsfähigkeit**. Zusammen sind das die sieben speziellen koordinativen Fähigkeiten."
+     ]
+    },
+    {
+     "num": 16,
+     "stem": [],
+     "question": "Welches Buchbeispiel steht für die Umstellungsfähigkeit?",
+     "options": [
+      "Reaktion auf einen Lob im Volleyball",
+      "Angleiten, Rumpfrotation und Stoßarm beim Kugelstoß",
+      "Eiskunstlauf zur Musik",
+      "Ball stoppen im Fußball"
+     ],
+     "answer": 0,
+     "answer_label": "A (Reaktion auf einen Lob im Volleyball)",
+     "solution": [
+      "Umstellung = Handlungsprogramm bei einer Situationsänderung anpassen oder anders fortsetzen.",
+      "Kugelstoß steht für Kopplung, Eiskunstlauf für Rhythmisierung, Ball stoppen für kinästhetische Differenzierung."
+     ]
+    },
+    {
+     "num": 17,
+     "stem": [],
+     "question": "Welche beiden Fähigkeiten gehören sowohl zur Steuerungs- als auch zur Anpassungsfähigkeit?",
+     "options": [
+      "Kopplungs- und Differenzierungsfähigkeit",
+      "Orientierungs- und Rhythmisierungsfähigkeit",
+      "Reaktions- und Umstellungsfähigkeit",
+      "Gleichgewichts- und Kopplungsfähigkeit"
+     ],
+     "answer": 1,
+     "answer_label": "B (Orientierungs- und Rhythmisierungsfähigkeit)",
+     "solution": [
+      "Steuerung: Kopplung, Differenzierung, Orientierung, Rhythmisierung. Anpassung: Orientierung, Rhythmisierung, Gleichgewicht, Reaktion, Umstellung.",
+      "Orientierung und Rhythmisierung stehen in beiden Gruppen (TL Abb. 89.3)."
+     ]
+    },
+    {
+     "num": 18,
+     "stem": [],
+     "question": "Welche Stufe des Koordinationstrainings ist sportart- und technikspezifisch und nutzt Neues nur noch zur Auflockerung?",
+     "options": [
+      "Allgemeines Koordinationstraining",
+      "Sportartgerichtetes Koordinationstraining",
+      "Koordinatives Spezialtraining",
+      "Sportartspezifisches Koordinationstraining"
+     ],
+     "answer": 2,
+     "answer_label": "C (Koordinatives Spezialtraining)",
+     "solution": [
+      "Reihenfolge (TL Abb. 90.1): allgemein (Kindesalter, Vielfältigkeit) → sportartgerichtet → sportartspezifisch (Aufbautraining, zielgerichtete Variation) → koordinatives Spezialtraining (Leistungsbereich)."
+     ]
+    },
+    {
+     "num": 19,
+     "stem": [],
+     "question": "Wie viele Druckbedingungen nennt deine Lehrkraft im KAR-Modell?",
+     "options": [
+      "Sechs, weil der Präzisionsdruck doppelt gezählt wird.",
+      "Vier, weil der Belastungsdruck zur Kondition gehört.",
+      "Fünf; der Belastungsdruck lässt sich in physisch und psychisch unterteilen.",
+      "Sieben, entsprechend den sieben koordinativen Fähigkeiten."
+     ],
+     "answer": 2,
+     "answer_label": "C (Fünf; der Belastungsdruck lässt sich in physisch und psychisch unterteilen.)",
+     "solution": [
+      "Lehrkraft (Neumaier): Präzisions-, Zeit-, Komplexitäts-, Situations- und Belastungsdruck.",
+      "Die Gelbe Reihe (Abb. 92.1) teilt den Belastungsdruck in physisch und psychisch und kommt so auf sechs Regler. In der Klausur gilt die Fassung der Lehrkraft."
+     ]
+    },
+    {
+     "num": 20,
+     "stem": [],
+     "question": "Welche Druckbedingung nennt das Buch als Beispiel für den entscheidenden Freiwurf in der letzten Minute?",
+     "options": [
+      "Belastungsdruck",
+      "Zeitdruck",
+      "Situationsdruck",
+      "Komplexitätsdruck"
+     ],
+     "answer": 0,
+     "answer_label": "A (Belastungsdruck)",
+     "solution": [
+      "Belastungsdruck umfasst physische (Kraft, Ermüdung) und psychische Belastung (Stress). In der letzten Minute kommen beide zusammen.",
+      "Zeitdruck steht für Elfmeterabwehr und Rennen, Situationsdruck für Wenden und Halsen beim Windsurfen, Komplexitätsdruck für Turnübungen."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Test 2 · Struktur sportlicher Bewegung (Q1.2)",
+   "level": "Grundlagen",
+   "minutes": 30,
+   "intro": null,
+   "items": [
+    {
+     "num": 1,
+     "stem": [],
+     "question": "In welcher Reihenfolge gehst du bei einer Bewegungsbeschreibung vor?",
+     "options": [
+      "Bezeichnung der Fertigkeit, Aktionsskizze, Verlaufsbeschreibung",
+      "Aktionsskizze, Verlaufsbeschreibung, Bezeichnung der Fertigkeit",
+      "Verlaufsbeschreibung, Aktionsskizze, Bewertung",
+      "Bezeichnung, Bewertung, Aktionsskizze"
+     ],
+     "answer": 0,
+     "answer_label": "A (Bezeichnung der Fertigkeit, Aktionsskizze, Verlaufsbeschreibung)",
+     "solution": [
+      "BL S. 38–39: zuerst die fachlich korrekte Bezeichnung (zum Beispiel Fosbury-Flop), dann die Aktionsskizze, dann die Verlaufsbeschreibung mit Modalitäten, Körperteilen und Richtung.",
+      "Eine Bewertung gehört nicht in die Beschreibung."
+     ]
+    },
+    {
+     "num": 2,
+     "stem": [],
+     "question": "Was ist eine Aktionsskizze?",
+     "options": [
+      "Eine Zeichnung des Bewegungsablaufs in Einzelbildern",
+      "Eine Beschreibung mit Reihenfolge, Dynamik und Körperteilen",
+      "Eine biomechanische Messung des Ablaufs",
+      "Eine auf das Wesentliche reduzierte Aufzählung der Aktionen"
+     ],
+     "answer": 3,
+     "answer_label": "D (Eine auf das Wesentliche reduzierte Aufzählung der Aktionen)",
+     "solution": [
+      "Flop: anlaufen, unterlaufen, abspringen, steigen, floppen, landen.",
+      "Reihenfolge, Dynamik und Körperteile gehören in die Verlaufsbeschreibung."
+     ]
+    },
+    {
+     "num": 3,
+     "stem": [],
+     "question": "Was unterscheidet qualitative von quantitativen Bewegungsmerkmalen?",
+     "options": [
+      "Qualitative gelten nur für Spitzensportler.",
+      "Quantitative werden von der Lehrkraft geschätzt, qualitative gemessen.",
+      "Qualitative beschreiben nur zyklische Bewegungen.",
+      "Qualitative werden von außen beobachtet und eingeschätzt, quantitative biomechanisch gemessen."
+     ],
+     "answer": 3,
+     "answer_label": "D (Qualitative werden von außen beobachtet und eingeschätzt, quantitative biomechanisch gemessen.)",
+     "solution": [
+      "Qualitative Merkmale dienen zur Beurteilung und Korrektur und verbessern die Bewegungsvorstellung (BL S. 40–41)."
+     ]
+    },
+    {
+     "num": 4,
+     "stem": [],
+     "question": "Beim Diskuswurf geht die Hüfte vor dem Rumpf, der Rumpf vor der Schulter, die Schulter vor dem Arm. Welches Merkmal zeigt das?",
+     "options": [
+      "Bewegungsrhythmus",
+      "Bewegungskopplung",
+      "Bewegungsfluss",
+      "Bewegungskonstanz"
+     ],
+     "answer": 1,
+     "answer_label": "B (Bewegungskopplung)",
+     "solution": [
+      "Kopplung = räumlich, zeitlich und dynamisch abgestimmte Teilbewegungen, etwa durch zeitliche Verschiebung und Rumpfeinsatz."
+     ]
+    },
+    {
+     "num": 5,
+     "stem": [],
+     "question": "Eine Hochtiefbewegung nach dem Angleiten beim Kugelstoß stört vor allem …",
+     "options": [
+      "die Bewegungspräzision.",
+      "den Bewegungsumfang.",
+      "den Bewegungsfluss.",
+      "das Bewegungstempo."
+     ],
+     "answer": 2,
+     "answer_label": "C (den Bewegungsfluss.)",
+     "solution": [
+      "Bewegungsfluss = Kontinuität, Übergänge ohne Unterbrechung. Die Hochtiefbewegung unterbricht den Übergang vom Angleiten zum Stoß."
+     ]
+    },
+    {
+     "num": 6,
+     "stem": [],
+     "question": "Ein Weitspringer trifft den Balken bei jedem Anlauf mit gleicher Schrittfolge. Welches Merkmal ist hoch ausgeprägt?",
+     "options": [
+      "Bewegungsstärke",
+      "Bewegungskonstanz",
+      "Bewegungsumfang",
+      "Bewegungskopplung"
+     ],
+     "answer": 1,
+     "answer_label": "B (Bewegungskonstanz)",
+     "solution": [
+      "Konstanz = Wiederholungsgenauigkeit. Sie führt zu Ökonomie; der Weitsprunganlauf ist das Buchbeispiel."
+     ]
+    },
+    {
+     "num": 7,
+     "stem": [],
+     "question": "Welche Wechselwirkung zwischen Bewegungsmerkmalen nennt das Buch?",
+     "options": [
+      "Mit steigendem Umfang steigt immer die Präzision.",
+      "Mit steigendem Tempo sinkt die Präzision.",
+      "Bewegungsfluss ist unabhängig von Kopplung und Rhythmus.",
+      "Bewegungsharmonie lässt sich in Prozent messen."
+     ],
+     "answer": 1,
+     "answer_label": "B (Mit steigendem Tempo sinkt die Präzision.)",
+     "solution": [
+      "Beispiel: überhasteter Korbwurf. Fluss hängt eng an Kopplung und Rhythmus. Für Bewegungsharmonie gibt es keine Maßeinheit."
+     ]
+    },
+    {
+     "num": 8,
+     "stem": [],
+     "question": "Was unterscheidet ein biomechanisches Prinzip von einem physikalischen Gesetz?",
+     "options": [
+      "Ein Prinzip gilt nur in der Leichtathletik.",
+      "Ein Prinzip ist genauer als ein Gesetz.",
+      "Es gibt keinen Unterschied, die Begriffe sind gleichbedeutend.",
+      "Ein Prinzip fasst beobachtete Regelmäßigkeiten zusammen, wo nicht alle Ursachen bekannt sind."
+     ],
+     "answer": 3,
+     "answer_label": "D (Ein Prinzip fasst beobachtete Regelmäßigkeiten zusammen, wo nicht alle Ursachen bekannt sind.)",
+     "solution": [
+      "Ein Gesetz beschreibt einen vollständig bekannten Ursache-Wirkungs-Zusammenhang (F = m · a).",
+      "Beispiel: Physikalisch müsste man aus der tiefsten Hocke am höchsten springen; tatsächlich springt man aus mittlerer Hocke am höchsten, weil die Muskulatur in kleinen Gelenkwinkeln wenig Kraft entfaltet."
+     ]
+    },
+    {
+     "num": 9,
+     "stem": [],
+     "question": "Warum springt man mit einem Countermovementjump höher als mit einem Squatjump?",
+     "options": [
+      "Die Ausholbewegung erzeugt zu Beginn der Streckung eine erhöhte Anfangskraft.",
+      "Der Beschleunigungsweg ist beim Countermovementjump maximal.",
+      "Beim Countermovementjump wirkt keine Gegenwirkung.",
+      "Der Drehimpuls bleibt beim Squatjump nicht erhalten."
+     ],
+     "answer": 0,
+     "answer_label": "A (Die Ausholbewegung erzeugt zu Beginn der Streckung eine erhöhte Anfangskraft.)",
+     "solution": [
+      "Prinzip der Anfangskraft: Eine Ausholbewegung in Gegenrichtung erzeugt zu Beginn der Hauptbewegung mehr Kraft (beim CMJ mehr als die doppelte Gewichtskraft) und vergrößert den Beschleunigungsstoß. Der Übergang muss flüssig sein."
+     ]
+    },
+    {
+     "num": 10,
+     "stem": [],
+     "question": "Ein Countermovementjump aus sehr tiefer Hocke fällt niedriger aus als aus mittlerer. Welches Prinzip erklärt das?",
+     "options": [
+      "Optimaler Beschleunigungsweg: In der tiefen Hocke bricht die Kraftentfaltung ein.",
+      "Anfangskraft: In der tiefen Hocke entsteht gar keine Anfangskraft.",
+      "Impulserhaltung: Der Impuls geht in der Hocke verloren.",
+      "Gegenwirkung: Der Boden gibt in der Hocke nach."
+     ],
+     "answer": 0,
+     "answer_label": "A (Optimaler Beschleunigungsweg: In der tiefen Hocke bricht die Kraftentfaltung ein.)",
+     "solution": [
+      "Der Weg soll optimal, nicht maximal sein. Selbst mit etwa 2,5-facher Gewichtskraft zu Beginn springt man aus sehr tiefer Hocke niedriger.",
+      "Typischer Fehler: optimal mit maximal verwechseln."
+     ]
+    },
+    {
+     "num": 11,
+     "stem": [],
+     "question": "Beim Fechtstoß zählt, den Gegner möglichst schnell zu treffen. Welche Tendenz im Beschleunigungsverlauf ist optimal?",
+     "options": [
+      "Das Beschleunigungsmaximum ans Ende legen",
+      "Früh eine hohe Beschleunigung erzeugen",
+      "Gleichmäßig über den ganzen Weg beschleunigen",
+      "Zuerst abbremsen, dann beschleunigen"
+     ],
+     "answer": 1,
+     "answer_label": "B (Früh eine hohe Beschleunigung erzeugen)",
+     "solution": [
+      "Ziel Zeitminimierung (Fechtstoß): früh hohe Beschleunigung.",
+      "Ziel hohe Endgeschwindigkeit (Kugelstoß): Beschleunigungsmaximum am Ende."
+     ]
+    },
+    {
+     "num": 12,
+     "stem": [],
+     "question": "Beim Speerwurf erreichen Hüfte, Schulter, Ellbogen und Hand ihr Geschwindigkeitsmaximum zeitlich nacheinander. Welches Prinzip zeigt das?",
+     "options": [
+      "Optimale Tendenz im Beschleunigungsverlauf",
+      "Gegenwirkung",
+      "Anfangskraft",
+      "Zeitliche Koordination von Teilimpulsen"
+     ],
+     "answer": 3,
+     "answer_label": "D (Zeitliche Koordination von Teilimpulsen)",
+     "solution": [
+      "Teilmassen erzeugen Teilimpulse, die durch Abstoppen weitergegeben werden. Die kinematische Kette läuft von der Hüfte über Schulter und Ellbogen zur Hand."
+     ]
+    },
+    {
+     "num": 13,
+     "stem": [],
+     "question": "Bei der Weitsprunglandung schwingen die Arme von oben nach unten, dadurch kommen die Beine nach oben. Welches Prinzip wirkt?",
+     "options": [
+      "Gegenwirkung",
+      "Impulserhaltung",
+      "Anfangskraft",
+      "Optimaler Beschleunigungsweg"
+     ],
+     "answer": 0,
+     "answer_label": "A (Gegenwirkung)",
+     "solution": [
+      "Gegenwirkung beruht auf actio = reactio. In der Flugphase wirkt sie zwischen Körperteilen: Arme nach unten, Beine nach oben."
+     ]
+    },
+    {
+     "num": 14,
+     "stem": [],
+     "question": "Ein Turner zieht beim Trampolinsalto den Körper zusammen und dreht sich schneller. Warum?",
+     "options": [
+      "Die Anfangskraft wird in der Luft größer.",
+      "Der Beschleunigungsweg wird länger.",
+      "Das Massenträgheitsmoment sinkt, bei erhaltenem Drehimpuls steigt die Winkelgeschwindigkeit.",
+      "Die Gegenwirkung des Trampolins nimmt zu."
+     ],
+     "answer": 2,
+     "answer_label": "C (Das Massenträgheitsmoment sinkt, bei erhaltenem Drehimpuls steigt die Winkelgeschwindigkeit.)",
+     "solution": [
+      "Prinzip der Impulserhaltung: Drehimpuls = Massenträgheitsmoment × Winkelgeschwindigkeit. Ohne äußere Kräfte bleibt er gleich.",
+      "Dasselbe Prinzip nutzt die Eiskunstläuferin bei der Pirouette."
+     ]
+    },
+    {
+     "num": 15,
+     "stem": [],
+     "question": "Welches Prinzip ordnet die Musterlösung dem Vorführen des Gegenarms beim Ausholen zum Angriffsschlag zu?",
+     "options": [
+      "Gegenwirkung",
+      "Anfangskraft",
+      "Optimaler Beschleunigungsweg",
+      "Impulserhaltung"
+     ],
+     "answer": 0,
+     "answer_label": "A (Gegenwirkung)",
+     "solution": [
+      "Musterlösung Lehrkraft: Anfangskraft = Beinstreckung nach dem Beugen; Beschleunigungsweg = große Ausholbewegung; Teilimpulse = Hochreißen der Arme; **Gegenwirkung = Vorführen des Gegenarms**; Impulserhaltung = Übertragung des Schlagimpulses auf den Ball."
+     ]
+    },
+    {
+     "num": 16,
+     "stem": [],
+     "question": "Welche Aufgabe hat die Endphase einer azyklischen Bewegung nach Meinel und Schnabel?",
+     "options": [
+      "Sie schafft optimale Voraussetzungen für die Hauptphase.",
+      "Sie bewältigt die eigentliche Bewegungsaufgabe.",
+      "Sie stellt einen stabilen Gleichgewichtszustand her.",
+      "Sie überträgt den Impuls auf das Gerät."
+     ],
+     "answer": 2,
+     "answer_label": "C (Sie stellt einen stabilen Gleichgewichtszustand her.)",
+     "solution": [
+      "Vorbereitungsphase: Voraussetzungen schaffen. Hauptphase: Bewegungsaufgabe lösen, etwa Impulsübertragung. Endphase: Abfangen, Landung, Gleichgewicht."
+     ]
+    },
+    {
+     "num": 17,
+     "stem": [],
+     "question": "Ein langsamer Weitsprunganlauf führt zu einem schwachen Absprung. Welche Beziehung zwischen den Phasen ist das?",
+     "options": [
+      "Zweckbeziehung",
+      "Ursächliche Beziehung",
+      "Simultankombination",
+      "Ergebnisbeziehung"
+     ],
+     "answer": 3,
+     "answer_label": "D (Ergebnisbeziehung)",
+     "solution": [
+      "Ergebnisbeziehung: Jede Phase hängt vom Ergebnis der vorigen ab.",
+      "Zweckbeziehung: Eine Phase dient einer anderen (Ausholen für den Schuss). Ursächliche Beziehung: Die Hauptphase erzwingt die Endphase."
+     ]
+    },
+    {
+     "num": 18,
+     "stem": [],
+     "question": "Welche Phase ist beim Laufen nach Meinel und Schnabel die Hauptphase?",
+     "options": [
+      "Die Flugphase",
+      "Die hintere Stützphase (Abstoß)",
+      "Die vordere Stützphase",
+      "Flugphase und vordere Stützphase zusammen"
+     ],
+     "answer": 1,
+     "answer_label": "B (Die hintere Stützphase (Abstoß))",
+     "solution": [
+      "Zyklische Bewegungen haben zwei Phasen: Hauptphase und Zwischenphase. Die Zwischenphase entsteht, weil End- und Vorbereitungsphase verschmelzen.",
+      "Beim Laufen bilden Flugphase und vordere Stützphase die Zwischenphase."
+     ]
+    },
+    {
+     "num": 19,
+     "stem": [],
+     "question": "Welche Funktion hat das Abfangen nach dem Kugelstoß im Modell von Göhner?",
+     "options": [
+      "Vorbereitende Hilfsfunktionsphase",
+      "Unterstützende Hilfsfunktionsphase",
+      "Überleitende Hilfsfunktionsphase",
+      "Hauptfunktionsphase"
+     ],
+     "answer": 2,
+     "answer_label": "C (Überleitende Hilfsfunktionsphase)",
+     "solution": [
+      "Hauptfunktionsphase ist die Streckung des Stoßarms. Abfangen schließt die Bewegung ab und ist deshalb überleitend.",
+      "Tiefgehen und Angleiten sind vorbereitend; Aufrichten und Drehen des Rumpfes mit Blockieren des Schwungarms sind unterstützend."
+     ]
+    },
+    {
+     "num": 20,
+     "stem": [],
+     "question": "Welcher Nachteil wird dem Modell von Göhner zugeschrieben?",
+     "options": [
+      "Die feste Phasenzahl ist für komplexe Bewegungen zu grob.",
+      "Es gilt nur für zyklische Bewegungen.",
+      "Die Zuordnung von Aktion und Funktion ist nicht immer eindeutig.",
+      "Es fragt nicht nach dem Zweck der Aktionen."
+     ],
+     "answer": 2,
+     "answer_label": "C (Die Zuordnung von Aktion und Funktion ist nicht immer eindeutig.)",
+     "solution": [
+      "Göhner: funktional und differenziert, aber die Zuordnung ist nicht immer eindeutig und für ästhetische Bewegungen (Tanz) kaum geeignet.",
+      "Die feste, grobe Phasenzahl ist der Nachteil von Meinel/Schnabel."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Test 3 · Schnelligkeitstraining (Q2.3)",
+   "level": "Aufbau",
+   "minutes": 30,
+   "intro": null,
+   "items": [
+    {
+     "num": 1,
+     "stem": [],
+     "question": "Wie lautet die Definition von Schnelligkeit?",
+     "options": [
+      "Eine hohe Geschwindigkeit trotz Ermüdung möglichst lange halten",
+      "Gegen hohe Widerstände maximal beschleunigen",
+      "Motorische Aktionen oder Reaktionen unter ermüdungsfreien Bedingungen in möglichst kurzer Zeit ausführen",
+      "Auf ein Signal ohne jede Verzögerung reagieren"
+     ],
+     "answer": 2,
+     "answer_label": "C (Motorische Aktionen oder Reaktionen unter ermüdungsfreien Bedingungen in möglichst kurzer Zeit ausführen)",
+     "solution": [
+      "Entscheidend sind **ermüdungsfrei** und **kürzeste Zeit**. Kraft, Ausdauer, Koordination und Technik wirken mit unterschiedlichen Anteilen mit.",
+      "Geschwindigkeit trotz Ermüdung halten ist Schnelligkeitsausdauer."
+     ]
+    },
+    {
+     "num": 2,
+     "stem": [],
+     "question": "Welche Fähigkeit prägt im 100-m-Sprint den Abschnitt von 30 bis 60 m?",
+     "options": [
+      "Beschleunigungsfähigkeit",
+      "Schnelligkeitsausdauer",
+      "Maximale Bewegungsschnelligkeit",
+      "Reaktionsfähigkeit"
+     ],
+     "answer": 2,
+     "answer_label": "C (Maximale Bewegungsschnelligkeit)",
+     "solution": [
+      "Folie 3: Start = Reaktion; 0–30 m = Beschleunigung; 30–60 m = maximale Bewegungsschnelligkeit; 60–100 m = Schnelligkeitsausdauer."
+     ]
+    },
+    {
+     "num": 3,
+     "stem": [],
+     "question": "Welches Beispiel verlangt komplexe Reaktionsfähigkeit (Wahlreaktion)?",
+     "options": [
+      "Der Sprintstart",
+      "Der Kraulbeinschlag",
+      "Der Bobstart",
+      "Die Passentscheidung im Spiel"
+     ],
+     "answer": 3,
+     "answer_label": "D (Die Passentscheidung im Spiel)",
+     "solution": [
+      "Einfachreaktion: ein festgelegter Ablauf auf ein Signal (Sprintstart). Wahlreaktion: Auswahl zwischen mehreren Handlungen."
+     ]
+    },
+    {
+     "num": 4,
+     "stem": [],
+     "question": "Was unterscheidet Antizipation von Reaktion?",
+     "options": [
+      "Antizipation ist eine besonders schnelle Reaktion nach dem Reiz.",
+      "Antizipation nimmt das Ereignis gedanklich vorweg und erlaubt, die Antwort früher einzuleiten.",
+      "Antizipation ist nur beim Sprintstart möglich.",
+      "Reaktion und Antizipation sind gleichbedeutend."
+     ],
+     "answer": 1,
+     "answer_label": "B (Antizipation nimmt das Ereignis gedanklich vorweg und erlaubt, die Antwort früher einzuleiten.)",
+     "solution": [
+      "Reaktion beginnt nach dem Reiz. Antizipation setzt vorher an, etwa wenn der Torhüter die Ausholbewegung des Schützen liest oder der Tennisspieler am Ballwurf die Aufschlagrichtung erahnt.",
+      "Antizipation mit Reaktion gleichzusetzen ist einer der häufigsten Fehler."
+     ]
+    },
+    {
+     "num": 5,
+     "stem": [],
+     "question": "Welches Beispiel gehört zur Frequenzschnelligkeit?",
+     "options": [
+      "Schmetterschlag",
+      "Bobstart",
+      "400-m-Lauf",
+      "Kraulbeinschlag"
+     ],
+     "answer": 3,
+     "answer_label": "D (Kraulbeinschlag)",
+     "solution": [
+      "Frequenzschnelligkeit: zyklische Bewegungen mit höchster Geschwindigkeit gegen geringe Widerstände.",
+      "Schmetterschlag = Aktionsschnelligkeit (azyklisch), Bobstart = Beschleunigung, 400 m = Schnelligkeitsausdauer."
+     ]
+    },
+    {
+     "num": 6,
+     "stem": [],
+     "question": "Ab wann gilt eine Reaktion beim Sprintstart als Fehlstart?",
+     "options": [
+      "Wenn sie früher als 200 ms nach dem Signal erfolgt",
+      "Wenn sie früher als 50 ms nach dem Signal erfolgt",
+      "Erst wenn der Läufer vor dem Signal sichtbar losläuft",
+      "Wenn sie früher als 100 ms nach dem Signal erfolgt"
+     ],
+     "answer": 3,
+     "answer_label": "D (Wenn sie früher als 100 ms nach dem Signal erfolgt)",
+     "solution": [
+      "Kontrollgeräte messen den Druck auf den Startblock. Grundlage ist die kürzeste gemessene Wettkampf-Reaktionszeit (101 ms).",
+      "Die Grenze ist umstritten: Eine Studie maß über die Muskelaktivität einzelne Reaktionszeiten unter 85 ms (TL S. 101)."
+     ]
+    },
+    {
+     "num": 7,
+     "stem": [],
+     "question": "Wie lange dauert laut Buch die Reaktion eines Spitzensprinters vom Signal bis zur Kraftübertragung auf den Block insgesamt?",
+     "options": [
+      "Etwa 125 ms",
+      "Etwa 35 ms",
+      "Etwa 250 ms",
+      "Etwa 0,5 s"
+     ],
+     "answer": 0,
+     "answer_label": "A (Etwa 125 ms)",
+     "solution": [
+      "Reizaufnahme und afferente Leitung etwa 35 ms, Wahrnehmung etwa 30 ms, efferente Leitung etwa 40 ms, Kraftübertragung etwa 20 ms: zusammen etwa 125 ms.",
+      "0,5 s ist die Obergrenze, die die Folie für Reaktionen mit mehreren Antwortalternativen nennt."
+     ]
+    },
+    {
+     "num": 8,
+     "stem": [],
+     "question": "Was ist an der Reaktion laut Buch trainierbar?",
+     "options": [
+      "Die genetisch bedingte Nervenleitgeschwindigkeit",
+      "Die Verteilung von ST- und FT-Fasern",
+      "Konzentration und Wahrnehmung sowie die optimale Muskelvorspannung",
+      "Nichts, die Reaktion ist vollständig angeboren"
+     ],
+     "answer": 2,
+     "answer_label": "C (Konzentration und Wahrnehmung sowie die optimale Muskelvorspannung)",
+     "solution": [
+      "Reaktionszeiten sind weitgehend genetisch bedingt. Trainierbar sind der sensorische Anteil (Konzentration, Wahrnehmung) und der motorische Anteil (Muskelvorspannung)."
+     ]
+    },
+    {
+     "num": 9,
+     "stem": [],
+     "question": "Welche Kraftfähigkeit entscheidet über die Beschleunigung gegen hohe Widerstände, etwa beim Anschieben eines Bobs?",
+     "options": [
+      "Maximalkraft",
+      "Schnellkraft",
+      "Kraftausdauer",
+      "Frequenzschnelligkeit"
+     ],
+     "answer": 0,
+     "answer_label": "A (Maximalkraft)",
+     "solution": [
+      "Folie 5: Bei niedrigen Widerständen (Fechtstoß) entscheidet die Schnellkraft, bei hohen Widerständen (Bob) die Maximalkraft."
+     ]
+    },
+    {
+     "num": 10,
+     "stem": [],
+     "question": "Woraus besteht eine motorische Einheit?",
+     "options": [
+      "Aus einem Motoneuron mit seinem Axon und den zugehörigen Muskelfasern",
+      "Aus einem Muskel und seinem Gegenspieler",
+      "Aus allen Muskeln eines Gelenks",
+      "Aus einer Muskelfaser und einer Sehne"
+     ],
+     "answer": 0,
+     "answer_label": "A (Aus einem Motoneuron mit seinem Axon und den zugehörigen Muskelfasern)",
+     "solution": [
+      "Das Nervensystem bestimmt, wie viele motorische Einheiten in welcher Reihenfolge und mit welcher Intensität aktiv werden (intramuskuläre Koordination)."
+     ]
+    },
+    {
+     "num": 11,
+     "stem": [],
+     "question": "Was kennzeichnet eine gute intermuskuläre Koordination bei schnellen Bewegungen?",
+     "options": [
+      "Möglichst viele Fasern eines einzelnen Muskels werden aktiviert.",
+      "Agonisten und Antagonisten spannen gleichzeitig maximal an.",
+      "Agonisten und Synergisten werden aktiviert, Antagonisten gehemmt.",
+      "Die Nervenleitgeschwindigkeit wird verdoppelt."
+     ],
+     "answer": 2,
+     "answer_label": "C (Agonisten und Synergisten werden aktiviert, Antagonisten gehemmt.)",
+     "solution": [
+      "Intermuskulär = Zusammenspiel verschiedener Muskeln. Je stärker die Antagonisten innerviert sind, desto mehr bremsen sie.",
+      "Die Aktivierung vieler Fasern eines Muskels ist intramuskuläre Koordination."
+     ]
+    },
+    {
+     "num": 12,
+     "stem": [],
+     "question": "Welcher Muskelfasertyp ist für Schnelligkeitsleistungen entscheidend?",
+     "options": [
+      "ST-Fasern (langsam zuckend, Typ I)",
+      "FT-Fasern (schnell zuckend, Typ II)",
+      "Beide gleichermaßen, der Typ spielt keine Rolle",
+      "Glatte Muskelfasern"
+     ],
+     "answer": 1,
+     "answer_label": "B (FT-Fasern (schnell zuckend, Typ II))",
+     "solution": [
+      "FT-Fasern erzeugen in kürzerer Zeit höhere Kräfte. Die Verteilung ist genetisch bedingt.",
+      "Achtung: In den Notizen zu Folie 7 steht „ST-Fasern“. Das widerspricht dem Buch und ist vermutlich ein Tippfehler. Im Zweifel die Lehrkraft fragen."
+     ]
+    },
+    {
+     "num": 13,
+     "stem": [],
+     "question": "Wovon hängt die Schnelligkeitsausdauer laut Buch energetisch wesentlich ab?",
+     "options": [
+      "Vor allem von der aeroben Fettverbrennung",
+      "Allein vom Herzminutenvolumen",
+      "Von der anaeroben Glykolyse, ATP, Kreatinphosphat, Muskelglykogen und Enzymaktivität",
+      "Vom Sauerstoffpuls"
+     ],
+     "answer": 2,
+     "answer_label": "C (Von der anaeroben Glykolyse, ATP, Kreatinphosphat, Muskelglykogen und Enzymaktivität)",
+     "solution": [
+      "TL S. 100: Größere Speicher und höhere Enzymaktivität erlauben, hohe Kontraktionsgeschwindigkeiten länger zu halten."
+     ]
+    },
+    {
+     "num": 14,
+     "stem": [],
+     "question": "Um wie viel kann eine um 2 °C erhöhte Körpertemperatur die Kontraktionsgeschwindigkeit laut Buch steigern?",
+     "options": [
+      "Um bis zu 2 %",
+      "Um bis zu 20 %",
+      "Um bis zu 5 %",
+      "Um bis zu 50 %"
+     ],
+     "answer": 1,
+     "answer_label": "B (Um bis zu 20 %)",
+     "solution": [
+      "Aufwärmen erhöht Dehnfähigkeit und Erregungsleitungsgeschwindigkeit. Im 100-m-Sprint macht das bis zu 0,3 s aus."
+     ]
+    },
+    {
+     "num": 15,
+     "stem": [],
+     "question": "Wie groß ist laut Buch der durchschnittliche Unterschied zwischen Männern und Frauen bei kraftbetonten Schnelligkeitsleistungen?",
+     "options": [
+      "1 bis 2 %",
+      "30 bis 40 %",
+      "Es gibt keinen Unterschied.",
+      "10 bis 15 %"
+     ],
+     "answer": 3,
+     "answer_label": "D (10 bis 15 %)",
+     "solution": [
+      "Grund ist der höhere Muskelanteil. Weitere Einflussgrößen: Aufwärmen, Psyche, Alter."
+     ]
+    },
+    {
+     "num": 16,
+     "stem": [],
+     "question": "Welcher Umfang gilt laut Methodentabelle für das Training der Beschleunigungsleistung?",
+     "options": [
+      "3–4 Serien mit 3 Wiederholungen",
+      "1–5 Serien mit 8–15 Wiederholungen",
+      "2–4 Serien mit 4–12 Wiederholungen",
+      "Je 1 Serie, etwa 5 × 75 m"
+     ],
+     "answer": 0,
+     "answer_label": "A (3–4 Serien mit 3 Wiederholungen)",
+     "solution": [
+      "Beschleunigung: 3–4 Serien × 3 Wdh. (30–40 m), mindestens 4 min Pause zwischen den Serien.",
+      "1–5 × 8–15 gilt für Reaktion, 2–4 × 4–12 für zyklische Schnelligkeit, je 1 Serie für Schnelligkeitsausdauer."
+     ]
+    },
+    {
+     "num": 17,
+     "stem": [],
+     "question": "In welchem Bereich arbeitet man laut Methodentabelle mit unvollständigen Pausen?",
+     "options": [
+      "Reaktionsleistung",
+      "Schnelligkeitsausdauer",
+      "Beschleunigungsleistung",
+      "Zyklische Schnelligkeitsleistung"
+     ],
+     "answer": 1,
+     "answer_label": "B (Schnelligkeitsausdauer)",
+     "solution": [
+      "Sonst gilt die Wiederholungsmethode mit vollständigen Pausen. Bei der Schnelligkeitsausdauer soll gerade der Ermüdungswiderstand trainiert werden."
+     ]
+    },
+    {
+     "num": 18,
+     "stem": [],
+     "question": "Was sind supramaximale Läufe?",
+     "options": [
+      "Läufe gegen Widerstand, etwa mit Schlitten",
+      "Läufe, die schneller sind als aus eigener Kraft möglich, etwa bergab oder mit Zugunterstützung",
+      "Läufe über eine längere Strecke als die Wettkampfdistanz",
+      "Läufe mit wechselndem Tempo"
+     ],
+     "answer": 1,
+     "answer_label": "B (Läufe, die schneller sind als aus eigener Kraft möglich, etwa bergab oder mit Zugunterstützung)",
+     "solution": [
+      "Sie dienen der Bewegungsschnelligkeit. Schlittenläufe sind Widerstandsläufe (Beschleunigung), längere Strecken sind Überdistanzsprints (Schnelligkeitsausdauer), Tempowechsel heißt Tempowechsellauf."
+     ]
+    },
+    {
+     "num": 19,
+     "stem": [],
+     "question": "Welche Aussage widerspricht den Grundsätzen des Schnelligkeitstrainings (TL 103.2)?",
+     "options": [
+      "Vorher 15 bis 20 Minuten intensiv aufwärmen",
+      "Hoch motiviert und konzentriert üben",
+      "Die Ergebnisse ständig zurückmelden",
+      "Schnelligkeit vor allem im ermüdeten Zustand üben, um Wettkampfbedingungen zu simulieren"
+     ],
+     "answer": 3,
+     "answer_label": "D (Schnelligkeit vor allem im ermüdeten Zustand üben, um Wettkampfbedingungen zu simulieren)",
+     "solution": [
+      "Grundsätze: erholter Zustand; intensives Aufwärmen 15–20 min; genaue Technik; Motivation und Konzentration; ständige Rückmeldung.",
+      "Training im ermüdeten Zustand widerspricht schon der Definition (ermüdungsfrei)."
+     ]
+    },
+    {
+     "num": 20,
+     "stem": [],
+     "question": "Wo liegt laut Buch der Schwerpunkt des Schnelligkeitstrainings im Sportspiel?",
+     "options": [
+      "Bei der Beschleunigung: explosive Antritte, Richtungswechsel, Sprints mit und ohne Ball",
+      "Bei der Frequenzschnelligkeit über 100 m",
+      "Bei der isolierten Einfachreaktion auf den Startschuss",
+      "Bei der Schnelligkeitsausdauer über 800 m"
+     ],
+     "answer": 0,
+     "answer_label": "A (Bei der Beschleunigung: explosive Antritte, Richtungswechsel, Sprints mit und ohne Ball)",
+     "solution": [
+      "Im Spiel wird Reaktion immer mit spieltypischen Techniken und mit Antizipation geschult. Oberbegriff ist die Handlungsschnelligkeit."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Test 4 · Lernen sportlicher Bewegung (Q3.1)",
+   "level": "Aufbau",
+   "minutes": 30,
+   "intro": null,
+   "items": [
+    {
+     "num": 1,
+     "stem": [],
+     "question": "Was nennt das Buch ein motorisches Programm?",
+     "options": [
+      "Die gedankliche Vorwegnahme der Bewegung",
+      "Die Rückmeldung der Sinnesorgane nach der Bewegung",
+      "Einen schriftlichen Trainingsplan",
+      "Das Impulsmuster, das zur Muskelkontraktion führt"
+     ],
+     "answer": 3,
+     "answer_label": "D (Das Impulsmuster, das zur Muskelkontraktion führt)",
+     "solution": [
+      "Ablauf (BL S. 94): Bewegungsvorstellung → Muskelbefehle (motorisches Programm) → Ausführung → Rückmeldungen → Anpassung des Programms.",
+      "Die gedankliche Vorwegnahme ist die Bewegungsvorstellung."
+     ]
+    },
+    {
+     "num": 2,
+     "stem": [],
+     "question": "Was bedeutet motorisches Lernen?",
+     "options": [
+      "Durch Rückmeldungen und Erfahrung werden die motorischen Prozesse so verändert, dass die Soll-Ist-Abweichungen kleiner werden.",
+      "Eine Bewegung einmal fehlerfrei ausführen",
+      "Die Muskelmasse durch Training vergrößern",
+      "Eine Bewegung möglichst oft identisch wiederholen, ohne Rückmeldung"
+     ],
+     "answer": 0,
+     "answer_label": "A (Durch Rückmeldungen und Erfahrung werden die motorischen Prozesse so verändert, dass die Soll-Ist-Abweichungen kleiner werden.)",
+     "solution": [
+      "Die Änderungen werden im Gedächtnis gespeichert; die Bewegung gelingt koordinierter."
+     ]
+    },
+    {
+     "num": 3,
+     "stem": [],
+     "question": "Ein geübter Handballtorhüter nimmt die Arme nicht mehr schützend vors Gesicht. Welches Lernmodell passt?",
+     "options": [
+      "Klassische Konditionierung",
+      "Operante Konditionierung",
+      "Habituation",
+      "Lernen durch Einsicht"
+     ],
+     "answer": 2,
+     "answer_label": "C (Habituation)",
+     "solution": [
+      "Habituation = Reizgewöhnung: Der Schutzreflex auf einen wiederholten Reiz verschwindet."
+     ]
+    },
+    {
+     "num": 4,
+     "stem": [],
+     "question": "Nach einem schmerzhaften Sprung löst schon der Anblick des Bocks Angst aus. Welches Lernmodell beschreibt das?",
+     "options": [
+      "Habituation",
+      "Klassische Konditionierung",
+      "Lernen am Modell",
+      "Versuch-und-Irrtum-Lernen"
+     ],
+     "answer": 1,
+     "answer_label": "B (Klassische Konditionierung)",
+     "solution": [
+      "Ein neutraler Reiz (Bock) wird durch Erfahrung zum bedingten Reiz, der eine bedingte Reaktion (Angst) auslöst."
+     ]
+    },
+    {
+     "num": 5,
+     "stem": [],
+     "question": "Eine gelungene Rolle vorwärts wird gelobt, das Kind übt sie danach häufiger. Welches Modell passt?",
+     "options": [
+      "Klassische Konditionierung",
+      "Operante Konditionierung",
+      "Habituation",
+      "Lernen durch Einsicht"
+     ],
+     "answer": 1,
+     "answer_label": "B (Operante Konditionierung)",
+     "solution": [
+      "Verhalten wird durch Verstärkung (Erfolgserlebnis, Lob) häufiger."
+     ]
+    },
+    {
+     "num": 6,
+     "stem": [],
+     "question": "Eine Eiskunstläuferin zieht die Arme an, weil sie verstanden hat, dass sich dadurch das Massenträgheitsmoment verringert. Welches Lernmodell ist das?",
+     "options": [
+      "Lernen durch Einsicht",
+      "Lernen am Modell",
+      "Versuch-und-Irrtum-Lernen",
+      "Operante Konditionierung"
+     ],
+     "answer": 0,
+     "answer_label": "A (Lernen durch Einsicht)",
+     "solution": [
+      "Ein verstandener Zusammenhang wird gezielt angewandt. Querverbindung: Das ist angewandte Biomechanik (Impulserhaltung, Q1.2)."
+     ]
+    },
+    {
+     "num": 7,
+     "stem": [],
+     "question": "Welche Lernmodelle sind Reiz-Reaktions-Modelle?",
+     "options": [
+      "Habituation und Konditionierung",
+      "Lernen am Modell und Lernen durch Einsicht",
+      "Versuch-und-Irrtum-Lernen und Lernen durch Einsicht",
+      "Alle sechs Modelle gleichermaßen"
+     ],
+     "answer": 0,
+     "answer_label": "A (Habituation und Konditionierung)",
+     "solution": [
+      "Bei Imitation und Einsicht spielen Denkprozesse eine Rolle (BL S. 96–97)."
+     ]
+    },
+    {
+     "num": 8,
+     "stem": [],
+     "question": "Welcher Analysator dominiert in der Stufe der Grobkoordination?",
+     "options": [
+      "Der optische Analysator",
+      "Der kinästhetische Analysator",
+      "Der vestibuläre Analysator",
+      "Der akustische Analysator"
+     ],
+     "answer": 0,
+     "answer_label": "A (Der optische Analysator)",
+     "solution": [
+      "Grobkoordination: äußerer Regelkreis, Korrekturen fast nur visuell und oft zu spät.",
+      "In der Feinkoordination gewinnt der kinästhetische Analysator an Bedeutung."
+     ]
+    },
+    {
+     "num": 9,
+     "stem": [],
+     "question": "Was kennzeichnet die Stufe der Feinkoordination?",
+     "options": [
+      "Stabile Feinform auch unter wechselnden, schwierigen Bedingungen",
+      "Annähernd fehlerfreie Ausführung unter bekannten, günstigen Bedingungen",
+      "Grobform mit Stockungen beim Übergang zur Hauptphase",
+      "Bewegung wird nur in Gedanken geübt"
+     ],
+     "answer": 1,
+     "answer_label": "B (Annähernd fehlerfreie Ausführung unter bekannten, günstigen Bedingungen)",
+     "solution": [
+      "Unter erschwerten Bedingungen ist die Feinform noch instabil. Der innere Regelkreis und der kinästhetische Analysator werden wichtiger.",
+      "Stabile Feinform unter wechselnden Bedingungen ist Stufe 3 (situativ-variable Verfügbarkeit)."
+     ]
+    },
+    {
+     "num": 10,
+     "stem": [],
+     "question": "Welches Merkmal gehört zur Stufe der situativ-variablen Verfügbarkeit?",
+     "options": [
+      "Korrekturen erfolgen fast nur über das Sehen.",
+      "Die Bewegung gelingt nur unter günstigen Bedingungen.",
+      "Der Krafteinsatz ist nach Stärke und Zeitpunkt oft falsch.",
+      "Die Bewegung läuft automatisiert, die Aufmerksamkeit ist frei für Taktik."
+     ],
+     "answer": 3,
+     "answer_label": "D (Die Bewegung läuft automatisiert, die Aufmerksamkeit ist frei für Taktik.)",
+     "solution": [
+      "Stufe 3: hohe Präzision und Konstanz, Automatisierung, verbesserte Antizipation, alle Analysatoren effektiver."
+     ]
+    },
+    {
+     "num": 11,
+     "stem": [],
+     "question": "Welches Erscheinungsbild ist typisch für die Grobkoordination?",
+     "options": [
+      "Hohe Konstanz auch unter Gegnerdruck",
+      "Verbesserte Antizipation",
+      "Feinform unter bekannten Bedingungen",
+      "Stockungen besonders am Übergang von der Vorbereitungs- zur Hauptphase"
+     ],
+     "answer": 3,
+     "answer_label": "D (Stockungen besonders am Übergang von der Vorbereitungs- zur Hauptphase)",
+     "solution": [
+      "Dazu falscher Krafteinsatz, mangelhafte Kopplung, fehlender Fluss, schwache Konstanz. Ursache: unzureichende Verarbeitung afferenter Signale, keine brauchbare Bewegungsvorstellung.",
+      "Querverbindung: Das sind Mängel in den qualitativen Bewegungsmerkmalen (Q1.2)."
+     ]
+    },
+    {
+     "num": 12,
+     "stem": [],
+     "question": "Warum lässt sich das Bewegungsgefühl kaum verbal vermitteln?",
+     "options": [
+      "Es entsteht ausschließlich im Auge.",
+      "Es stammt aus dem kinästhetischen Analysator mit Rezeptoren in Muskeln, Sehnen und Gelenken.",
+      "Es ist bei allen Menschen gleich.",
+      "Es entsteht erst in der Stufe der Grobkoordination."
+     ],
+     "answer": 1,
+     "answer_label": "B (Es stammt aus dem kinästhetischen Analysator mit Rezeptoren in Muskeln, Sehnen und Gelenken.)",
+     "solution": [
+      "Der kinästhetische Analysator meldet Stellung und Bewegung des eigenen Körpers. Diese Information muss der Lernende selbst erfahren."
+     ]
+    },
+    {
+     "num": 13,
+     "stem": [],
+     "question": "Welche Merkmale beschreiben die deduktive Vermittlung?",
+     "options": [
+      "Normsuchend, selbstständig, Umwege werden in Kauf genommen",
+      "Offene Aufgabe, nur das Ziel ist vorgegeben",
+      "Normorientiert, lehrerzentriert, effizient; Üben am vorgegebenen Leitbild",
+      "Spielen lernt man durch Spielen"
+     ],
+     "answer": 2,
+     "answer_label": "C (Normorientiert, lehrerzentriert, effizient; Üben am vorgegebenen Leitbild)",
+     "solution": [
+      "Deduktiv: genauer Bewegungsablauf als Leitbild (Anweisung, Demonstration, Bildreihe), Üben mit Korrektur. Beispiel: Überkopf-Clear nach Bildreihe.",
+      "Normsuchend und offene Aufgabe kennzeichnen die induktive Vermittlung."
+     ]
+    },
+    {
+     "num": 14,
+     "stem": [],
+     "question": "Die Lehrkraft sagt nur: „Spielt den Ball hoch und weit nach hinten.“ Welches Vorgehen ist das?",
+     "options": [
+      "Deduktive Vermittlung",
+      "Induktive Vermittlung",
+      "Analytisch-synthetische Methode",
+      "Methode der verminderten Lernhilfe"
+     ],
+     "answer": 1,
+     "answer_label": "B (Induktive Vermittlung)",
+     "solution": [
+      "Induktiv: offene Bewegungsaufgabe, Ausprobieren, gemeinsames Herausstellen der besten Lösung, dann Üben. Passt zum Sammeln von Bewegungserfahrung."
+     ]
+    },
+    {
+     "num": 15,
+     "stem": [],
+     "question": "Wie vereinfacht die Ganzheitsmethode eine Bewegung?",
+     "options": [
+      "Durch Zerlegung in Teile, die isoliert geübt werden",
+      "Durch Verkürzung der Programmlänge",
+      "Durch Verringerung der Programmbreite",
+      "Durch Parameterveränderung, etwa mit einer leichteren Kugel"
+     ],
+     "answer": 3,
+     "answer_label": "D (Durch Parameterveränderung, etwa mit einer leichteren Kugel)",
+     "solution": [
+      "Parameterveränderung: langsamer (Speerwurf aus dem Angehen), längere Bewegungsdauer (Minitrampolin), weniger Kraft (leichtere Kugel). Struktur und Rhythmus bleiben erhalten.",
+      "Programmlänge und Programmbreite gehören zur analytisch-synthetischen Methode."
+     ]
+    },
+    {
+     "num": 16,
+     "stem": [],
+     "question": "Beim Schwimmen werden Beinschlag und Armzug getrennt geübt. Wie heißt diese Vereinfachung?",
+     "options": [
+      "Verringerung der Programmbreite",
+      "Verkürzung der Programmlänge",
+      "Parameterveränderung",
+      "Graduelle Annäherung"
+     ],
+     "answer": 0,
+     "answer_label": "A (Verringerung der Programmbreite)",
+     "solution": [
+      "Programmbreite: gleichzeitig ablaufende Teile werden getrennt. Programmlänge: nacheinander ablaufende Phasen werden verkürzt (Lattenüberquerung vom Kasten)."
+     ]
+    },
+    {
+     "num": 17,
+     "stem": [],
+     "question": "Wann ist die Zergliederung einer Bewegung nach Roth lernwirksam?",
+     "options": [
+      "Bei allen Würfen und Stößen",
+      "Immer dann, wenn Anfänger lernen",
+      "Nur wenn der Rhythmus der Gesamtbewegung verloren geht",
+      "Wenn die Teile gut isolierbar sind und keine engen Wechselwirkungen bestehen"
+     ],
+     "answer": 3,
+     "answer_label": "D (Wenn die Teile gut isolierbar sind und keine engen Wechselwirkungen bestehen)",
+     "solution": [
+      "Zergliederung greift in die innere Struktur ein; Rhythmus geht verloren, das Zusammensetzen ist schwierig. Deshalb ist sie bei Würfen und Stößen problematisch."
+     ]
+    },
+    {
+     "num": 18,
+     "stem": [],
+     "question": "Handstützüberschlag zunächst vom Kasten, dann wird die Höhe schrittweise bis zum Boden abgebaut. Welches Prinzip der Übungsreihe ist das?",
+     "options": [
+      "Graduelle Annäherung",
+      "Aufgliederung in funktionelle Teileinheiten",
+      "Verminderte Lernhilfe",
+      "Konfrontationsmethode"
+     ],
+     "answer": 2,
+     "answer_label": "C (Verminderte Lernhilfe)",
+     "solution": [
+      "Verminderte Lernhilfe folgt der Ganzheitsmethode: Der Ablauf bleibt nahezu gleich, die Hilfe wird schrittweise abgebaut."
+     ]
+    },
+    {
+     "num": 19,
+     "stem": [],
+     "question": "Kugelstoß: Standstoß, seitliches Angehen, Rückwärtsgehen, Angleiten. Welches Prinzip der Übungsreihe ist das?",
+     "options": [
+      "Verminderte Lernhilfe",
+      "Aufgliederung in funktionelle Teileinheiten",
+      "Graduelle Annäherung",
+      "Verringerung der Programmbreite"
+     ],
+     "answer": 2,
+     "answer_label": "C (Graduelle Annäherung)",
+     "solution": [
+      "Von der Grundform aus wird die Struktur schrittweise verändert, bis die Zielform erreicht ist (BL S. 102)."
+     ]
+    },
+    {
+     "num": 20,
+     "stem": [],
+     "question": "Was kennzeichnet die spielgemäße Methode nach Dietrich?",
+     "options": [
+      "Erst Technik, dann Taktik, das Zielspiel kommt am Ende",
+      "Sofort das Zielspiel ohne Vereinfachung",
+      "Eine Spielreihe als Hauptstraße, Übungsreihen für Techniken als Nebenstraßen",
+      "Ausschließlich isolierte Technikübungen"
+     ],
+     "answer": 2,
+     "answer_label": "C (Eine Spielreihe als Hauptstraße, Übungsreihen für Techniken als Nebenstraßen)",
+     "solution": [
+      "Spielfähigkeit steht von Anfang an im Vordergrund. Volleyball: Ball über die Schnur → mit Auffangen → 3 gegen 3 / 4 gegen 4 → Zielspiel; Nebenstraßen: Pritschen, Baggern, Aufschlag, Schmettern, Blocken.",
+      "Erst Technik, dann Taktik ist die Zergliederungsmethode; sofort Zielspiel ist die reine Konfrontationsmethode."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Test 5 · Operatoren und Querverbindungen auf Klausurniveau",
+   "level": "Klausurniveau",
+   "minutes": 30,
+   "intro": null,
+   "items": [
+    {
+     "num": 1,
+     "stem": [],
+     "question": "Was verlangt der Operator „erklären“?",
+     "options": [
+      "Informationen ohne Kommentar zusammentragen",
+      "Einen Sachverhalt über Modelle, Prinzipien oder Regeln in einen Begründungszusammenhang stellen",
+      "Einen Sachverhalt strukturiert in eigenen Worten darlegen, ohne zu deuten",
+      "Eine begründete Einschätzung auf Basis von Kriterien abgeben"
+     ],
+     "answer": 1,
+     "answer_label": "B (Einen Sachverhalt über Modelle, Prinzipien oder Regeln in einen Begründungszusammenhang stellen)",
+     "solution": [
+      "Erklären ist AFB II. Typischer Fehler: nur beschreiben, das „weil“ fehlt.",
+      "Zusammentragen = nennen; strukturiert darlegen = beschreiben; Einschätzung nach Kriterien = beurteilen."
+     ]
+    },
+    {
+     "num": 2,
+     "stem": [],
+     "question": "Du sollst eine Bildreihe beschreiben. Was ist der typische Fehler?",
+     "options": [
+      "Fachbegriffe zu verwenden",
+      "Die Bewegung chronologisch zu gliedern",
+      "Schon zu deuten oder zu bewerten",
+      "Bilder mit Nummern zu zitieren"
+     ],
+     "answer": 2,
+     "answer_label": "C (Schon zu deuten oder zu bewerten)",
+     "solution": [
+      "Beschreiben (AFB I–II) heißt strukturiert und fachsprachlich darlegen. Deutung und Bewertung gehören in spätere Teilaufgaben."
+     ]
+    },
+    {
+     "num": 3,
+     "stem": [],
+     "question": "Was verlangt der Operator „erörtern“?",
+     "options": [
+      "Pro- und Kontra-Argumente auflisten, ohne zu entscheiden",
+      "Material nacherzählen",
+      "Nur die eigene Meinung darlegen",
+      "Pro und Kontra abwägen und zu einem eigenen, begründeten Urteil kommen"
+     ],
+     "answer": 3,
+     "answer_label": "D (Pro und Kontra abwägen und zu einem eigenen, begründeten Urteil kommen)",
+     "solution": [
+      "Bauplan: Problem klären → Kriterien → Pro → Kontra → Gewichtung → Urteil, das aus der Gewichtung folgt.",
+      "Eine Erörterung ohne Urteil verliert im AFB III die meisten Punkte."
+     ]
+    },
+    {
+     "num": 4,
+     "stem": [],
+     "question": "Was verlangt „bewerten“ zusätzlich zu „beurteilen“?",
+     "options": [
+      "Die eigenen Maßstäbe offenzulegen",
+      "Auf Fachwissen zu verzichten",
+      "Nur Gemeinsamkeiten zu nennen",
+      "Keine Kriterien zu verwenden"
+     ],
+     "answer": 0,
+     "answer_label": "A (Die eigenen Maßstäbe offenzulegen)",
+     "solution": [
+      "Beurteilen: begründete Einschätzung nach Kriterien und Fachwissen. Bewerten / Stellung nehmen: dasselbe, und der eigene Maßstab wird ausdrücklich genannt."
+     ]
+    },
+    {
+     "num": 5,
+     "stem": [],
+     "question": "„Untersuchen Sie den Angriffsschlag hinsichtlich biomechanischer Prinzipien.“ Welcher Anforderungsbereich steht im Vordergrund?",
+     "options": [
+      "AFB II: Theorie auf das Material anwenden",
+      "AFB I: Material nur wiedergeben",
+      "AFB III: eigenes Konzept entwickeln",
+      "Kein Anforderungsbereich, es ist eine Wissensfrage"
+     ],
+     "answer": 0,
+     "answer_label": "A (AFB II: Theorie auf das Material anwenden)",
+     "solution": [
+      "AFB II = Reorganisation und Transfer. Pro Prinzip gehören in die Antwort: Name, Kern in einem Satz, Stelle in der Bewegung, Wirkung auf die Leistung."
+     ]
+    },
+    {
+     "num": 6,
+     "stem": [],
+     "question": "Welche physiologische Grundlage erklärt die beobachtbare Bewegungskopplung und den Bewegungsfluss?",
+     "options": [
+      "Die Verteilung von ST- und FT-Fasern",
+      "Die intermuskuläre Koordination (Zusammenspiel von Agonist und Antagonist)",
+      "Die Kapillarisierung",
+      "Das Herzminutenvolumen"
+     ],
+     "answer": 1,
+     "answer_label": "B (Die intermuskuläre Koordination (Zusammenspiel von Agonist und Antagonist))",
+     "solution": [
+      "Querverbindung Q2.3 ↔ Q1.2: Wenn Antagonisten rechtzeitig gehemmt werden, wirken Teilbewegungen flüssig und gut gekoppelt."
+     ]
+    },
+    {
+     "num": 7,
+     "stem": [],
+     "question": "Im KAR-Modell senkst du für Anfänger den Komplexitätsdruck. Welcher methodischen Maßnahme aus Q3.1 entspricht das?",
+     "options": [
+      "Parameterveränderung durch langsameres Tempo",
+      "Verkürzung der Programmlänge oder Verringerung der Programmbreite",
+      "Deduktive Vermittlung nach Bildreihe",
+      "Konfrontation mit dem Zielspiel"
+     ],
+     "answer": 1,
+     "answer_label": "B (Verkürzung der Programmlänge oder Verringerung der Programmbreite)",
+     "solution": [
+      "Komplexitätsdruck = viele Teilbewegungen nacheinander oder gleichzeitig. Weniger Teile nacheinander = Programmlänge; weniger Teile gleichzeitig = Programmbreite.",
+      "Zeitdruck herausnehmen entspricht dagegen eher einer Parameterveränderung."
+     ]
+    },
+    {
+     "num": 8,
+     "stem": [],
+     "question": "Welche Fähigkeiten setzt die Lernstufe der situativ-variablen Verfügbarkeit besonders voraus?",
+     "options": [
+      "Maximalkraft und Kraftausdauer",
+      "Umstellungs- und Antizipationsfähigkeit",
+      "Nur die Gleichgewichtsfähigkeit",
+      "Langzeitausdauer"
+     ],
+     "answer": 1,
+     "answer_label": "B (Umstellungs- und Antizipationsfähigkeit)",
+     "solution": [
+      "Stufe 3 heißt: Die Technik gelingt auch, wenn sich die Situation ändert. Das verbindet Q3.1 mit Q1.1 (Umstellung) und Q2.3 (Antizipation, Handlungsschnelligkeit im Spiel)."
+     ]
+    },
+    {
+     "num": 9,
+     "stem": [],
+     "question": "Ein Anfänger zeigt beim Korbleger Stockungen und falsch dosierten Krafteinsatz. In welchen qualitativen Merkmalen zeigen sich die Mängel?",
+     "options": [
+      "Bewegungsumfang und Bewegungsharmonie",
+      "Bewegungstempo und Bewegungskonstanz",
+      "In keinem, das sind konditionelle Mängel",
+      "Bewegungsfluss und Bewegungsstärke"
+     ],
+     "answer": 3,
+     "answer_label": "D (Bewegungsfluss und Bewegungsstärke)",
+     "solution": [
+      "Stockungen = gestörter Fluss; falscher Krafteinsatz = Bewegungsstärke. Das ist das Erscheinungsbild der Grobkoordination (Q3.1 ↔ Q1.2)."
+     ]
+    },
+    {
+     "num": 10,
+     "stem": [],
+     "question": "Wie gestaltest du die Belastungsnormative im Schnelligkeitstraining?",
+     "options": [
+      "Niedrige Intensität, hoher Umfang, kurze Pausen",
+      "Hohe Intensität, geringer Umfang, vollständige Pausen",
+      "Mittlere Intensität, hoher Umfang, keine Pausen",
+      "Hohe Intensität, hoher Umfang, unvollständige Pausen"
+     ],
+     "answer": 1,
+     "answer_label": "B (Hohe Intensität, geringer Umfang, vollständige Pausen)",
+     "solution": [
+      "Das ist die Wiederholungsmethode. Sie folgt aus der Wechselwirkung von Umfang und Intensität (Q1.1) und aus der Definition der Schnelligkeit (ermüdungsfrei).",
+      "Ausnahme: Schnelligkeitsausdauer mit unvollständigen Pausen."
+     ]
+    },
+    {
+     "num": 11,
+     "stem": [],
+     "question": "Warum soll Schnelligkeitstraining im erholten Zustand stattfinden?",
+     "options": [
+      "Schnelligkeit ist als ermüdungsfreie Leistung definiert, und ein Reiz bei noch bestehender Ermüdung summiert diese auf.",
+      "Weil Ermüdung die Reaktionszeit genetisch verändert",
+      "Weil sonst die Superkompensation zu früh einsetzt",
+      "Weil erholte Muskeln mehr ST-Fasern besitzen"
+     ],
+     "answer": 0,
+     "answer_label": "A (Schnelligkeit ist als ermüdungsfreie Leistung definiert, und ein Reiz bei noch bestehender Ermüdung summiert diese auf.)",
+     "solution": [
+      "Querverbindung Q2.3 ↔ Q1.1: Definition (ermüdungsfrei) und Superkompensation (Reiz nach der Erholung) stützen sich gegenseitig."
+     ]
+    },
+    {
+     "num": 12,
+     "stem": [],
+     "question": "Welches biomechanische Prinzip steckt hinter dem Beispiel „Lernen durch Einsicht“ bei der Pirouette?",
+     "options": [
+      "Anfangskraft",
+      "Optimaler Beschleunigungsweg",
+      "Impulserhaltung (Drehimpuls)",
+      "Gegenwirkung"
+     ],
+     "answer": 2,
+     "answer_label": "C (Impulserhaltung (Drehimpuls))",
+     "solution": [
+      "Arme anziehen verkleinert das Massenträgheitsmoment; bei gleichem Drehimpuls dreht man schneller. Dasselbe gilt für den Trampolinsalto."
+     ]
+    },
+    {
+     "num": 13,
+     "stem": [],
+     "question": "Mit welchen biomechanischen Prinzipien lässt sich eine gute Beschleunigungsleistung erklären?",
+     "options": [
+      "Impulserhaltung und Gegenwirkung in der Flugphase",
+      "Nur mit dem Reizschwellengesetz",
+      "Anfangskraft, optimaler Beschleunigungsweg und zeitliche Koordination der Teilimpulse",
+      "Mit der Ergebnisbeziehung zwischen den Phasen"
+     ],
+     "answer": 2,
+     "answer_label": "C (Anfangskraft, optimaler Beschleunigungsweg und zeitliche Koordination der Teilimpulse)",
+     "solution": [
+      "Querverbindung Q2.3 ↔ Q1.2. Buchbeispiele: Countermovementjump (Anfangskraft, optimaler Weg) und Speerwurf (Teilimpulse)."
+     ]
+    },
+    {
+     "num": 14,
+     "stem": [],
+     "question": "Was bedeutet die genetisch festgelegte Fasertypverteilung für das Training?",
+     "options": [
+      "Schnelligkeit ist deshalb überhaupt nicht trainierbar.",
+      "Durch Training lassen sich ST- in FT-Fasern beliebig umwandeln.",
+      "Sie spielt für Sprinter keine Rolle.",
+      "Sie begrenzt die Schnelligkeit; trainierbar bleiben Koordination, Kraft und Technik."
+     ],
+     "answer": 3,
+     "answer_label": "D (Sie begrenzt die Schnelligkeit; trainierbar bleiben Koordination, Kraft und Technik.)",
+     "solution": [
+      "Die Leitfaden-Brücke „Fasertypen ↔ Trainierbarkeit“: Man trainiert die beeinflussbaren Faktoren, etwa intra- und intermuskuläre Koordination und Schnellkraft."
+     ]
+    },
+    {
+     "num": 15,
+     "stem": [],
+     "question": "Welcher Begriff gehört zum Modell von Göhner und nicht zu Meinel und Schnabel?",
+     "options": [
+      "Hauptphase",
+      "Zwischenphase",
+      "Ergebnisbeziehung",
+      "Hauptfunktionsphase"
+     ],
+     "answer": 3,
+     "answer_label": "D (Hauptfunktionsphase)",
+     "solution": [
+      "Hauptphase, Zwischenphase und Ergebnisbeziehung stammen von Meinel/Schnabel. Die Modelle zu vermischen ist ein typischer Klausurfehler."
+     ]
+    },
+    {
+     "num": 16,
+     "stem": [],
+     "question": "Ist die analytisch-synthetische Methode für Kugelstoß-Anfänger gut geeignet?",
+     "options": [
+      "Ja, Würfe und Stöße lassen sich immer gut zerlegen.",
+      "Ja, weil Anfänger grundsätzlich nur Teile lernen können.",
+      "Eher nicht: Die Teile hängen eng zusammen, der Rhythmus ginge verloren; besser ist eine graduelle Annäherung.",
+      "Nein, Kugelstoß darf nur induktiv vermittelt werden."
+     ],
+     "answer": 2,
+     "answer_label": "C (Eher nicht: Die Teile hängen eng zusammen, der Rhythmus ginge verloren; besser ist eine graduelle Annäherung.)",
+     "solution": [
+      "Nach Roth ist Zergliederung nur bei gut isolierbaren Teilen lernwirksam. Die Methode muss immer mit Lernstufe, Bewegungsstruktur und Zielgruppe begründet werden."
+     ]
+    },
+    {
+     "num": 17,
+     "stem": [],
+     "question": "Welche Reihenfolge entspricht dem Bauplan einer Erörterung?",
+     "options": [
+      "Problem klären, Kriterien, Pro, Kontra, Gewichtung, Urteil",
+      "Urteil, Pro, Kontra, Kriterien",
+      "Pro, Kontra, Urteil ohne Gewichtung",
+      "Kriterien, Urteil, Problem klären, Pro"
+     ],
+     "answer": 0,
+     "answer_label": "A (Problem klären, Kriterien, Pro, Kontra, Gewichtung, Urteil)",
+     "solution": [
+      "Das Urteil muss aus der Gewichtung folgen; gegebenenfalls mit Bedingung („gilt, sofern …“)."
+     ]
+    },
+    {
+     "num": 18,
+     "stem": [],
+     "question": "Welcher Lernstufe ordnet das Buch die deduktive Vermittlung vor allem zu?",
+     "options": [
+      "Dem Sammeln erster Bewegungserfahrung",
+      "Der Grobkoordination ausschließlich",
+      "Keiner Lernstufe",
+      "Der Feinkoordination"
+     ],
+     "answer": 3,
+     "answer_label": "D (Der Feinkoordination)",
+     "solution": [
+      "Deduktiv = Korrektur am Leitbild, passt zur Feinkoordination. Induktiv passt zum Sammeln von Bewegungserfahrung und teils zur Grobkoordination."
+     ]
+    },
+    {
+     "num": 19,
+     "stem": [],
+     "question": "Ein Mitschüler schreibt: „Die Belastungsdichte gibt an, wie oft pro Woche trainiert wird.“ Wie beurteilst du die Aussage?",
+     "options": [
+      "Richtig, Dichte und Häufigkeit sind dasselbe.",
+      "Richtig, aber nur im Krafttraining.",
+      "Falsch: Das ist die Häufigkeit; Dichte ist das Verhältnis von Belastung und Erholung.",
+      "Falsch: Das ist die Dauer."
+     ],
+     "answer": 2,
+     "answer_label": "C (Falsch: Das ist die Häufigkeit; Dichte ist das Verhältnis von Belastung und Erholung.)",
+     "solution": [
+      "Diese Verwechslung steht in der Liste der typischen Fehler."
+     ]
+    },
+    {
+     "num": 20,
+     "stem": [],
+     "question": "Welche Querverbindung besteht zwischen den Lernstufen und dem KAR-Modell?",
+     "options": [
+      "Die Verlagerung vom optischen zum kinästhetischen Analysator betrifft die Informationsanforderungen des KAR-Modells.",
+      "Jede Lernstufe entspricht genau einer Druckbedingung.",
+      "Das KAR-Modell beschreibt die Lernstufen der Kondition.",
+      "Es gibt keine Verbindung."
+     ],
+     "answer": 0,
+     "answer_label": "A (Die Verlagerung vom optischen zum kinästhetischen Analysator betrifft die Informationsanforderungen des KAR-Modells.)",
+     "solution": [
+      "Im KAR-Modell sind die Analysatoren (optisch, akustisch, taktil, kinästhetisch, vestibulär) die Informationsanforderungen. Beim Lernen verschiebt sich, welcher Analysator die Bewegung regelt."
+     ]
+    }
+   ]
+  }
+ ]
+}

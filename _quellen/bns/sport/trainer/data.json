@@ -1,0 +1,1293 @@
+{
+ "key": "bns-sport-trainer",
+ "label": "Sport · Lerntrainer",
+ "eyebrow": "BNS Abiturtraining · Sport",
+ "description": "Elf Missionen von Belastungsnormativen bis zur spielgemäßen Methode. Sammle XP, halte deine Combo, schalte Missionen frei und hol dir Abzeichen.",
+ "ranks": [
+  {
+   "xp": 0,
+   "name": "Einsteiger"
+  },
+  {
+   "xp": 200,
+   "name": "Aufwärmer"
+  },
+  {
+   "xp": 450,
+   "name": "Techniker"
+  },
+  {
+   "xp": 800,
+   "name": "Athlet"
+  },
+  {
+   "xp": 1200,
+   "name": "Leistungssportler"
+  },
+  {
+   "xp": 1700,
+   "name": "Kaderathlet"
+  },
+  {
+   "xp": 2400,
+   "name": "Sportwissenschaftler"
+  }
+ ],
+ "missions": [
+  {
+   "id": "belastung",
+   "icon": "🏋️",
+   "title": "Reiz und Anpassung",
+   "subtitle": "Kondition, Belastungsnormative, Reizschwelle, Superkompensation",
+   "briefing": [
+    "**Kondition** = körperliche Leistungsvoraussetzungen (lat. condicio). Strukturmodell: Ausdauer, Kraft, Schnelligkeit, Beweglichkeit, koordinative Fähigkeiten.",
+    "**Fünf Belastungsnormative:** Umfang, Dauer, Dichte (Belastung zu Erholung), Häufigkeit, Intensität.",
+    "**Reizschwelle:** unterschwellig = Abbau, leicht = Erhaltung, stark = Verbesserung, zu stark = Schädigung.",
+    "**Superkompensation:** nächster Reiz in die Phase des erhöhten Niveaus. Zu früh = Übertraining, zu spät = verpufft."
+   ],
+   "questions": [
+    {
+     "q": "Was bedeutet lat. condicio?",
+     "a": "Beschaffenheit, Zustand",
+     "w": [
+      "Ausdauer",
+      "Bewegung",
+      "Wettkampf"
+     ],
+     "info": "Kondition meint die körperlichen Leistungsvoraussetzungen, nicht nur Ausdauer."
+    },
+    {
+     "q": "Belastungsdichte ist …",
+     "a": "das Verhältnis von Belastung und Erholung.",
+     "w": [
+      "die Zahl der Einheiten pro Woche.",
+      "die Höhe des Gewichts.",
+      "die Zeit pro Einheit."
+     ],
+     "info": "Einheiten pro Woche = Häufigkeit. Typischer Fehler!"
+    },
+    {
+     "q": "Drei Trainingstage pro Woche beschreiben die …",
+     "a": "Häufigkeit",
+     "w": [
+      "Dichte",
+      "Intensität",
+      "Dauer"
+     ],
+     "info": "Häufigkeit = Anzahl der Einheiten pro Tag, Woche oder Monat."
+    },
+    {
+     "q": "Laufgeschwindigkeit ist ein Maß für die …",
+     "a": "Intensität",
+     "w": [
+      "Dichte",
+      "Häufigkeit",
+      "Dauer"
+     ],
+     "info": "Intensität: Herzfrequenz, Watt, Gewicht, Geschwindigkeit."
+    },
+    {
+     "q": "Hohe Intensität geht nur mit …",
+     "a": "geringem Umfang.",
+     "w": [
+      "hohem Umfang.",
+      "kurzen Pausen.",
+      "hoher Häufigkeit."
+     ],
+     "info": "Umfang und Intensität stehen in Wechselwirkung (Musterlösung der Lehrkraft)."
+    },
+    {
+     "q": "Ein unterschwelliger Reiz führt zu …",
+     "a": "Abbau.",
+     "w": [
+      "Erhaltung.",
+      "Verbesserung.",
+      "Verletzung."
+     ],
+     "info": "Reizschwellengesetz, Folie 6."
+    },
+    {
+     "q": "Ein überschwellig starker Reiz führt zu …",
+     "a": "Verbesserung.",
+     "w": [
+      "Erhaltung.",
+      "Abbau.",
+      "keinem Effekt."
+     ],
+     "info": "Zu stark wäre Schädigung."
+    },
+    {
+     "q": "Der nächste Reiz kommt zu spät. Folge?",
+     "a": "Der Effekt verpufft.",
+     "w": [
+      "Übertraining",
+      "Doppelte Superkompensation",
+      "Verletzung"
+     ],
+     "info": "Das Niveau ist schon wieder auf den Ausgangswert gesunken."
+    },
+    {
+     "q": "Welcher Faktor ist endogen?",
+     "a": "Trainingszustand",
+     "w": [
+      "Ernährung",
+      "Massage",
+      "Eistonne"
+     ],
+     "info": "Endogen: Alter, Geschlecht, Trainingszustand. Exogen: Ernährung, Alkohol, Nikotin, Eistonne, Massagen."
+    },
+    {
+     "q": "Was folgt daraus, dass die Reizschwelle mit dem Training steigt?",
+     "a": "Progressive Belastungssteigerung",
+     "w": [
+      "Training einstellen",
+      "Immer gleiche Reize setzen",
+      "Nur noch Ausdauer trainieren"
+     ],
+     "info": "Was früher stark war, wirkt später nur noch erhaltend."
+    }
+   ]
+  },
+  {
+   "id": "herz",
+   "icon": "❤️",
+   "title": "Das Sportherz",
+   "subtitle": "Herz-Kreislauf-System und Anpassungen",
+   "briefing": [
+    "**Systole:** Herz kontrahiert und pumpt. **Diastole:** Herz entspannt, Blut strömt nach.",
+    "**Arterien** führen vom Herzen weg, **Venen** zum Herzen hin. Großer Kreislauf = Körperkreislauf, kleiner = Lungenkreislauf.",
+    "**Funktionell:** höheres Herzminutenvolumen, bessere Blutumverteilung, Kapillarisierung.",
+    "**Morphologisch:** Herzvergrößerung (etwa 300 g → 500 g) durch Dilatation und Hypertrophie, höherer Sauerstoffpuls, mehr Herzkranzgefäße."
+   ],
+   "questions": [
+    {
+     "q": "Wie heißt die Phase, in der das Herz Blut auswirft?",
+     "a": "Systole",
+     "w": [
+      "Diastole",
+      "Dilatation",
+      "Fibrinolyse"
+     ],
+     "info": "In der Diastole entspannt der Herzmuskel."
+    },
+    {
+     "q": "Venen führen Blut …",
+     "a": "zum Herzen hin.",
+     "w": [
+      "vom Herzen weg.",
+      "nur zur Lunge.",
+      "nur in die Beine."
+     ],
+     "info": "Die Richtung ist das sichere Unterscheidungsmerkmal."
+    },
+    {
+     "q": "Der kleine Kreislauf ist der …",
+     "a": "Lungenkreislauf.",
+     "w": [
+      "Körperkreislauf.",
+      "Pfortaderkreislauf.",
+      "Herzkranzkreislauf."
+     ],
+     "info": "Großer Kreislauf = Körperkreislauf."
+    },
+    {
+     "q": "Herzminutenvolumen = …",
+     "a": "Herzfrequenz × Schlagvolumen",
+     "w": [
+      "Schlagvolumen − Herzfrequenz",
+      "Blutdruck × Puls",
+      "Sauerstoffpuls × Puls"
+     ],
+     "info": "Es steigt bei Belastung, um den Nährstoffbedarf zu decken."
+    },
+    {
+     "q": "Erweiterung der Herzhöhlen heißt …",
+     "a": "Dilatation",
+     "w": [
+      "Hypertrophie",
+      "Kapillarisierung",
+      "Arbeitshypertonie"
+     ],
+     "info": "Hypertrophie = Dickenwachstum der Herzmuskelfasern."
+    },
+    {
+     "q": "Wie schwer wird ein Sportherz laut Folie etwa?",
+     "a": "Etwa 500 g",
+     "w": [
+      "Etwa 300 g",
+      "Etwa 1 000 g",
+      "Etwa 150 g"
+     ],
+     "info": "Ausgangswert etwa 300 g."
+    },
+    {
+     "q": "Was misst der Sauerstoffpuls?",
+     "a": "Sauerstoff pro Herzschlag",
+     "w": [
+      "Herzschläge pro Minute",
+      "Blutdruck in Ruhe",
+      "Sauerstoff im Muskel"
+     ],
+     "info": "Er steigt durch Ausdauertraining."
+    },
+    {
+     "q": "Blutdruckanstieg während der Belastung heißt …",
+     "a": "Arbeitshypertonie",
+     "w": [
+      "Dilatation",
+      "Fibrinolyse",
+      "Insulinsensitivität"
+     ],
+     "info": "Langfristig sinkt der Ruheblutdruck."
+    },
+    {
+     "q": "Was ist Fibrinolyse?",
+     "a": "Auflösung von Blutgerinnseln",
+     "w": [
+      "Bildung neuer Kapillaren",
+      "Fettspeicherung im Muskel",
+      "Senkung der Herzfrequenz"
+     ],
+     "info": "Gesundheitlicher Effekt, Folie 13."
+    },
+    {
+     "q": "Welche Anpassung ist funktionell?",
+     "a": "Selektive Durchblutung der Arbeitsmuskulatur",
+     "w": [
+      "Herzvergrößerung",
+      "Mehr Herzkranzgefäße",
+      "Hypertrophie der Herzfasern"
+     ],
+     "info": "Funktionell = Arbeitsweise, morphologisch = Gestalt."
+    }
+   ]
+  },
+  {
+   "id": "koordination",
+   "icon": "🤹",
+   "title": "Sieben Fähigkeiten",
+   "subtitle": "Koordination, Hirtz, Meinel/Schnabel/Blume, Training",
+   "briefing": [
+    "**Koordination:** Körperteile arbeiten zeitlich abgestimmt zusammen, die Bewegung läuft flüssig.",
+    "**Hirtz (5):** Gleichgewicht, kinästhetische Differenzierung, Orientierung, Rhythmisierung, Reaktion. **Meinel/Schnabel/Blume** ergänzen Umstellung und Kopplung.",
+    "**Steuerungsfähigkeit** und **Anpassungsfähigkeit** sind die allgemeinen koordinativen Fähigkeiten.",
+    "**Übungsprinzipien:** zielgerichtete Variation und Vielfältigkeit. **Stufen:** allgemein → sportartgerichtet → sportartspezifisch → Spezialtraining."
+   ],
+   "questions": [
+    {
+     "q": "Ball stoppen mit „Ballgefühl“ zeigt die …",
+     "a": "kinästhetische Differenzierungsfähigkeit.",
+     "w": [
+      "Rhythmisierungsfähigkeit.",
+      "Umstellungsfähigkeit.",
+      "Reaktionsfähigkeit."
+     ],
+     "info": "Teilbewegungen über den Bewegungssinn fein dosieren."
+    },
+    {
+     "q": "Rebound fangen und den freien Mitspieler finden zeigt die …",
+     "a": "Orientierungsfähigkeit.",
+     "w": [
+      "Gleichgewichtsfähigkeit.",
+      "Kopplungsfähigkeit.",
+      "Rhythmisierungsfähigkeit."
+     ],
+     "info": "Lage des Körpers in Bezug zu Ball und Mitspieler erkennen und verändern."
+    },
+    {
+     "q": "Hürdensprint verlangt vor allem …",
+     "a": "Rhythmisierungsfähigkeit.",
+     "w": [
+      "Umstellungsfähigkeit.",
+      "Differenzierungsfähigkeit.",
+      "Reaktionsfähigkeit."
+     ],
+     "info": "Rhythmus erfassen und motorisch umsetzen."
+    },
+    {
+     "q": "Kugelstoß: Angleiten, Rumpfrotation, Stoßarm verbinden =",
+     "a": "Kopplungsfähigkeit",
+     "w": [
+      "Orientierungsfähigkeit",
+      "Gleichgewichtsfähigkeit",
+      "Reaktionsfähigkeit"
+     ],
+     "info": "Teilkörperbewegungen zweckmäßig verbinden."
+    },
+    {
+     "q": "Wer ergänzte Umstellungs- und Kopplungsfähigkeit?",
+     "a": "Meinel, Schnabel und Blume",
+     "w": [
+      "Hirtz",
+      "Neumaier und Mechling",
+      "Göhner"
+     ],
+     "info": "Hirtz hatte fünf Fähigkeiten statistisch ermittelt."
+    },
+    {
+     "q": "Skifahren, wenn die Piste in Tiefschnee übergeht, verlangt …",
+     "a": "Anpassungsfähigkeit.",
+     "w": [
+      "Steuerungsfähigkeit.",
+      "Maximalkraft.",
+      "Frequenzschnelligkeit."
+     ],
+     "info": "Schnell mit neuen Situationen zurechtkommen."
+    },
+    {
+     "q": "Laufen mit Knieheben, Anfersen, kurzen und langen Schritten ist …",
+     "a": "zielgerichtete Variation.",
+     "w": [
+      "Vielfältigkeit.",
+      "Spezialtraining.",
+      "Konfrontationsmethode."
+     ],
+     "info": "Eine beherrschte Fertigkeit wird systematisch verändert."
+    },
+    {
+     "q": "Ganz neue oder erfundene Bewegungen üben =",
+     "a": "Vielfältigkeit",
+     "w": [
+      "Zielgerichtete Variation",
+      "Graduelle Annäherung",
+      "Wiederholungsmethode"
+     ],
+     "info": "Vielfältigkeit: viele verschiedene Bewegungen, ungewohnte Kombinationen."
+    },
+    {
+     "q": "Welche Stufe passt zur Grundschule?",
+     "a": "Allgemeines Koordinationstraining",
+     "w": [
+      "Koordinatives Spezialtraining",
+      "Sportartspezifisches Training",
+      "Hochleistungstraining"
+     ],
+     "info": "Vielfältig, sportartunspezifisch."
+    },
+    {
+     "q": "Ein allgemeiner Koordinationstest aus dem Buch heißt …",
+     "a": "Kastenbumerang-Lauf",
+     "w": [
+      "Harvard-Step-Test",
+      "Fallstab-Test",
+      "Hand-Tapping"
+     ],
+     "info": "Er prüft mehrere Fähigkeiten zugleich. Der Harvard-Step-Test ist laut Checkliste nicht Klausurstoff."
+    }
+   ]
+  },
+  {
+   "id": "kar",
+   "icon": "🎛️",
+   "title": "Am Mischpult",
+   "subtitle": "KAR-Modell: Informationsanforderungen und Druckbedingungen",
+   "briefing": [
+    "**KAR-Modell** (Neumaier/Mechling): beschreibt die **äußeren** Anforderungen einer Koordinationsaufgabe, nicht die Fähigkeiten der Person.",
+    "**Informationsanforderungen:** optisch, akustisch, taktil, kinästhetisch, vestibulär, dazu Gleichgewicht.",
+    "**Fünf Druckbedingungen (Lehrkraft):** Präzision, Zeit, Komplexität, Situation, Belastung. Die Gelbe Reihe teilt Belastung in physisch und psychisch und zählt sechs.",
+    "**Schieberegler:** Einen Regler verändern, die anderen gleich lassen, ergibt eine Übungsfolge mit klarem Schwerpunkt."
+   ],
+   "questions": [
+    {
+     "q": "Darts verlangt vor allem …",
+     "a": "Präzisionsdruck.",
+     "w": [
+      "Zeitdruck.",
+      "Situationsdruck.",
+      "Komplexitätsdruck."
+     ],
+     "info": "Ziel- oder Ausführungsgenauigkeit."
+    },
+    {
+     "q": "Elfmeterabwehr steht im Buch für …",
+     "a": "Zeitdruck.",
+     "w": [
+      "Präzisionsdruck.",
+      "Komplexitätsdruck.",
+      "Belastungsdruck."
+     ],
+     "info": "Aufgabe in kürzester Zeit lösen."
+    },
+    {
+     "q": "Eine Turnübung mit vielen Teilbewegungen erzeugt …",
+     "a": "Komplexitätsdruck.",
+     "w": [
+      "Situationsdruck.",
+      "Zeitdruck.",
+      "Belastungsdruck."
+     ],
+     "info": "Viele Teilbewegungen nacheinander oder gleichzeitig."
+    },
+    {
+     "q": "Wenden und Halsen beim Windsurfen erzeugt …",
+     "a": "Situationsdruck.",
+     "w": [
+      "Präzisionsdruck.",
+      "Komplexitätsdruck.",
+      "Zeitdruck."
+     ],
+     "info": "Veränderliche, komplexe Umgebung."
+    },
+    {
+     "q": "Wie viele Druckbedingungen zählt deine Lehrkraft?",
+     "a": "Fünf",
+     "w": [
+      "Sechs",
+      "Vier",
+      "Sieben"
+     ],
+     "info": "Sechs sind es in der Gelben Reihe, weil der Belastungsdruck geteilt wird."
+    },
+    {
+     "q": "Das Startsignal betrifft den …",
+     "a": "akustischen Analysator.",
+     "w": [
+      "taktilen Analysator.",
+      "vestibulären Analysator.",
+      "optischen Analysator."
+     ],
+     "info": "Weitere Beispiele: Zurufe, Musik im Eiskunstlauf."
+    },
+    {
+     "q": "Lageempfinden und Drehbewegungen meldet der …",
+     "a": "vestibuläre Analysator.",
+     "w": [
+      "kinästhetische Analysator.",
+      "akustische Analysator.",
+      "taktile Analysator."
+     ],
+     "info": "Gleichgewichtsorgan im Innenohr."
+    },
+    {
+     "q": "Ringen und Judo stellen vor allem … Anforderungen.",
+     "a": "taktile",
+     "w": [
+      "akustische",
+      "vestibuläre",
+      "optische"
+     ],
+     "info": "Druck und Berührung über die Haut."
+    },
+    {
+     "q": "Afferenz bedeutet …",
+     "a": "Rückmeldung zum Zentralnervensystem.",
+     "w": [
+      "Befehl an den Muskel.",
+      "Muskelkontraktion.",
+      "Ermüdung."
+     ],
+     "info": "Efferenz = Steuerbefehl vom ZNS zum Muskel."
+    },
+    {
+     "q": "Koordinative Fähigkeiten sind im Unterschied zum KAR-Modell …",
+     "a": "personeninterne Voraussetzungen.",
+     "w": [
+      "äußere Druckbedingungen.",
+      "Messwerte.",
+      "Trainingsmethoden."
+     ],
+     "info": "Fähigkeiten = Person; Druckbedingungen = Aufgabe. Nicht verwechseln."
+    }
+   ]
+  },
+  {
+   "id": "beschreibung",
+   "icon": "🔍",
+   "title": "Genau hinsehen",
+   "subtitle": "Bewegungsbeschreibung und qualitative Merkmale",
+   "briefing": [
+    "**Bewegungsbeschreibung:** Bezeichnung → Aktionsskizze → Verlaufsbeschreibung.",
+    "**Acht qualitative Merkmale:** Rhythmus, Kopplung, Fluss, Präzision, Umfang, Tempo, Stärke, Konstanz.",
+    "Umfang und Stärke sollen **optimal, nicht maximal** sein.",
+    "Alle Merkmale im optimalen Verhältnis = **Bewegungsharmonie** (ohne Maßeinheit)."
+   ],
+   "questions": [
+    {
+     "q": "„Anlaufen, unterlaufen, abspringen, steigen, floppen, landen“ ist eine …",
+     "a": "Aktionsskizze.",
+     "w": [
+      "Verlaufsbeschreibung.",
+      "Funktionsphasenanalyse.",
+      "Bildreihe."
+     ],
+     "info": "Auf das Wesentliche reduzierte Aufzählung."
+    },
+    {
+     "q": "Reihenfolge, Dynamik und beteiligte Körperteile gehören in die …",
+     "a": "Verlaufsbeschreibung.",
+     "w": [
+      "Aktionsskizze.",
+      "Bezeichnung.",
+      "Bewertung."
+     ],
+     "info": "Erklärungen sind erlaubt, wenn sie Fehler von Varianten abgrenzen."
+    },
+    {
+     "q": "Optimales Verhältnis von Spannung und Entspannung =",
+     "a": "Bewegungsrhythmus",
+     "w": [
+      "Bewegungsfluss",
+      "Bewegungskonstanz",
+      "Bewegungsumfang"
+     ],
+     "info": "Beispiel: gleichmäßiger Zyklus beim Rudern."
+    },
+    {
+     "q": "Der Kopf leitet die Delfinbewegung. Welches Merkmal?",
+     "a": "Bewegungskopplung",
+     "w": [
+      "Bewegungstempo",
+      "Bewegungspräzision",
+      "Bewegungsstärke"
+     ],
+     "info": "Steuerfunktion des Kopfes ist Teil der Kopplung."
+    },
+    {
+     "q": "Eckstoß, Heber, Stoppball zeigen die …",
+     "a": "Bewegungsstärke.",
+     "w": [
+      "Bewegungskonstanz.",
+      "Bewegungskopplung.",
+      "Bewegungsrhythmus."
+     ],
+     "info": "Dosierung des Krafteinsatzes, optimal statt maximal."
+    },
+    {
+     "q": "Eine nur angedeutete Finte wirkt nicht. Welches Merkmal ist zu klein?",
+     "a": "Bewegungsumfang",
+     "w": [
+      "Bewegungstempo",
+      "Bewegungsfluss",
+      "Bewegungskonstanz"
+     ],
+     "info": "Räumliche Ausdehnung, optimal nicht maximal."
+    },
+    {
+     "q": "Trittfrequenz beim Radfahren beschreibt das …",
+     "a": "Bewegungstempo.",
+     "w": [
+      "Bewegungsrhythmus.",
+      "Bewegungsumfang.",
+      "Bewegungsfluss."
+     ],
+     "info": "Bei zyklischen Bewegungen zeigt sich das Tempo in der Frequenz."
+    },
+    {
+     "q": "Korbwurf und Balken im Weitsprung stehen für …",
+     "a": "Bewegungspräzision.",
+     "w": [
+      "Bewegungsstärke.",
+      "Bewegungsumfang.",
+      "Bewegungstempo."
+     ],
+     "info": "Ziel- und Ablaufgenauigkeit."
+    },
+    {
+     "q": "Wenn das Tempo steigt, sinkt oft die …",
+     "a": "Präzision.",
+     "w": [
+      "Konstanz der Pausen.",
+      "Kraft der Beine.",
+      "Herzfrequenz."
+     ],
+     "info": "Überhasteter Korbwurf."
+    },
+    {
+     "q": "Alle Merkmale im optimalen Verhältnis heißen …",
+     "a": "Bewegungsharmonie.",
+     "w": [
+      "Bewegungskonstanz.",
+      "Superkompensation.",
+      "Feinkoordination."
+     ],
+     "info": "Eine Maßeinheit dafür gibt es nicht."
+    }
+   ]
+  },
+  {
+   "id": "biomechanik",
+   "icon": "⚙️",
+   "title": "Physik im Sprung",
+   "subtitle": "Biomechanische Prinzipien nach Hochmuth",
+   "briefing": [
+    "**Prinzip ≠ Gesetz:** Prinzipien fassen beobachtete Regelmäßigkeiten zusammen.",
+    "**Anfangskraft:** Ausholen in Gegenrichtung, fließender Übergang. **Optimaler Beschleunigungsweg:** optimal, nicht maximal.",
+    "**Optimale Tendenz:** Zeit minimieren → früh beschleunigen (Fechten); Endgeschwindigkeit → Maximum am Ende (Kugel).",
+    "**Teilimpulse:** kinematische Kette Hüfte → Schulter → Ellbogen → Hand. **Gegenwirkung:** actio = reactio. **Impulserhaltung:** Drehimpuls = Trägheitsmoment × Winkelgeschwindigkeit.",
+    "In der Klausur: Name, Kern, Stelle in der Bewegung, Wirkung. Nie nur aufzählen."
+   ],
+   "questions": [
+    {
+     "q": "Countermovementjump höher als Squatjump wegen …",
+     "a": "Anfangskraft",
+     "w": [
+      "Gegenwirkung",
+      "Impulserhaltung",
+      "Teilimpulsen"
+     ],
+     "info": "Die Ausholbewegung erhöht die Kraft zu Beginn der Streckung."
+    },
+    {
+     "q": "Aus mittlerer Hocke springt man höher als aus tiefster wegen …",
+     "a": "optimalem Beschleunigungsweg",
+     "w": [
+      "Anfangskraft",
+      "Gegenwirkung",
+      "Impulserhaltung"
+     ],
+     "info": "In kleinen Gelenkwinkeln entfaltet der Muskel wenig Kraft."
+    },
+    {
+     "q": "Kugelstoß: Beschleunigungsmaximum liegt …",
+     "a": "am Ende.",
+     "w": [
+      "am Anfang.",
+      "in der Mitte.",
+      "vor dem Angleiten."
+     ],
+     "info": "Ziel ist eine hohe Endgeschwindigkeit."
+    },
+    {
+     "q": "Arme hochreißen beim Absprung zum Angriffsschlag =",
+     "a": "Teilimpulse",
+     "w": [
+      "Gegenwirkung",
+      "Impulserhaltung",
+      "Anfangskraft"
+     ],
+     "info": "Musterlösung der Lehrkraft: Schwungunterstützung durch Teilmassen."
+    },
+    {
+     "q": "Laufen mit Gegenarm statt Passgang zeigt …",
+     "a": "Gegenwirkung.",
+     "w": [
+      "Anfangskraft.",
+      "Impulserhaltung.",
+      "optimalen Beschleunigungsweg."
+     ],
+     "info": "Actio = reactio zwischen Körperteilen."
+    },
+    {
+     "q": "Pirouette: Arme anziehen → schneller drehen wegen …",
+     "a": "Impulserhaltung",
+     "w": [
+      "Anfangskraft",
+      "Gegenwirkung",
+      "optimaler Tendenz"
+     ],
+     "info": "Kleineres Massenträgheitsmoment, gleicher Drehimpuls."
+    },
+    {
+     "q": "Der Impuls der Schlagbewegung geht auf den Ball über. Musterlösung:",
+     "a": "Impulserhaltung",
+     "w": [
+      "Anfangskraft",
+      "Gegenwirkung",
+      "optimaler Beschleunigungsweg"
+     ],
+     "info": "So steht es in der Musterlösung zum Angriffsschlag."
+    },
+    {
+     "q": "Ein Gesetz wie F = m · a beschreibt …",
+     "a": "einen vollständig bekannten Ursache-Wirkungs-Zusammenhang.",
+     "w": [
+      "eine beobachtete Regelmäßigkeit.",
+      "eine Trainingsempfehlung.",
+      "ein Bewegungsmerkmal."
+     ],
+     "info": "Prinzipien gelten dort, wo nicht alle Ursachen bekannt sind."
+    },
+    {
+     "q": "Wo liegen Ausholbewegungen im Phasenmodell?",
+     "a": "In der Vorbereitungsphase",
+     "w": [
+      "In der Hauptphase",
+      "In der Endphase",
+      "In der Zwischenphase"
+     ],
+     "info": "Die Anfangskraft wirkt dann zu Beginn der Hauptphase."
+    },
+    {
+     "q": "Ein Fechter will schnell treffen. Er sollte …",
+     "a": "früh hoch beschleunigen.",
+     "w": [
+      "spät hoch beschleunigen.",
+      "weit ausholen.",
+      "langsam beginnen."
+     ],
+     "info": "Optimale Tendenz bei Zeitminimierung."
+    }
+   ]
+  },
+  {
+   "id": "phasen",
+   "icon": "🧩",
+   "title": "In Phasen denken",
+   "subtitle": "Meinel/Schnabel und Göhner",
+   "briefing": [
+    "**Meinel/Schnabel azyklisch:** Vorbereitungs-, Haupt-, Endphase. **Zyklisch:** Haupt- und Zwischenphase.",
+    "**Beziehungen:** Ergebnis-, Zweck-, ursächliche Beziehung.",
+    "**Kombinationen:** Sukzessivkombination (nacheinander, Phasenverschmelzung), Simultankombination (gleichzeitig).",
+    "**Göhner:** Hauptfunktionsphase + Hilfsfunktionsphasen (vorbereitend, unterstützend, überleitend) mit Ordnungen. Je näher an der HFP, desto geringer die Ordnung."
+   ],
+   "questions": [
+    {
+     "q": "Wie viele Phasen hat eine azyklische Bewegung nach Meinel/Schnabel?",
+     "a": "Drei",
+     "w": [
+      "Zwei",
+      "Vier",
+      "Beliebig viele"
+     ],
+     "info": "Vorbereitungs-, Haupt- und Endphase."
+    },
+    {
+     "q": "Zyklisch verschmelzen End- und Vorbereitungsphase zur …",
+     "a": "Zwischenphase.",
+     "w": [
+      "Hauptphase.",
+      "Hauptfunktionsphase.",
+      "Flugphase."
+     ],
+     "info": "Es bleibt eine Zweiphasenstruktur."
+    },
+    {
+     "q": "Die Hauptphase erzwingt die Endphase. Das ist die …",
+     "a": "ursächliche Beziehung.",
+     "w": [
+      "Ergebnisbeziehung.",
+      "Zweckbeziehung.",
+      "Simultankombination."
+     ],
+     "info": "Beispiel: Beschleunigung muss abgefangen werden."
+    },
+    {
+     "q": "Ausholen dient dem Schuss. Das ist die …",
+     "a": "Zweckbeziehung.",
+     "w": [
+      "Ergebnisbeziehung.",
+      "ursächliche Beziehung.",
+      "Sukzessivkombination."
+     ],
+     "info": "Die Vorbereitungsphase dient der Hauptphase."
+    },
+    {
+     "q": "Fangen und Werfen direkt hintereinander =",
+     "a": "Sukzessivkombination",
+     "w": [
+      "Simultankombination",
+      "Zwischenphase",
+      "Hauptfunktionsphase"
+     ],
+     "info": "Die Endphase der ersten Bewegung ist Vorbereitung der nächsten."
+    },
+    {
+     "q": "Fangen und Passen im Lauf (Handball) =",
+     "a": "Simultankombination",
+     "w": [
+      "Sukzessivkombination",
+      "Ergebnisbeziehung",
+      "Zweckbeziehung"
+     ],
+     "info": "Gleichzeitige Ausführung."
+    },
+    {
+     "q": "Ansatzlose Würfe sind eine …",
+     "a": "unterdrückte Ausholbewegung.",
+     "w": [
+      "Simultankombination.",
+      "Zwischenphase.",
+      "überleitende Hilfsfunktion."
+     ],
+     "info": "Aus taktischen Gründen fällt die Ausholbewegung weg."
+    },
+    {
+     "q": "Göhner geht aus vom …",
+     "a": "Zweck der Bewegung.",
+     "w": [
+      "zeitlichen Ablauf.",
+      "Körpergewicht.",
+      "Rhythmus."
+     ],
+     "info": "Meinel/Schnabel gehen vom zeitlichen Ablauf aus."
+    },
+    {
+     "q": "Hauptfunktionsphase beim Kugelstoß:",
+     "a": "Streckung des Stoßarms",
+     "w": [
+      "Angleiten",
+      "Tiefgehen",
+      "Abfangen"
+     ],
+     "info": "Angleiten und Tiefgehen sind vorbereitend, Abfangen überleitend."
+    },
+    {
+     "q": "Eine Hilfsfunktionsphase, die direkt auf die HFP wirkt, hat …",
+     "a": "Ordnung 1.",
+     "w": [
+      "Ordnung 2.",
+      "Ordnung 0.",
+      "keine Ordnung."
+     ],
+     "info": "Wirkt sie auf eine HiFP 1. Ordnung, hat sie Ordnung 2."
+    }
+   ]
+  },
+  {
+   "id": "schnelligkeit",
+   "icon": "⚡",
+   "title": "Schneller als der Schuss",
+   "subtitle": "Schnelligkeitsleistungen, Reaktion, Muskelfasern",
+   "briefing": [
+    "**Schnelligkeit:** Aktionen oder Reaktionen **ermüdungsfrei** in kürzester Zeit.",
+    "**100 m:** Reaktion → Beschleunigung (0–30 m) → maximale Bewegungsschnelligkeit (30–60 m) → Schnelligkeitsausdauer (60–100 m).",
+    "**Reaktion:** etwa 125 ms beim Spitzensprinter; unter 100 ms = Fehlstart. **Antizipation** setzt vor dem Reiz an.",
+    "**Intramuskulär:** Nerv und ein Muskel. **Intermuskulär:** Agonist, Synergist, Antagonist. **FT-Fasern** sind für Schnelligkeit entscheidend."
+   ],
+   "questions": [
+    {
+     "q": "Sprintstart = …",
+     "a": "Einfachreaktion",
+     "w": [
+      "Wahlreaktion",
+      "Antizipation",
+      "Schnelligkeitsausdauer"
+     ],
+     "info": "Ein festgelegter Ablauf auf ein Signal."
+    },
+    {
+     "q": "Torwart liest die Ausholbewegung des Schützen =",
+     "a": "Antizipation",
+     "w": [
+      "Einfachreaktion",
+      "Frequenzschnelligkeit",
+      "Kopplung"
+     ],
+     "info": "Er leitet die Antwort schon vor dem Schuss ein."
+    },
+    {
+     "q": "Schmetterschlag im Badminton =",
+     "a": "Aktionsschnelligkeit",
+     "w": [
+      "Frequenzschnelligkeit",
+      "Schnelligkeitsausdauer",
+      "Beschleunigungsfähigkeit"
+     ],
+     "info": "Azyklisch gegen geringe Widerstände."
+    },
+    {
+     "q": "400-m-Lauf verlangt vor allem …",
+     "a": "Schnelligkeitsausdauer.",
+     "w": [
+      "Aktionsschnelligkeit.",
+      "Einfachreaktion.",
+      "Antizipation."
+     ],
+     "info": "Bereich 200 bis 800 m, bis etwa 2 Minuten."
+    },
+    {
+     "q": "Fehlstart, wenn die Reaktion früher kommt als …",
+     "a": "100 ms",
+     "w": [
+      "50 ms",
+      "200 ms",
+      "1 s"
+     ],
+     "info": "Kontrollgeräte messen den Druck auf den Block."
+    },
+    {
+     "q": "Reaktionszeiten je nach Alternativen laut Folie:",
+     "a": "0,1 bis 0,5 s",
+     "w": [
+      "0,01 bis 0,05 s",
+      "1 bis 2 s",
+      "2 bis 5 s"
+     ],
+     "info": "Mehr Antwortalternativen = längere Reaktionszeit."
+    },
+    {
+     "q": "Schnelle Muskelfasern heißen …",
+     "a": "FT-Fasern (Typ II).",
+     "w": [
+      "ST-Fasern (Typ I).",
+      "Synergisten.",
+      "Motoneurone."
+     ],
+     "info": "In den Notizen zu Folie 7 steht vermutlich irrtümlich ST."
+    },
+    {
+     "q": "Antagonisten sollten bei schnellen Bewegungen …",
+     "a": "gehemmt werden.",
+     "w": [
+      "maximal mitspannen.",
+      "zuerst aktiviert werden.",
+      "ermüden."
+     ],
+     "info": "Sonst bremsen sie die Bewegung."
+    },
+    {
+     "q": "Zahl und Reihenfolge aktivierter Fasern in einem Muskel =",
+     "a": "intramuskuläre Koordination",
+     "w": [
+      "intermuskuläre Koordination",
+      "Kopplungsfähigkeit",
+      "Rhythmisierung"
+     ],
+     "info": "Mehr aktivierte Fasern = mehr Kraft."
+    },
+    {
+     "q": "Nervenleitgeschwindigkeit laut Buch bis …",
+     "a": "120 m/s",
+     "w": [
+      "12 m/s",
+      "1 200 m/s",
+      "1,2 m/s"
+     ],
+     "info": "Voraussetzung der schnellen Kontraktion."
+    }
+   ]
+  },
+  {
+   "id": "sprinttraining",
+   "icon": "🏃",
+   "title": "Sprinttraining planen",
+   "subtitle": "Methoden, Grundsätze, Einflussgrößen, Sportspiel",
+   "briefing": [
+    "**Wiederholungsmethode:** maximale Intensität, wenige Wiederholungen, vollständige Pausen. Ausnahme: Schnelligkeitsausdauer mit unvollständigen Pausen.",
+    "**Grundsätze (TL 103.2):** erholt, 15–20 min intensiv aufwärmen, genaue Technik, motiviert und konzentriert, ständige Rückmeldung.",
+    "**Aufwärmen:** +2 °C bis zu 20 % schnellere Kontraktion, im 100-m-Sprint bis zu 0,3 s.",
+    "**Spiel:** Handlungsschnelligkeit als Oberbegriff; Schwerpunkt Beschleunigung, Antritte, Richtungswechsel."
+   ],
+   "questions": [
+    {
+     "q": "Bergaufsprints und Schleppläufe trainieren vor allem die …",
+     "a": "Beschleunigungsfähigkeit.",
+     "w": [
+      "Reaktionsfähigkeit.",
+      "Schnelligkeitsausdauer.",
+      "Antizipation."
+     ],
+     "info": "Widerstandsläufe für Beschleunigung."
+    },
+    {
+     "q": "Bergabläufe mit Zugunterstützung heißen …",
+     "a": "supramaximale Läufe.",
+     "w": [
+      "Überdistanzsprints.",
+      "Widerstandsläufe.",
+      "Tempowechselläufe."
+     ],
+     "info": "Schneller als aus eigener Kraft möglich."
+    },
+    {
+     "q": "Überdistanzsprints für 100-m-Sprinter:",
+     "a": "120–200 m",
+     "w": [
+      "20–30 m",
+      "400–800 m",
+      "1 000 m"
+     ],
+     "info": "Sie trainieren die Schnelligkeitsausdauer."
+    },
+    {
+     "q": "Starts nach verschiedenen Signalen trainieren die …",
+     "a": "Reaktionsfähigkeit.",
+     "w": [
+      "Schnelligkeitsausdauer.",
+      "Maximalkraft.",
+      "Beweglichkeit."
+     ],
+     "info": "Höchste Konzentration, 1–5 Serien mit 8–15 Wdh."
+    },
+    {
+     "q": "Wie lange soll man vor Schnelligkeitstraining aufwärmen?",
+     "a": "15–20 Minuten intensiv",
+     "w": [
+      "3–5 Minuten locker",
+      "60 Minuten",
+      "Gar nicht"
+     ],
+     "info": "Grundsatz 2 nach TL 103.2."
+    },
+    {
+     "q": "+2 °C Körpertemperatur bringen bis zu …",
+     "a": "20 % schnellere Kontraktion.",
+     "w": [
+      "2 % schnellere Kontraktion.",
+      "50 % mehr Kraft.",
+      "0,03 s im 100-m-Sprint."
+     ],
+     "info": "Im 100-m-Sprint bis zu 0,3 s."
+    },
+    {
+     "q": "Pausen zwischen Serien im Beschleunigungstraining: mindestens …",
+     "a": "4 Minuten",
+     "w": [
+      "30 Sekunden",
+      "1 Minute",
+      "keine"
+     ],
+     "info": "Zwischen Wiederholungen 2 Minuten."
+    },
+    {
+     "q": "Oberbegriff der Schnelligkeit im Sportspiel:",
+     "a": "Handlungsschnelligkeit",
+     "w": [
+      "Frequenzschnelligkeit",
+      "Schnelligkeitsausdauer",
+      "Maximalkraft"
+     ],
+     "info": "Technisch-taktische und konditionelle Möglichkeiten zusammen."
+    },
+    {
+     "q": "Schnell die effektivste Option wählen =",
+     "a": "Entscheidungsschnelligkeit",
+     "w": [
+      "Wahrnehmungsschnelligkeit",
+      "Aktionsschnelligkeit",
+      "Bewegungsschnelligkeit"
+     ],
+     "info": "Komponente der Spielschnelligkeit (TL S. 103)."
+    },
+    {
+     "q": "Reaktionstest mit einem 30-cm-Lineal heißt …",
+     "a": "Fallstab-Test",
+     "w": [
+      "Hand-Tapping",
+      "Kastenbumerang-Lauf",
+      "20-m-Sprint"
+     ],
+     "info": "Hand-Tapping misst Frequenzschnelligkeit."
+    }
+   ]
+  },
+  {
+   "id": "lernen",
+   "icon": "🧠",
+   "title": "Wie Bewegung gelernt wird",
+   "subtitle": "Lernmodelle und Stufenmodell",
+   "briefing": [
+    "**Motorisches Lernen:** Rückmeldungen verkleinern die Soll-Ist-Abweichung; das motorische Programm wird angepasst und gespeichert.",
+    "**Sechs Lernmodelle:** Habituation, klassische und operante Konditionierung, Versuch und Irrtum, Lernen am Modell, Lernen durch Einsicht.",
+    "**Stufen nach Meinel/Schnabel:** Grobkoordination (optisch, äußerer Regelkreis) → Feinkoordination (kinästhetisch, innerer Regelkreis) → situativ-variable Verfügbarkeit.",
+    "Stufen haben fließende Übergänge, Plateaus und Rückschritte."
+   ],
+   "questions": [
+    {
+     "q": "Gedankliche Vorwegnahme einer Bewegung =",
+     "a": "Bewegungsvorstellung",
+     "w": [
+      "Motorisches Programm",
+      "Habituation",
+      "Efferenz"
+     ],
+     "info": "In sie fließen gespeicherte Erfahrungen ein."
+    },
+    {
+     "q": "Basketball: ohne Anleitung probieren, hohe Flugbahn klappt besser =",
+     "a": "Versuch und Irrtum",
+     "w": [
+      "Lernen am Modell",
+      "Habituation",
+      "Klassische Konditionierung"
+     ],
+     "info": "Anfangs hohe Variabilität."
+    },
+    {
+     "q": "Taekwondo-Fußangriff nach Demonstration =",
+     "a": "Lernen am Modell",
+     "w": [
+      "Lernen durch Einsicht",
+      "Operante Konditionierung",
+      "Habituation"
+     ],
+     "info": "Beobachten und nachahmen."
+    },
+    {
+     "q": "Lob nach gelungener Rolle macht das Verhalten häufiger =",
+     "a": "operante Konditionierung",
+     "w": [
+      "klassische Konditionierung",
+      "Habituation",
+      "Versuch und Irrtum"
+     ],
+     "info": "Verstärkung von außen."
+    },
+    {
+     "q": "Bei welchen Modellen spielen Denkprozesse eine Rolle?",
+     "a": "Imitation und Einsicht",
+     "w": [
+      "Habituation und Konditionierung",
+      "Nur Habituation",
+      "Bei keinem"
+     ],
+     "info": "Die anderen sind Reiz-Reaktions-Modelle."
+    },
+    {
+     "q": "Grobkoordination: Korrekturen laufen vor allem über …",
+     "a": "das Sehen.",
+     "w": [
+      "das Bewegungsgefühl.",
+      "das Gehör.",
+      "den Gleichgewichtssinn."
+     ],
+     "info": "Optischer Analysator, äußerer Regelkreis, oft zu spät."
+    },
+    {
+     "q": "Feinkoordination: An Bedeutung gewinnt der …",
+     "a": "kinästhetische Analysator.",
+     "w": [
+      "optische Analysator.",
+      "akustische Analysator.",
+      "taktile Analysator."
+     ],
+     "info": "Innerer Regelkreis, Abweichungen werden schneller erkannt."
+    },
+    {
+     "q": "Sprungwurf gelingt auch gegen aktive Abwehr. Lernstufe?",
+     "a": "Situativ-variable Verfügbarkeit",
+     "w": [
+      "Feinkoordination",
+      "Grobkoordination",
+      "Habituation"
+     ],
+     "info": "Stabile Feinform unter wechselnden Bedingungen."
+    },
+    {
+     "q": "Ursache der Fehler in der Grobkoordination:",
+     "a": "Keine brauchbare Bewegungsvorstellung",
+     "w": [
+      "Zu wenig Maximalkraft",
+      "Zu hohe Motivation",
+      "Zu viele FT-Fasern"
+     ],
+     "info": "Unzureichende Verarbeitung afferenter Signale."
+    },
+    {
+     "q": "Wo sitzen die Rezeptoren des kinästhetischen Analysators?",
+     "a": "In Muskeln, Sehnen und Gelenken",
+     "w": [
+      "Im Auge",
+      "Im Innenohr",
+      "In der Haut der Fußsohle"
+     ],
+     "info": "Er liefert das Bewegungsgefühl."
+    }
+   ]
+  },
+  {
+   "id": "methodik",
+   "icon": "🧭",
+   "title": "Der richtige Weg",
+   "subtitle": "Vermittlung, Übungsreihen, Spielreihen",
+   "briefing": [
+    "**Deduktiv:** Leitbild, normorientiert, lehrerzentriert. **Induktiv:** offene Aufgabe, normsuchend, selbstständig.",
+    "**Ganzheitsmethode:** Parameterveränderung. **Analytisch-synthetisch:** Programmlänge oder Programmbreite verkürzen; nach Roth nur bei gut isolierbaren Teilen.",
+    "**Übungsreihen:** graduelle Annäherung, verminderte Lernhilfe, Aufgliederung in funktionelle Teileinheiten.",
+    "**Spielreihen nach Dietrich:** Zergliederungs-, Konfrontations-, spielgemäße Methode (Hauptstraße und Nebenstraßen)."
+   ],
+   "questions": [
+    {
+     "q": "Überkopf-Clear nach Bildreihe üben =",
+     "a": "deduktiv",
+     "w": [
+      "induktiv",
+      "Konfrontationsmethode",
+      "Versuch und Irrtum"
+     ],
+     "info": "Das Leitbild ist vorgegeben."
+    },
+    {
+     "q": "Speerwurf aus dem Angehen statt aus dem Anlauf =",
+     "a": "Parameterveränderung",
+     "w": [
+      "Programmbreite",
+      "Programmlänge",
+      "Konfrontationsmethode"
+     ],
+     "info": "Ganzheitsmethode: langsamer."
+    },
+    {
+     "q": "Hochsprung: Lattenüberquerung vom Kasten üben =",
+     "a": "Verkürzung der Programmlänge",
+     "w": [
+      "Verringerung der Programmbreite",
+      "Parameterveränderung",
+      "Verminderte Lernhilfe"
+     ],
+     "info": "Nacheinander ablaufende Phasen werden weggelassen."
+    },
+    {
+     "q": "Flop in Anlauf, Absprung, Lattenüberquerung, Landung zerlegen =",
+     "a": "Aufgliederung in funktionelle Teileinheiten",
+     "w": [
+      "Graduelle Annäherung",
+      "Verminderte Lernhilfe",
+      "Induktive Vermittlung"
+     ],
+     "info": "Analytisch-synthetisch."
+    },
+    {
+     "q": "Warum ist Zergliederung bei Würfen problematisch?",
+     "a": "Der Rhythmus geht verloren.",
+     "w": [
+      "Würfe sind zu leicht.",
+      "Würfe haben keine Phasen.",
+      "Würfe lernt man nur induktiv."
+     ],
+     "info": "Enge Wechselwirkungen zwischen den Teilen."
+    },
+    {
+     "q": "„Spielen lernt man durch Spielen“ =",
+     "a": "Konfrontationsmethode",
+     "w": [
+      "Zergliederungsmethode",
+      "spielgemäße Methode",
+      "deduktive Methode"
+     ],
+     "info": "Rein, aufbereitet oder indirekt über Kleine Spiele."
+    },
+    {
+     "q": "Erst Technik, dann Taktik, Zielspiel am Ende =",
+     "a": "Zergliederungsmethode",
+     "w": [
+      "Konfrontationsmethode",
+      "spielgemäße Methode",
+      "Ganzheitsmethode"
+     ],
+     "info": "Elementhaft-synthetisch."
+    },
+    {
+     "q": "Basketball: Schrittregel kommt erst nach und nach dazu =",
+     "a": "aufbereitete Konfrontation",
+     "w": [
+      "reine Konfrontation",
+      "Zergliederungsmethode",
+      "graduelle Annäherung"
+     ],
+     "info": "Regeln werden schrittweise eingeführt."
+    },
+    {
+     "q": "Pritschen und Baggern sind in der spielgemäßen Methode …",
+     "a": "Nebenstraßen.",
+     "w": [
+      "die Hauptstraße.",
+      "das Zielspiel.",
+      "unwichtig."
+     ],
+     "info": "Techniken, die situativ ins Spiel eingefügt werden."
+    },
+    {
+     "q": "Grössing empfiehlt für Spielreihen …",
+     "a": "von kleinen zu größeren Mannschaften.",
+     "w": [
+      "sofort regelgerechte Felder.",
+      "von komplizierten zu einfachen Regeln.",
+      "immer dieselben Spielgeräte."
+     ],
+     "info": "Auch: kleine zu regelgerechten Feldern, einfache zu komplizierten Regeln."
+    }
+   ]
+  }
+ ]
+}

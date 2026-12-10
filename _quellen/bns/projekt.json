@@ -110,6 +110,30 @@
           "untertitel": "9 Missionen zur Herangehensweise · XP, Combos, Sterne, Abzeichen"
         }
       ]
+    },
+    {
+      "ordner": "sport",
+      "titel": "Sport",
+      "untertitel": "Leistungskurs · Kondition und Koordination, Struktur sportlicher Bewegung, Schnelligkeit, Bewegungslernen",
+      "eyebrow": "BNS Abiturtraining · Sport Q3",
+      "beschreibung": "Klausurthemen: Q1.1 Kondition und Koordination (Belastungsnormative, Superkompensation, Herz-Kreislauf, koordinative Fähigkeiten, KAR-Modell), Q1.2 Struktur sportlicher Bewegung (Bewegungsmerkmale, biomechanische Prinzipien, Phasenmodelle), Q2.3 Schnelligkeitstraining und Q3.1 Lernen sportlicher Bewegung. Grundlage sind Folien und Buchseiten des Kurses; wo beide abweichen, gilt die Fassung der Lehrkraft. Die Tests prüfen unter Zeitdruck, der Lerntrainer übt spielerisch.",
+      "apps": [
+        {
+          "ordner": "tests",
+          "datei": "tests.html",
+          "karte": "Tests",
+          "app_titel": "Sport · Übungstests",
+          "untertitel": "5 Tests · je 20 Multiple-Choice-Aufgaben · 30 Minuten · Test 5: Operatoren und Querverbindungen"
+        },
+        {
+          "ordner": "trainer",
+          "datei": "lerntrainer.html",
+          "typ": "trainer",
+          "karte": "Lerntrainer",
+          "app_titel": "Sport · Lerntrainer",
+          "untertitel": "11 Missionen · XP, Combos, Sterne, Abzeichen · Blitzrunde und Fehlertraining"
+        }
+      ]
     }
   ]
 }
