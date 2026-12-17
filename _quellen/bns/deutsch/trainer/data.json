@@ -1,0 +1,942 @@
+{
+ "key": "bns-deutsch-trainer",
+ "label": "Deutsch · Lerntrainer",
+ "eyebrow": "BNS Abiturtraining · Deutsch",
+ "description": "Acht Missionen von der Verhaftung bis zum Steinbruch, dazu Türhüterparabel, Erzählweise, Motive und Deutung. Sammle XP, halte deine Combo, schalte Missionen frei und hol dir Abzeichen.",
+ "ranks": [
+  {
+   "xp": 0,
+   "name": "Mann vom Lande"
+  },
+  {
+   "xp": 200,
+   "name": "Angeklagter"
+  },
+  {
+   "xp": 450,
+   "name": "Bittsteller"
+  },
+  {
+   "xp": 800,
+   "name": "Kanzleigänger"
+  },
+  {
+   "xp": 1200,
+   "name": "Ausleger"
+  },
+  {
+   "xp": 1700,
+   "name": "Türhüter"
+  },
+  {
+   "xp": 2400,
+   "name": "Kafka-Kenner"
+  }
+ ],
+ "missions": [
+  {
+   "id": "verhaftung",
+   "icon": "🛏️",
+   "title": "Eines Morgens verhaftet",
+   "subtitle": "Kapitel 1 und der erste Satz",
+   "briefing": [
+    "**Der erste Satz:** „Jemand mußte Josef K. verleumdet haben, denn ohne daß er etwas Böses getan hätte, wurde er eines Morgens verhaftet.“",
+    "Josef K., **30 Jahre, erster Prokurist** einer großen Bank, wird am Morgen seines Geburtstags im Bett von den Wächtern **Franz und Willem** überrascht. Einen Grund nennt niemand.",
+    "Der **Aufseher** empfängt ihn im Zimmer von **Fräulein Bürstner**. Abends spricht K. mit **Frau Grubach** und küsst Fräulein Bürstner „wie ein durstiges Tier“."
+   ],
+   "questions": [
+    {
+     "q": "Wie alt wird Josef K. am Tag seiner Verhaftung?",
+     "a": "30 Jahre",
+     "w": [
+      "31 Jahre",
+      "25 Jahre",
+      "40 Jahre"
+     ],
+     "info": "Verhaftung am Morgen des 30., Hinrichtung am Vorabend des 31. Geburtstags: Die erzählte Zeit ist genau ein Jahr."
+    },
+    {
+     "q": "Wie heißen die beiden Wächter?",
+     "a": "Franz und Willem",
+     "w": [
+      "Hans und Grete",
+      "Rabensteiner und Kullich",
+      "Bertold und Lanz"
+     ],
+     "info": "Rabensteiner, Kullich und Kaminer sind K.s Bankkollegen. Hans und Grete stammen aus dem Roman in den Büchern des Untersuchungsrichters."
+    },
+    {
+     "q": "Was tun die Wächter mit K.s Frühstück?",
+     "a": "Sie essen es selbst.",
+     "w": [
+      "Sie bringen es ihm ans Bett.",
+      "Sie werfen es aus dem Fenster.",
+      "Sie lassen es von Frau Grubach wegräumen."
+     ],
+     "info": "Ein typisch grotesker Zug: Die Vertreter der Macht sind kleinlich und bestechlich."
+    },
+    {
+     "q": "Die Behörde wird laut den Wächtern … ",
+     "a": "von der Schuld angezogen",
+     "w": [
+      "von Anzeigen geleitet",
+      "vom Zufall gelenkt",
+      "vom Staatsanwalt beauftragt"
+     ],
+     "info": "„[…] sondern wird, wie es im Gesetz heißt, von der Schuld angezogen und muß uns Wächter ausschicken.“ Schuld ist Voraussetzung, nicht Ergebnis."
+    },
+    {
+     "q": "Worauf beruft sich K. in Gedanken, als die Wächter vor ihm stehen?",
+     "a": "Er lebe doch in einem Rechtsstaat.",
+     "w": [
+      "Er habe einen guten Anwalt.",
+      "Er kenne den Richter persönlich.",
+      "Er stehe unter dem Schutz der Bank."
+     ],
+     "info": "„K. lebte doch in einem Rechtsstaat, überall herrschte Friede, alle Gesetze bestanden aufrecht“: erlebte Rede, die K.s Ordnungsglauben zeigt."
+    },
+    {
+     "q": "Wo findet das Gespräch mit dem Aufseher statt?",
+     "a": "Im Zimmer von Fräulein Bürstner",
+     "w": [
+      "In der Bank",
+      "Im Treppenhaus",
+      "Auf dem Dachboden"
+     ],
+     "info": "Ihr Nachttisch wird zum Verhandlungstisch. Gericht und Privatraum, Gericht und Sexualität sind von Anfang an verbunden."
+    },
+    {
+     "q": "Wie nennt Frau Grubach die Verhaftung?",
+     "a": "Etwas Gelehrtes",
+     "w": [
+      "Eine Schande",
+      "Einen Irrtum",
+      "Einen Scherz"
+     ],
+     "info": "„Es kommt mir wie etwas Gelehrtes vor“: Sie nimmt hin, was sie nicht versteht."
+    },
+    {
+     "q": "Wer klopft nachts an die Wand, als K. die Szene nachspielt?",
+     "a": "Hauptmann Lanz, Neffe der Vermieterin",
+     "w": [
+      "Der Aufseher",
+      "Onkel Karl",
+      "Der Direktor-Stellvertreter"
+     ],
+     "info": "K. wird so laut, dass Lanz klopft. Danach küsst K. Fräulein Bürstner."
+    },
+    {
+     "q": "Welches Wort im ersten Satz macht den Urheber anonym?",
+     "a": "„Jemand“",
+     "w": [
+      "„eines Morgens“",
+      "„verhaftet“",
+      "„Böses“"
+     ],
+     "info": "Das Indefinitpronomen setzt vom ersten Wort an die Anonymität der Macht."
+    },
+    {
+     "q": "Was zeigt das Passiv „wurde … verhaftet“?",
+     "a": "K. ist Objekt, nicht Handelnder.",
+     "w": [
+      "K. hat sich selbst gestellt.",
+      "Der Erzähler kennt die Täter.",
+      "Die Verhaftung ist ein Traum."
+     ],
+     "info": "Goldene Regel: Benennen, Belegen, Deuten. Hier: Passiv, „wurde … verhaftet“, K. als Objekt fremder Mächte."
+    }
+   ]
+  },
+  {
+   "id": "untersuchung",
+   "icon": "⚖️",
+   "title": "Erste Untersuchung",
+   "subtitle": "Kapitel 2 bis 5",
+   "briefing": [
+    "**Kap. 2:** Erste Untersuchung in einer Vorstadt. Der Richter fragt: „Sie sind Zimmermaler?“ K. hält eine Rede und erkennt das Verfahren nur „aus Mitleid gewissermaßen“ an.",
+    "**Kap. 3:** Leerer Saal, unanständige Bücher, die Waschfrau und der Student, Schwächeanfall in den **Kanzleien auf dem Dachboden**.",
+    "**Kap. 4:** Fräulein Bürstner weicht aus; K. denkt an ein „Schreibmaschinenfräulein“. **Kap. 5:** Der **Prügler** bestraft die Wächter in einer Rumpelkammer der Bank."
+   ],
+   "questions": [
+    {
+     "q": "Wofür hält der Untersuchungsrichter K.?",
+     "a": "Für einen Zimmermaler",
+     "w": [
+      "Für einen Advokaten",
+      "Für einen Kaufmann",
+      "Für einen Studenten"
+     ],
+     "info": "Die Frage zeigt die Gleichgültigkeit des Gerichts gegenüber K.s Person und Stellung."
+    },
+    {
+     "q": "Was ist auffällig an der Vorladung?",
+     "a": "Es fehlt eine Uhrzeit.",
+     "w": [
+      "Sie ist auf Latein.",
+      "Sie kommt per Brief vom Kaiser.",
+      "Sie nennt die Anklage."
+     ],
+     "info": "Und doch wirft ihm der Richter Verspätung vor. Das Gericht hat keine klaren Regeln."
+    },
+    {
+     "q": "Was erkennt K. an den Kragen der Zuhörer?",
+     "a": "Gleiche Abzeichen: Alle sind Beamte.",
+     "w": [
+      "Blutflecken",
+      "Die Farben der Bank",
+      "Gar nichts Besonderes"
+     ],
+     "info": "Die scheinbaren Parteien im Saal sind eins. Danach ruft K.: „Ihr Lumpen […], ich schenke euch alle Verhöre“."
+    },
+    {
+     "q": "Welches Buch findet K. beim Untersuchungsrichter?",
+     "a": "Einen Roman über die Plagen Gretes mit ihrem Mann Hans",
+     "w": [
+      "Das Gesetzbuch",
+      "Die Bibel",
+      "Hulds Eingabe"
+     ],
+     "info": "Schund statt Gesetz. K.: „von solchen Menschen soll ich gerichtet werden“."
+    },
+    {
+     "q": "Wer trägt die Waschfrau zum Untersuchungsrichter?",
+     "a": "Der Student Bertold",
+     "w": [
+      "Der Gerichtsdiener",
+      "K. selbst",
+      "Der Prügler"
+     ],
+     "info": "Die Waschfrau wehrt sich kaum. K. ist eifersüchtig, obwohl er ihre Untreue verurteilt: Doppelmoral."
+    },
+    {
+     "q": "Was passiert K. in den Kanzleien?",
+     "a": "Ein Schwächeanfall in der stickigen Luft",
+     "w": [
+      "Ein Wutanfall gegen den Richter",
+      "Er schläft ein.",
+      "Er findet seine Akte."
+     ],
+     "info": "Draußen wird er wieder kräftig, die Leute des Gerichts vertragen dagegen die frische Luft nicht."
+    },
+    {
+     "q": "Ergänze: „… nicht nur unschuldig, sondern auch … verurteilt“",
+     "a": "unwissend",
+     "w": [
+      "ungehört",
+      "unverteidigt",
+      "unbeteiligt"
+     ],
+     "info": "„daß man nicht nur unschuldig, sondern auch unwissend verurteilt wird“ (Kap. 3)"
+    },
+    {
+     "q": "Was zeigt das Wort „Schreibmaschinenfräulein“?",
+     "a": "K.s herablassendes Frauenbild",
+     "w": [
+      "K.s Respekt vor ihrer Arbeit",
+      "Fräulein Bürstners Beruf in der Bank",
+      "Einen Spitznamen, den sie mag"
+     ],
+     "info": "Sie „sollte ihm nicht lange Widerstand leisten“: Überlegenheitsgefühl, das sich nicht einlöst."
+    },
+    {
+     "q": "Warum werden die Wächter geprügelt?",
+     "a": "Weil K. sich über sie beschwert hat",
+     "w": [
+      "Weil sie K. bestohlen haben",
+      "Weil sie zu spät kamen",
+      "Weil Frau Grubach sie anzeigte"
+     ],
+     "info": "K. löst die Strafe selbst aus. Der Prügler: „Ich bin zum Prügeln angestellt, also prügle ich.“"
+    },
+    {
+     "q": "Was sieht K., als er die Rumpelkammer am nächsten Abend wieder öffnet?",
+     "a": "Dieselbe Szene, unverändert",
+     "w": [
+      "Einen leeren Raum",
+      "Fräulein Bürstner",
+      "Den Kaplan"
+     ],
+     "info": "Als sei keine Zeit vergangen: Traumlogik. K. flieht und lässt die Kammer ausräumen."
+    }
+   ]
+  },
+  {
+   "id": "helfer",
+   "icon": "🕯️",
+   "title": "Helfer und Vermittler",
+   "subtitle": "Kapitel 6 bis 8: Onkel, Huld, Leni, Titorelli, Block",
+   "briefing": [
+    "**Onkel Karl** bringt K. zum kranken Advokaten **Huld**. Dessen Pflegerin **Leni** verführt K.: „Jetzt gehörst Du mir“.",
+    "**Kap. 7:** Hulds Belehrungen in indirekter Rede; der Fabrikant schickt K. zum Gerichtsmaler **Titorelli** mit seinen drei Möglichkeiten: wirkliche Freisprechung, scheinbare Freisprechung, Verschleppung.",
+    "**Kap. 8:** Kaufmann **Block**, seit über fünf Jahren angeklagt, kriecht vor Huld: „der Hund des Advokaten“. K. kündigt Huld."
+   ],
+   "questions": [
+    {
+     "q": "Wovor hat Onkel Karl vor allem Angst?",
+     "a": "Um die Ehre der Familie",
+     "w": [
+      "Um sein Geld",
+      "Vor dem Gericht selbst",
+      "Um K.s Gesundheit"
+     ],
+     "info": "Sein Sprichwort: „Einen solchen Prozeß haben, heißt ihn schon verloren haben“, eine Vorausdeutung."
+    },
+    {
+     "q": "Wer sitzt bei Huld in der dunklen Ecke?",
+     "a": "Der Kanzleidirektor",
+     "w": [
+      "Titorelli",
+      "Fräulein Bürstner",
+      "Der Untersuchungsrichter"
+     ],
+     "info": "K. kann dem Gespräch der alten Herren nicht folgen und verlässt das Zimmer, als Leni ein Geräusch macht."
+    },
+    {
+     "q": "Was sagt Leni, nachdem sie K. verführt hat?",
+     "a": "„Jetzt gehörst Du mir“",
+     "w": [
+      "„Du bist frei“",
+      "„Geh zu Titorelli“",
+      "„Ich helfe dir nicht“"
+     ],
+     "info": "Besitzanspruch statt Hilfe. Der Onkel wirft K. danach vor, seiner Sache geschadet zu haben."
+    },
+    {
+     "q": "Wie wird Hulds Wissen über das Gericht wiedergegeben?",
+     "a": "In indirekter Rede im Konjunktiv",
+     "w": [
+      "Als Brief",
+      "Als Tagebuch",
+      "Als Dialog mit Leni"
+     ],
+     "info": "„Die Rangordnung und Steigerung des Gerichtes sei unendlich“: Der Konjunktiv hält die Aussagen auf Distanz."
+    },
+    {
+     "q": "Was zählt laut Huld vor Gericht am meisten?",
+     "a": "Persönliche Beziehungen",
+     "w": [
+      "Beweise",
+      "Zeugen",
+      "Das Gesetzbuch"
+     ],
+     "info": "Anklageschrift unzugänglich, Verfahren geheim, Verteidigung nur geduldet."
+    },
+    {
+     "q": "Woher hat Titorelli seine Stellung?",
+     "a": "Von seinem Vater geerbt",
+     "w": [
+      "Durch eine Prüfung",
+      "Von Huld vermittelt",
+      "Durch Bestechung"
+     ],
+     "info": "Er ist „Vertrauensmann des Gerichtes“ ohne offizielle Stellung."
+    },
+    {
+     "q": "Welche Freisprechung kennt Titorelli nur aus Legenden?",
+     "a": "Die wirkliche Freisprechung",
+     "w": [
+      "Die scheinbare Freisprechung",
+      "Die Verschleppung",
+      "Die Begnadigung"
+     ],
+     "info": "Die einzige echte Lösung ist unerreichbar."
+    },
+    {
+     "q": "Was bedeutet Verschleppung?",
+     "a": "Der Prozess bleibt dauerhaft im untersten Stadium.",
+     "w": [
+      "Die Anklage lebt später wieder auf.",
+      "Der Angeklagte flieht ins Ausland.",
+      "Der Prozess endet mit Freispruch."
+     ],
+     "info": "Regelmäßige Verhöre und Kontakte, aber kein Ende. Das Wiederaufleben der Anklage gehört zur scheinbaren Freisprechung."
+    },
+    {
+     "q": "Was kauft K. bei Titorelli?",
+     "a": "Mehrere gleiche Heidelandschaften",
+     "w": [
+      "Ein Richterporträt",
+      "Ein Bild von Fräulein Bürstner",
+      "Nichts"
+     ],
+     "info": "Danach verlässt er die Kammer durch die Tür hinter dem Bett, die in Gerichtskanzleien führt."
+    },
+    {
+     "q": "Was ist Block für K.?",
+     "a": "Ein warnendes Spiegelbild",
+     "w": [
+      "Ein Rivale in der Bank",
+      "Sein Verleumder",
+      "Ein Richter"
+     ],
+     "info": "„Das war kein Klient mehr, das war der Hund des Advokaten.“ So könnte K. enden."
+    }
+   ]
+  },
+  {
+   "id": "dom",
+   "icon": "⛪",
+   "title": "Im Dom und das Ende",
+   "subtitle": "Kapitel 9 und 10",
+   "briefing": [
+    "Im leeren Dom ruft der **Gefängniskaplan** K. beim Namen. Er hält K.s Schuld für erwiesen und tadelt: „Du suchst zuviel fremde Hilfe […], und besonders bei Frauen.“",
+    "Er erzählt die Legende **„Vor dem Gesetz“** und schließt: „Das Gericht will nichts von dir. Es nimmt dich auf, wenn du kommst, und es entläßt dich, wenn du gehst.“",
+    "**Kap. 10:** Zwei Herren holen K. ab. Im **Steinbruch** stoßen sie ihm das Messer ins Herz. Letzte Worte: „Wie ein Hund!“"
+   ],
+   "questions": [
+    {
+     "q": "Wen soll K. eigentlich im Dom treffen?",
+     "a": "Einen italienischen Geschäftsfreund",
+     "w": [
+      "Fräulein Bürstner",
+      "Den Untersuchungsrichter",
+      "Onkel Karl"
+     ],
+     "info": "Der Italiener kommt nicht. Leni hatte gewarnt, man „hetze“ ihn."
+    },
+    {
+     "q": "Was antwortet K. dem Kaplan auf den Schuldvorwurf?",
+     "a": "„Ich bin aber nicht schuldig […]. Wie kann denn ein Mensch überhaupt schuldig sein.“",
+     "w": [
+      "„Ich gestehe alles.“",
+      "„Ich schenke euch alle Verhöre.“",
+      "„Sie sind also für mich bestimmt.“"
+     ],
+     "info": "Die Frage weitet die Schuld vom Einzelfall auf den Menschen überhaupt."
+    },
+    {
+     "q": "Wie kommt laut Kaplan das Urteil?",
+     "a": "Das Verfahren geht allmählich ins Urteil über.",
+     "w": [
+      "Es wird öffentlich verkündet.",
+      "Es wird schriftlich zugestellt.",
+      "Es kommt nie."
+     ],
+     "info": "„das Urteil kommt nicht mit einemmal, das Verfahren geht allmählich ins Urteil über“ (Kap. 9)."
+    },
+    {
+     "q": "Was sagt der Kaplan über das Gericht zum Abschied?",
+     "a": "Es will nichts von dir.",
+     "w": [
+      "Es wird dich bald freisprechen.",
+      "Es hat dich vergessen.",
+      "Es wartet im Steinbruch."
+     ],
+     "info": "Paradox zu Kapitel 1, wo die Behörde „von der Schuld angezogen“ wird."
+    },
+    {
+     "q": "Wann holen die Herren K. ab?",
+     "a": "Am Vorabend seines 31. Geburtstags",
+     "w": [
+      "Am Morgen des 30. Geburtstags",
+      "An Weihnachten",
+      "Nach dem Gespräch im Dom"
+     ],
+     "info": "Gegen neun Uhr abends. Der Rahmen zu Kapitel 1 schließt sich."
+    },
+    {
+     "q": "Wie sehen die beiden Herren aus?",
+     "a": "Bleich und fett, in Gehröcken",
+     "w": [
+      "Jung und schlank, in Uniform",
+      "Wie Franz und Willem",
+      "Maskiert"
+     ],
+     "info": "Förmlich höflich und stumm: Groteske."
+    },
+    {
+     "q": "Was sagt K. bei ihrer Ankunft?",
+     "a": "„Sie sind also für mich bestimmt“",
+     "w": [
+      "„Ich komme nicht mit“",
+      "„Wo ist der Richter?“",
+      "„Ich bin unschuldig“"
+     ],
+     "info": "Spiegel zur Parabel: Der Eingang „war nur für dich bestimmt“."
+    },
+    {
+     "q": "Warum gibt K. seinen Widerstand auf?",
+     "a": "Er glaubt Fräulein Bürstner zu sehen, als Mahnung.",
+     "w": [
+      "Die Herren bedrohen ihn mit dem Messer.",
+      "Der Kaplan befiehlt es.",
+      "Er ist zu müde."
+     ],
+     "info": "Er folgt ihr, „um die Mahnung, die sie für ihn bedeutete, nicht zu vergessen“. Widerstand sei „nichts Heldenhaftes“."
+    },
+    {
+     "q": "Was erscheint im Steinbruch kurz vor dem Tod?",
+     "a": "Ein Mensch in einem Fenster",
+     "w": [
+      "Der Kaplan",
+      "Titorelli",
+      "Ein Hund"
+     ],
+     "info": "„Wer war es? Ein Freund? Ein guter Mensch?“ Hoffnung ohne Antwort, wie der Glanz in der Parabel."
+    },
+    {
+     "q": "Wie endet der Roman?",
+     "a": "„es war, als sollte die Scham ihn überleben.“",
+     "w": [
+      "Mit der Verkündung des Urteils",
+      "Mit K.s Flucht",
+      "Mit dem Gespräch im Dom"
+     ],
+     "info": "Kein Urteil, keine Begründung. Den Grund der Anklage erfährt K. nie, auch wenn manche Lernhilfen anderes behaupten."
+    }
+   ]
+  },
+  {
+   "id": "tuerhueter",
+   "icon": "🚪",
+   "title": "Vor dem Gesetz",
+   "subtitle": "Die Türhüterparabel und ihre Auslegung",
+   "briefing": [
+    "„Vor dem Gesetz steht ein Türhüter. Zu diesem Türhüter kommt ein Mann vom Lande und bittet um Eintritt in das Gesetz.“ Der Türhüter verweigert ihn **jetzt**.",
+    "Der Mann wartet sein Leben lang, sieht zuletzt einen **Glanz**. Schluss: „dieser Eingang war nur für dich bestimmt. Ich gehe jetzt und schließe ihn.“",
+    "Im **Auslegungsgespräch** sagt K., der Türhüter habe getäuscht; der Kaplan widerspricht. Lerne die drei Ebenen: Legende, Auslegung, Bezug zu K."
+   ],
+   "questions": [
+    {
+     "q": "Wer erzählt die Legende?",
+     "a": "Der Gefängniskaplan",
+     "w": [
+      "Titorelli",
+      "Huld",
+      "Der Erzähler im Vorwort"
+     ],
+     "info": "Sie stammt aus den „einleitenden Schriften zum Gesetz“."
+    },
+    {
+     "q": "Was steht dem Mann im Weg?",
+     "a": "Ein Türhüter, hinter dem noch mächtigere stehen",
+     "w": [
+      "Eine verschlossene Tür",
+      "Ein Fluss",
+      "Ein Richter"
+     ],
+     "info": "Das Tor steht offen. Der Türhüter ist nach eigener Aussage nur der unterste."
+    },
+    {
+     "q": "Warum nimmt der Türhüter Geschenke an?",
+     "a": "Damit der Mann nicht glaubt, etwas versäumt zu haben",
+     "w": [
+      "Um ihn später einzulassen",
+      "Weil er arm ist",
+      "Weil das Gesetz es verlangt"
+     ],
+     "info": "Bestechung ändert nichts, wie bei K.s Versuchen."
+    },
+    {
+     "q": "Wen bittet der Mann am Ende um Hilfe?",
+     "a": "Die Flöhe im Pelzkragen des Türhüters",
+     "w": [
+      "Die Richter",
+      "Seine Familie",
+      "Den Kaplan"
+     ],
+     "info": "Er wird „kindisch“: ein Bild völliger Ohnmacht."
+    },
+    {
+     "q": "Was sieht der erblindende Mann?",
+     "a": "Einen Glanz aus der Tür des Gesetzes",
+     "w": [
+      "Den Türhüter weinen",
+      "Das hohe Gericht",
+      "Ein Fenster"
+     ],
+     "info": "„einen Glanz, der unverlöschlich aus der Türe des Gesetzes bricht“: Hoffnung, die unerreichbar bleibt."
+    },
+    {
+     "q": "Für wen war der Eingang bestimmt?",
+     "a": "Nur für den Mann vom Lande",
+     "w": [
+      "Für alle Menschen",
+      "Nur für die Richter",
+      "Für niemanden"
+     ],
+     "info": "Parallele: „Sie sind also für mich bestimmt“ (Kap. 10)."
+    },
+    {
+     "q": "K.s erste Deutung lautet: Der Türhüter hat …",
+     "a": "den Mann getäuscht.",
+     "w": [
+      "den Mann gerettet.",
+      "sich selbst bestraft.",
+      "die Wahrheit gesagt."
+     ],
+     "info": "Der Kaplan hält dagegen: Im Wortlaut der Schrift stehe nichts von Täuschung."
+    },
+    {
+     "q": "Welche Gegenmeinung bietet der Kaplan an?",
+     "a": "Der Türhüter selbst sei der Getäuschte.",
+     "w": [
+      "Der Mann sei ein Betrüger.",
+      "Das Gesetz existiere nicht.",
+      "K. sei der Türhüter."
+     ],
+     "info": "Der Türhüter kenne das Innere des Gesetzes nicht und sei dem freien Mann untergeordnet."
+    },
+    {
+     "q": "Was muss man laut Kaplan nicht für wahr, sondern nur für notwendig halten?",
+     "a": "Alles, was der Türhüter sagt",
+     "w": [
+      "Nur das Urteil",
+      "Die Meinung der Ausleger",
+      "K.s Aussagen"
+     ],
+     "info": "K.: „Die Lüge wird zur Weltordnung gemacht.“"
+    },
+    {
+     "q": "Was ist eine mise en abyme?",
+     "a": "Eine Binnenerzählung, die das Ganze spiegelt",
+     "w": [
+      "Ein offener Schluss",
+      "Ein Wechsel der Erzählperspektive",
+      "Ein Zeitsprung"
+     ],
+     "info": "Die Legende spiegelt K.s Prozess: Jede Deutung ist möglich, keine gesichert."
+    }
+   ]
+  },
+  {
+   "id": "erzaehlen",
+   "icon": "🔍",
+   "title": "Wie erzählt wird",
+   "subtitle": "Erzählweise, Sprache und Stil",
+   "briefing": [
+    "**Personales Erzählverhalten:** Er-Erzählung aus K.s Sicht, **Mitsicht**, kein kommentierender Erzähler.",
+    "**Erlebte Rede** (3. Person, Indikativ, Vergangenheit, ohne „dachte er“) und **Fragenketten** zeigen K.s Ratlosigkeit. **Indirekte Rede** hält Hulds Aussagen auf Distanz.",
+    "**Nüchterner Berichtston** trifft auf **groteske** Ereignisse. Leitwörter: Schuld, Gesetz, Gericht, Hilfe, Tür, Hund."
+   ],
+   "questions": [
+    {
+     "q": "Welches Erzählverhalten prägt den Roman?",
+     "a": "Personal",
+     "w": [
+      "Auktorial",
+      "Neutral wie ein Protokoll ohne Innensicht",
+      "Ich-Erzählung"
+     ],
+     "info": "Der Leser erfährt nur, was K. wahrnimmt, denkt und weiß."
+    },
+    {
+     "q": "Weiß der Leser mehr als K.?",
+     "a": "Nein, er weiß nie mehr als K.",
+     "w": [
+      "Ja, er kennt die Anklage.",
+      "Ja, der Erzähler deutet alles voraus.",
+      "Nur im letzten Kapitel"
+     ],
+     "info": "Das nennt man Mitsicht."
+    },
+    {
+     "q": "Welche Form ist erlebte Rede?",
+     "a": "Was waren denn das für Menschen?",
+     "w": [
+      "„Was sind das für Menschen?“, fragte er.",
+      "Er fragte, was das für Menschen seien.",
+      "Ich frage mich: Was sind das für Menschen?"
+     ],
+     "info": "3. Person beziehungsweise Frage ohne Redeeinleitung, im Präteritum: erlebte Rede (Kap. 1)."
+    },
+    {
+     "q": "Welches Wort markiert Unsicherheit der Wahrnehmung?",
+     "a": "„schien“",
+     "w": [
+      "„verhaftet“",
+      "„Bank“",
+      "„Gericht“"
+     ],
+     "info": "Auch „möglicherweise“, „wie K. zu erkennen glaubte“: Modalisierung."
+    },
+    {
+     "q": "Wozu dient der Konjunktiv in Hulds Belehrungen?",
+     "a": "Er hält die Aussagen auf Distanz.",
+     "w": [
+      "Er zeigt Hulds Ehrlichkeit.",
+      "Er ist ein Druckfehler.",
+      "Er macht sie zu Befehlen."
+     ],
+     "info": "Was Huld sagt, bleibt Behauptung."
+    },
+    {
+     "q": "Wie wirkt der nüchterne Ton bei grausamen Szenen?",
+     "a": "Das Grauen wirkt selbstverständlich und umso verstörender.",
+     "w": [
+      "Die Szenen werden harmlos.",
+      "Der Leser langweilt sich.",
+      "Der Erzähler zeigt Mitleid."
+     ],
+     "info": "Kontrast von Ton und Inhalt: Verfremdung."
+    },
+    {
+     "q": "Wo steht in Kafkas Sätzen Wichtiges oft?",
+     "a": "Im Nebensatz",
+     "w": [
+      "In der Überschrift",
+      "In Fußnoten",
+      "Am Kapitelende in Fettdruck"
+     ],
+     "info": "Lange Satzgefüge mit Einschüben; Unerklärliches wird beiläufig mitgeteilt."
+    },
+    {
+     "q": "Welches Mittel ist „wie ein durstiges Tier“?",
+     "a": "Vergleich aus der Tiermetaphorik",
+     "w": [
+      "Paradox",
+      "Anapher",
+      "Euphemismus"
+     ],
+     "info": "Entlarvt K.s Verhalten als triebhaft."
+    },
+    {
+     "q": "Welches Mittel ist „Ich bin zum Prügeln angestellt, also prügle ich.“?",
+     "a": "Eine Sentenz",
+     "w": [
+      "Eine Fragenkette",
+      "Eine erlebte Rede",
+      "Eine Ellipse"
+     ],
+     "info": "Funktionieren ohne Gewissen, Bürokratie als Selbstzweck."
+    },
+    {
+     "q": "Was erzählt der Roman vor der Verhaftung?",
+     "a": "Nichts; es gibt keine Vorgeschichte und keine Rückblenden.",
+     "w": [
+      "K.s Kindheit auf dem Land",
+      "Den Grund der Anklage",
+      "K.s Studienzeit"
+     ],
+     "info": "Die Handlung setzt unvermittelt ein."
+    }
+   ]
+  },
+  {
+   "id": "motive",
+   "icon": "🐕",
+   "title": "Motive und Gericht",
+   "subtitle": "Tür, Hund, Bett, Licht, Luft und das geheime Gericht",
+   "briefing": [
+    "**Motive:** Schuld, Tür und Fenster, Licht und Dunkel, Bett, Hund, gebückte Haltung, Luft, Frauen, Beobachtung, Gesten.",
+    "**Gericht:** auf Dachböden armer Vorstädte, Anklage unbekannt, Verfahren geheim, Verteidigung nur geduldet, Hierarchie „unendlich“.",
+    "„Es gehört ja alles zum Gericht.“ (Kap. 7) Die Gerechtigkeitsgöttin sieht aus wie die **Göttin der Jagd**."
+   ],
+   "questions": [
+    {
+     "q": "In welchem Kapitel schreit „nur ein Hund auf dem Hof“?",
+     "a": "Kapitel 5",
+     "w": [
+      "Kapitel 1",
+      "Kapitel 8",
+      "Kapitel 10"
+     ],
+     "info": "Kap. 5 Prügler, Kap. 8 „Hund des Advokaten“, Kap. 10 „Wie ein Hund!“."
+    },
+    {
+     "q": "Wofür steht das Hundemotiv?",
+     "a": "Erniedrigung und Entmenschlichung",
+     "w": [
+      "Treue und Freundschaft",
+      "Wachsamkeit des Gerichts",
+      "Hoffnung"
+     ],
+     "info": "Block als Hund deutet K.s Ende voraus."
+    },
+    {
+     "q": "Was zeigt die Tür hinter Titorellis Bett?",
+     "a": "Das Gericht besetzt sogar die Intimsphäre.",
+     "w": [
+      "Titorelli ist reich.",
+      "K. kann fliehen.",
+      "Das Gericht ist weit weg."
+     ],
+     "info": "Motive Tür und Bett treffen zusammen. Auch die Verhaftung geschieht im Bett."
+    },
+    {
+     "q": "Wo stehen Menschen gebückt?",
+     "a": "Auf der Galerie und in den Kanzleien",
+     "w": [
+      "In der Bank",
+      "Im Steinbruch",
+      "Bei Frau Grubach"
+     ],
+     "info": "Unterwerfung; psychoanalytisch: Verdrängung. Auch Block kriecht vor Huld."
+    },
+    {
+     "q": "Was symbolisiert das Licht im Fenster am Ende?",
+     "a": "Unerreichbare Hoffnung",
+     "w": [
+      "Den Sieg des Gerichts",
+      "Den Sonnenaufgang des 31. Geburtstags",
+      "Ein Feuer"
+     ],
+     "info": "Es spiegelt den Glanz aus der Tür des Gesetzes."
+    },
+    {
+     "q": "Welche Eigenschaft hat das Gericht laut Huld?",
+     "a": "Die Hierarchie ist unendlich.",
+     "w": [
+      "Es ist öffentlich.",
+      "Es ist unbestechlich.",
+      "Es nennt die Anklage."
+     ],
+     "info": "„Die Rangordnung und Steigerung des Gerichtes sei unendlich und selbst für den Eingeweihten nicht absehbar.“"
+    },
+    {
+     "q": "Was zeigt die „Göttin der Jagd“?",
+     "a": "Das Gericht jagt, statt abzuwägen.",
+     "w": [
+      "Das Gericht ist gerecht.",
+      "Titorelli malt schlecht.",
+      "Das Gericht ist weiblich."
+     ],
+     "info": "Titorellis Bild in Kapitel 7."
+    },
+    {
+     "q": "Welche Rolle spielen Frauen für K.?",
+     "a": "Helferinnen und zugleich Ablenkung und Gefahr",
+     "w": [
+      "Sie sind seine Richterinnen.",
+      "Sie spielen keine Rolle.",
+      "Sie sind alle Verwandte."
+     ],
+     "info": "Der Kaplan rügt: zu viel fremde Hilfe, „besonders bei Frauen“."
+    },
+    {
+     "q": "Was zeigen die vielen Beobachter?",
+     "a": "Es gibt keinen unbeobachteten Ort.",
+     "w": [
+      "K. ist berühmt.",
+      "Das Gericht ist öffentlich und fair.",
+      "K. hat viele Freunde."
+     ],
+     "info": "Nachbarn gegenüber (1), Publikum (2), Mädchen bei Titorelli (7), Leni am Guckfenster."
+    },
+    {
+     "q": "Was sagt Titorelli über die Mädchen im Treppenhaus?",
+     "a": "Auch sie gehören zum Gericht.",
+     "w": [
+      "Sie sind seine Töchter.",
+      "Sie sind Angeklagte.",
+      "Sie sind Schülerinnen."
+     ],
+     "info": "„Es gehört ja alles zum Gericht.“ Allgegenwart, psychoanalytisch: Das Gericht als K.s Innenwelt."
+    }
+   ]
+  },
+  {
+   "id": "deutung",
+   "icon": "🧠",
+   "title": "Deutung und Klausur",
+   "subtitle": "Vier Deutungsansätze, Kontext und Operatoren",
+   "briefing": [
+    "**Biografisch** (Entlobung von Felice Bauer), **psychoanalytisch** (Gericht als Psyche), **religiös/existenzialistisch** (Schuld als Grundbedingung), **gesellschaftskritisch** (Bürokratie, Entfremdung). Jeder Ansatz hat eine Grenze.",
+    "**Entstehung** 1914/15, **Veröffentlichung** 1925 durch Max Brod. Literarische **Moderne**: kein verlässlicher Erzähler, Ich-Krise, anonyme Macht.",
+    "**Goldene Regel:** Benennen, Belegen, Deuten. Analyse im **Präsens**, Auslassungen mit **[…]**."
+   ],
+   "questions": [
+    {
+     "q": "Wann entstand „Der Prozess“?",
+     "a": "August 1914 bis Januar 1915",
+     "w": [
+      "1924",
+      "1925",
+      "1933"
+     ],
+     "info": "Kafka schrieb zuerst das erste und das letzte Kapitel."
+    },
+    {
+     "q": "Wer veröffentlichte den Roman 1925?",
+     "a": "Max Brod",
+     "w": [
+      "Kafka selbst",
+      "Felice Bauer",
+      "Thomas Mann"
+     ],
+     "info": "Gegen Kafkas Verfügung, den Nachlass zu verbrennen."
+    },
+    {
+     "q": "Was erlebte Kafka als „Gerichtshof“?",
+     "a": "Die Aussprache zur Entlobung von Felice Bauer",
+     "w": [
+      "Seine Arbeit bei der Versicherung",
+      "Seine Schulzeit",
+      "Den Kriegsbeginn"
+     ],
+     "info": "Grundlage der biografischen Deutung. Grenze: Gleichsetzung von Autor und Figur."
+    },
+    {
+     "q": "Was liest die psychoanalytische Deutung in den Dachböden?",
+     "a": "Das Verdrängte „über“ dem Bewusstsein",
+     "w": [
+      "Die Armut der Stadt",
+      "Gottes Nähe",
+      "Kafkas Wohnung"
+     ],
+     "info": "Grenze: blendet die gesellschaftliche Dimension aus."
+    },
+    {
+     "q": "Was spricht gegen eine rein religiöse Deutung?",
+     "a": "Das Gericht ist korrupt und triebhaft.",
+     "w": [
+      "Es gibt keinen Kaplan.",
+      "Das Wort Schuld kommt nicht vor.",
+      "Kafka war Christ."
+     ],
+     "info": "Für sie sprechen Kaplan, „Schrift“ und Glanz."
+    },
+    {
+     "q": "Was übersieht die Lesart als Vorwegnahme des Totalitarismus?",
+     "a": "Kafka konnte den Totalitarismus nicht kennen.",
+     "w": [
+      "Das Gericht hat keine Beamten.",
+      "K. ist Beamter.",
+      "Der Roman spielt 1945."
+     ],
+     "info": "Die Lesart entstand nach 1945. Der Roman zeigt keine politische Gegenkraft."
+    },
+    {
+     "q": "Was bedeutet „kafkaesk“?",
+     "a": "Auf unergründliche Weise unheimlich, bedrohlich",
+     "w": [
+      "Lustig und leicht",
+      "Alt und verstaubt",
+      "Typisch für Prag"
+     ],
+     "info": "So definiert der Duden das Wort."
+    },
+    {
+     "q": "Welcher Operator verlangt Argumente, Gegenargumente und ein Urteil?",
+     "a": "Erörtern",
+     "w": [
+      "Wiedergeben",
+      "Charakterisieren",
+      "Einordnen"
+     ],
+     "info": "Gliederung: These klären, Pro, Contra, steigernd, Fazit mit eigener Position."
+    },
+    {
+     "q": "Was fehlt in diesem Satz: „Im ersten Satz steht ein Passiv.“?",
+     "a": "Die Deutung der Wirkung",
+     "w": [
+      "Nichts, der Satz ist vollständig",
+      "Ein Gedankenstrich",
+      "Eine Zeitangabe"
+     ],
+     "info": "Ein Stilmittel ohne Wirkung zählt nicht als Analyse. Besser: „… erscheint K. als Objekt fremder Mächte.“"
+    },
+    {
+     "q": "Wie gibst du eine Stelle außerhalb des Auszugs an?",
+     "a": "Mit Kapitelangabe, z. B. (vgl. Kap. 10)",
+     "w": [
+      "Mit Seitenzahl einer beliebigen Ausgabe",
+      "Gar nicht",
+      "Mit Zeilenzahl aus dem Gedächtnis"
+     ],
+     "info": "Seiten- und Zeilenzahlen weichen von Ausgabe zu Ausgabe ab."
+    }
+   ]
+  }
+ ]
+}

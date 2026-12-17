@@ -134,6 +134,30 @@
           "untertitel": "11 Missionen · XP, Combos, Sterne, Abzeichen · Blitzrunde und Fehlertraining"
         }
       ]
+    },
+    {
+      "ordner": "deutsch",
+      "titel": "Deutsch",
+      "untertitel": "Kafka: Der Prozess · Inhalt, Figuren, Gericht, Erzählweise, Türhüterparabel, Deutung",
+      "eyebrow": "BNS Abiturtraining · Deutsch Q3",
+      "beschreibung": "Klausur zu Franz Kafkas Roman „Der Prozess“: Inhalt der zehn Kapitel (Anordnung nach Max Brod), Figuren, das Gericht, Erzählweise und Sprache, Motive, die Türhüterparabel, Deutungsansätze und Klausurtechnik. Zitate in alter Rechtschreibung wie im Original. Die Tests prüfen unter Zeitdruck, der Lerntrainer übt spielerisch.",
+      "apps": [
+        {
+          "ordner": "tests",
+          "datei": "tests.html",
+          "karte": "Tests",
+          "app_titel": "Deutsch · Übungstests",
+          "untertitel": "5 Tests · je 20 Multiple-Choice-Aufgaben · 30 Minuten · Test 5 auf Klausurniveau"
+        },
+        {
+          "ordner": "trainer",
+          "datei": "lerntrainer.html",
+          "typ": "trainer",
+          "karte": "Lerntrainer",
+          "app_titel": "Deutsch · Lerntrainer",
+          "untertitel": "8 Missionen · XP, Combos, Sterne, Abzeichen · Blitzrunde und Fehlertraining"
+        }
+      ]
     }
   ]
 }
